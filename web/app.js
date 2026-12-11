@@ -32,10 +32,38 @@ const PASS = { n5: [80, 38, 19], n4: [90, 38, 19] }; // [total, knowledge min, l
 const passMarks = lv => PASS[lv] || [95, 19, 19];
 
 // ---------- state (localStorage) ----------
-const KEY = 'nihongodojo.web.v1';
-const S = Object.assign({ level: 'n5', goal: 20, examDate: null, cards: {}, exams: [], drills: [], xp: 0, streak: 0, lastDay: null, today: 0, todayDay: null, weak: [] },
-  JSON.parse(localStorage.getItem(KEY) || '{}'));
-const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+// Profiles: several named learners can share one device. Each has its own progress blob.
+const LEGACY_KEY = 'nihongodojo.web.v1', REG_KEY = 'nihongodojo.profiles';
+const dataKey = id => `nihongodojo.web.v1.${id}`;
+const blank = () => ({ level: 'n5', goal: 20, examDate: null, cards: {}, exams: [], drills: [], xp: 0, streak: 0, lastDay: null, today: 0, todayDay: null, weak: [] });
+const loadReg = () => { try { return JSON.parse(localStorage.getItem(REG_KEY)); } catch { return null; } };
+let REG = loadReg();
+if (!REG || !REG.list?.length) {
+  REG = { current: 'p1', list: [{ id: 'p1', name: 'Me', created: Date.now(), lastBackup: null }] };
+  const old = localStorage.getItem(LEGACY_KEY); // migrate progress saved before profiles existed
+  if (old) { localStorage.setItem(dataKey('p1'), old); localStorage.removeItem(LEGACY_KEY); }
+  localStorage.setItem(REG_KEY, JSON.stringify(REG));
+}
+const saveReg = () => localStorage.setItem(REG_KEY, JSON.stringify(REG));
+const curProfile = () => REG.list.find(p => p.id === REG.current) || REG.list[0];
+const KEY = dataKey(curProfile().id);
+function sanitize(raw) { // merge untrusted/old data onto defaults and fix types
+  const d = blank(), o = raw && typeof raw === 'object' ? raw : {};
+  for (const k of Object.keys(d)) if (k in o && o[k] != null && typeof o[k] === typeof d[k] && Array.isArray(o[k]) === Array.isArray(d[k])) d[k] = o[k];
+  for (const k of ['level', 'examDate', 'lastDay', 'todayDay']) if (k in o) d[k] = o[k];
+  if (!LEVELS[d.level]) d.level = 'n5';
+  return d;
+}
+function readData(id) { try { return sanitize(JSON.parse(localStorage.getItem(dataKey(id)) || '{}')); } catch { return blank(); } }
+const S = Object.assign(blank(), readData(curProfile().id));
+const save = () => { localStorage.setItem(KEY, JSON.stringify(S)); };
+const newId = () => 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+function switchProfile(id) { REG.current = id; saveReg(); location.hash = '#/home'; location.reload(); }
+function addProfile(name, state) {
+  const id = newId(); REG.list.push({ id, name: name.trim().slice(0, 30) || 'Learner', created: Date.now(), lastBackup: null });
+  localStorage.setItem(dataKey(id), JSON.stringify(sanitize(state))); saveReg(); return id;
+}
+if (navigator.storage?.persist) navigator.storage.persist().catch(() => {}); // ask the browser not to evict our data
 function rollDay() {
   if (S.todayDay && !sameDay(S.todayDay, Date.now())) S.today = 0;
   if (S.lastDay && !sameDay(S.lastDay, Date.now()) && !sameDay(S.lastDay, Date.now() - 864e5)) S.streak = 0;
@@ -131,12 +159,13 @@ route(/^\/home$/, async () => {
   const pct = Math.min(S.today / Math.max(S.goal, 1), 1) * 100;
   const days = S.examDate ? Math.ceil((new Date(S.examDate) - Date.now()) / 864e5) : null;
   view.append(
-    h('div', { class: 'card' }, h('div', { class: 'big' }, 'JLPT ' + S.level.toUpperCase()), h('div', { class: 'mut' }, `${LEVELS[S.level]} · ${v.length} words · ${k.length} kanji · ${l.length} grammar lessons`)),
+    h('div', { class: 'card' }, h('div', { class: 'row' }, h('div', { class: 'big sp' }, 'JLPT ' + S.level.toUpperCase()), h('a', { href: '#/profiles', style: 'color:var(--red);text-decoration:none;font-size:14px' }, '👤 ' + curProfile().name)), h('div', { class: 'mut' }, `${LEVELS[S.level]} · ${v.length} words · ${k.length} kanji · ${l.length} grammar lessons`)),
     h('div', { class: 'card' }, h('b', {}, 'Daily goal'), h('div', { class: 'bar' }, h('i', { style: `width:${pct}%` })), h('div', { class: 'mut' }, `${S.today} / ${S.goal} cards today`)),
     h('div', { class: 'tiles' },
       h('div', { class: 'tile' }, h('b', {}, '🔥 ' + S.streak), 'Streak'),
       h('div', { class: 'tile' }, h('b', {}, '⭐ ' + S.xp), 'XP'),
       days != null ? h('div', { class: 'tile' }, h('b', {}, '📅 ' + Math.max(days, 0) + 'd'), 'Exam in') : h('div', { class: 'tile' }, h('b', {}, '🧠 ' + Object.values(S.cards).filter(c => c.box >= 3).length), 'Learned')),
+    S.xp > 50 && (!curProfile().lastBackup || Date.now() - curProfile().lastBackup > 14 * 864e5) && h('a', { class: 'card', href: '#/profiles', style: 'display:block;color:var(--fg);text-decoration:none' }, '💾 You have not backed up your progress recently. ', h('b', { style: 'color:var(--red)' }, 'Back up now')),
     h('a', { class: 'btn', href: '#/learn/flash/due' }, `Review due words (${due} due)`),
     h('div', { class: 'card' }, h('b', {}, 'Study plan'), h('div', { class: 'mut', style: 'white-space:pre-line;margin-top:6px' }, '1. Learn hiragana and katakana\n2. Work through vocabulary, kanji and grammar\n3. Practise listening, reading and writing daily\n4. Take the mock exams in order and review every mistake')));
 });
@@ -417,14 +446,69 @@ route(/^\/progress$/, async () => {
     h('h3', {}, 'Mock exam scores'), h('div', { class: 'card' }, ex.length ? [h('div', { html: chart }), ex.slice(-10).reverse().map(e => h('div', { class: 'row' }, h('div', { class: 'sp' }, `Practice Exam ${e.testID}`, h('div', { class: 'mut' }, new Date(e.date).toLocaleDateString())), h('b', { class: e.passed ? 'good' : 'warn' }, `${e.knowledge + e.listening}/180`)))] : h('span', { class: 'mut' }, 'Take a mock exam to see your score trend.')));
 });
 
+// ---------- backup / profiles ----------
+const exportObj = () => ({ app: 'nihongodojo', format: 1, name: curProfile().name, exportedAt: new Date().toISOString(), state: S });
+const toCode = o => btoa(unescape(encodeURIComponent(JSON.stringify(o))));
+const fromCode = t => JSON.parse(decodeURIComponent(escape(atob(t.trim().replace(/\s+/g, '')))));
+function markBackup() { curProfile().lastBackup = Date.now(); saveReg(); }
+function parseImport(text) {
+  let o; const t = text.trim();
+  try { o = t.startsWith('{') ? JSON.parse(t) : fromCode(t); } catch { throw new Error('That is not a valid Nihongo Dojo backup.'); }
+  if (!o || o.app !== 'nihongodojo' || typeof o.state !== 'object') throw new Error('That is not a valid Nihongo Dojo backup.');
+  return o;
+}
+const ago = t => { if (!t) return 'never'; const d = Math.floor((Date.now() - t) / 864e5); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; };
+const stats = st => `${Object.keys(st.cards || {}).length} cards · ${st.xp || 0} XP · ${st.streak || 0}-day streak · ${(st.level || 'n5').toUpperCase()}`;
+
+route(/^\/profiles$/, async () => {
+  setHeader('Profiles', '#/settings');
+  const p = curProfile();
+  const persisted = navigator.storage?.persisted ? await navigator.storage.persisted() : null;
+  const list = h('div', { class: 'list' }, REG.list.map(x => h('div', { class: 'item' },
+    h('div', { class: 'sp' }, h('div', { class: 't' }, (x.id === p.id ? '✓ ' : '') + x.name), h('div', { class: 's' }, stats(x.id === p.id ? S : readData(x.id)))),
+    x.id !== p.id && h('button', { class: 'spk', style: 'width:auto;border-radius:18px;padding:0 12px', onclick: () => switchProfile(x.id) }, 'Switch'))));
+  const code = h('textarea', { rows: 4, placeholder: 'Paste a backup code or backup file contents here', style: 'width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:13px monospace' });
+  const msg = h('div', { class: 'mut', style: 'margin:6px 0' });
+  const say = (t, ok = true) => { msg.textContent = t; msg.className = ok ? 'good' : 'warn'; };
+  const doImport = text => {
+    try {
+      const o = parseImport(text); const st = sanitize(o.state);
+      if (!confirm(`Import "${o.name || 'Learner'}" (${stats(st)}) as a new profile?`)) return;
+      switchProfile(addProfile((o.name || 'Learner') + ' (imported)', st));
+    } catch (e) { say(e.message, false); }
+  };
+  const file = h('input', { type: 'file', accept: '.json,application/json,text/plain', style: 'display:none', onchange: async e => { const f = e.target.files[0]; if (f) doImport(await f.text()); e.target.value = ''; } });
+  view.append(
+    h('h3', {}, 'Profiles on this device'), list,
+    h('button', { class: 'btn sec', onclick: () => { const n = prompt('Name for the new profile?'); if (n && n.trim()) switchProfile(addProfile(n, blank())); } }, '＋ New profile'),
+    h('button', { class: 'btn sec', onclick: () => { const n = prompt('Rename profile', p.name); if (n && n.trim()) { p.name = n.trim().slice(0, 30); saveReg(); render(); } } }, `Rename “${p.name}”`),
+    REG.list.length > 1 && h('button', { class: 'btn sec', onclick: () => { if (confirm(`Delete profile “${p.name}” and its progress? This cannot be undone.`)) { localStorage.removeItem(KEY); REG.list = REG.list.filter(x => x.id !== p.id); REG.current = REG.list[0].id; saveReg(); location.hash = '#/home'; location.reload(); } } }, `Delete “${p.name}”`),
+    h('h3', {}, 'Back up & transfer progress'),
+    h('div', { class: 'card mut', style: 'font-size:14px' }, `Progress lives only in this browser. Last backup of “${p.name}”: ${ago(p.lastBackup)}.` + (persisted === false ? ' The browser has not promised to keep this data, so back up regularly.' : persisted ? ' The browser has marked this data as persistent.' : '')),
+    h('button', { class: 'btn', onclick: () => {
+      const blob = new Blob([JSON.stringify(exportObj(), null, 1)], { type: 'application/json' });
+      const a = h('a', { href: URL.createObjectURL(blob), download: `nihongodojo-${p.name.replace(/\W+/g, '_')}-${new Date().toISOString().slice(0, 10)}.json` });
+      document.body.append(a); a.click(); a.remove(); markBackup(); say('Backup file downloaded.'); setTimeout(render, 600);
+    } }, '⬇︎ Download backup file'),
+    h('button', { class: 'btn sec', onclick: async () => {
+      const t = toCode(exportObj());
+      try { await navigator.clipboard.writeText(t); say('Backup code copied. Paste it into Import on another device.'); } catch { code.value = t; code.select(); say('Copy the code above.'); }
+      markBackup();
+    } }, '📋 Copy backup code'),
+    h('h3', {}, 'Restore'), code, msg,
+    h('button', { class: 'btn sec', onclick: () => doImport(code.value) }, 'Import pasted code as new profile'),
+    h('button', { class: 'btn sec', onclick: () => file.click() }, '📂 Import from file…'), file,
+    h('div', { class: 'mut', style: 'font-size:13px' }, 'Importing always creates a new profile, so it never overwrites your current progress.'));
+});
+
 // ---------- settings ----------
 route(/^\/settings$/, async () => {
   setHeader('Settings', '#/home');
   const goal = h('input', { type: 'text', inputmode: 'numeric', value: S.goal, onchange: e => { S.goal = Math.max(1, Math.min(500, +e.target.value || 20)); save(); } });
   const date = h('input', { type: 'date', value: S.examDate || '', onchange: e => { S.examDate = e.target.value || null; save(); } });
   const lv = h('select', { onchange: e => { S.level = e.target.value; save(); } }, Object.entries(LEVELS).map(([k, v]) => h('option', { value: k, selected: k === S.level }, `${k.toUpperCase()} · ${v}`)));
-  view.append(h('h3', {}, 'Level'), lv, h('h3', {}, 'Daily goal (cards)'), goal, h('h3', {}, 'JLPT exam date'), date,
-    h('button', { class: 'btn sec', onclick: () => { if (confirm('Erase all progress on this device?')) { localStorage.removeItem(KEY); location.hash = '#/home'; location.reload(); } } }, 'Reset all progress'),
+  view.append(h('h3', {}, 'Profile'), h('div', { class: 'list' }, link('#/profiles', curProfile().name, 'Switch profile · back up or restore progress')), h('h3', {}, 'Level'), lv, h('h3', {}, 'Daily goal (cards)'), goal, h('h3', {}, 'JLPT exam date'), date,
+    h('button', { class: 'btn sec', onclick: () => { if (confirm(`Erase all progress of “${curProfile().name}”?`)) { localStorage.removeItem(KEY); location.hash = '#/home'; location.reload(); } } }, 'Reset this profile’s progress'),
     h('h3', {}, 'Credits'), h('div', { class: 'card mut', style: 'font-size:13px' },
       h('p', {}, 'JMdict / KANJIDIC2 © EDRDG, CC BY-SA 4.0 (via jmdict-simplified). Tatoeba sentences, CC BY 2.0 FR (tatoeba.org). KanjiVG stroke data © Ulrich Apel and contributors, CC BY-SA 3.0. N5 word list from github.com/elzup/jlpt-word-list (MIT).'),
       h('p', {}, 'Grammar lessons, grammar questions, reading passages, listening scripts and practice exams for N5 and N4 were written for this app and are not official JLPT questions. Nihongo Dojo is an independent study aid, not affiliated with the Japan Foundation or JEES.')));
