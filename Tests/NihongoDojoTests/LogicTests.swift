@@ -54,6 +54,17 @@ final class LevelTests: XCTestCase {
         }
     }
 
+    func testN4ExamContent() {
+        Content.level = .n4
+        XCTAssertEqual(Content.mockTests.count, 5)
+        XCTAssertGreaterThan(Content.lessons.count, 40)
+        XCTAssertGreaterThan(Content.grammarQuestions.count, 50)
+        for q in Content.mockTests.flatMap({ $0.sections.flatMap(\.questions) }) {
+            XCTAssertEqual(Set(q.choices).count, q.choices.count, q.prompt)
+            XCTAssertTrue(q.choices.indices.contains(q.answer), q.prompt)
+        }
+    }
+
     func testN4KanjiHaveStrokes() {
         Content.level = .n4
         for k in Content.kanji { XCTAssertFalse((Content.strokes[k.codepoint] ?? []).isEmpty, k.kanji) }

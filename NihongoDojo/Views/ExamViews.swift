@@ -17,7 +17,7 @@ struct ExamListView: View {
                         VStack(alignment: .leading, spacing: 4) {
                             Text(t.title).font(.headline)
                             let n = t.sections.map(\.questions.count).reduce(0, +)
-                            Text("\(n) questions · 105 min").font(.subheadline).foregroundStyle(.secondary)
+                            Text("\(n) questions · \(t.sections.map(\.minutes).reduce(0, +)) min").font(.subheadline).foregroundStyle(.secondary)
                             if let best = store.exams.filter({ $0.testID == t.id && ($0.level ?? "n5") == Content.level.rawValue }).map(\.total).max() {
                                 Text("Best score: \(best) / 180").font(.caption).foregroundStyle(.green)
                             }

@@ -103,7 +103,7 @@ struct CreditsView: View {
                 credit("JLPT N5 word list", "N5 vocabulary selection from the community word list at github.com/elzup/jlpt-word-list (MIT), itself compiled from public JLPT study lists.")
             }
             Section("Original content") {
-                credit("Lessons and exams", "The grammar lessons, grammar questions, reading passages, listening scripts and the five practice exams were written for this app. They are not official JLPT questions.")
+                credit("Lessons and exams", "The N5 and N4 grammar lessons, grammar questions, reading passages, listening scripts and practice exams were written for this app. They are not official JLPT questions.")
             }
             Section {
                 Text("Nihongo Dojo is an independent study aid. It is not affiliated with or endorsed by the Japan Foundation or JEES, the organisers of the JLPT.")
