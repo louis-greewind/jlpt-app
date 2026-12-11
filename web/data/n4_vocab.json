@@ -1,0 +1,10531 @@
+[
+{
+"id": "n4v0001",
+"word": "踏む",
+"reading": "ふむ",
+"meaning": "to step on, to tread on",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "電車で足を踏まれた。",
+"en": "Someone stepped on my foot on the train."
+},
+{
+"ja": "もう踏ん切りはついたの？",
+"en": "Have you made up your mind yet?"
+}
+]
+},
+{
+"id": "n4v0002",
+"word": "～区",
+"reading": "～く",
+"meaning": "~ district, ~ ward, ~ borough",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0003",
+"word": "すっと",
+"reading": "すっと",
+"meaning": "straight, quickly",
+"pos": "adverb, suru verb",
+"examples": [
+{
+"ja": "すっげー！",
+"en": "Awesome!"
+},
+{
+"ja": "すっげー！",
+"en": "Terrific!"
+}
+]
+},
+{
+"id": "n4v0004",
+"word": "盗む",
+"reading": "ぬすむ",
+"meaning": "to steal; to rob",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "金を盗め。",
+"en": "Steal the money."
+},
+{
+"ja": "車を盗んだ。",
+"en": "I stole a car."
+}
+]
+},
+{
+"id": "n4v0005",
+"word": "大抵",
+"reading": "たいてい",
+"meaning": "generally, usually",
+"pos": "na-adjective, adverb, noun",
+"examples": [
+{
+"ja": "大きいね。",
+"en": "It's big."
+},
+{
+"ja": "お大事に。",
+"en": "Take care."
+}
+]
+},
+{
+"id": "n4v0006",
+"word": "とうとう",
+"reading": "とうとう",
+"meaning": "finally, at last",
+"pos": "adverb",
+"examples": [
+{
+"ja": "トムはとうとう来なかった。",
+"en": "Tom ended up not coming."
+},
+{
+"ja": "私はとうとうタバコをやめた。",
+"en": "I finally gave up smoking."
+}
+]
+},
+{
+"id": "n4v0007",
+"word": "ガソリン",
+"reading": "ガソリン",
+"meaning": "gasoline, petrol",
+"pos": "noun",
+"examples": [
+{
+"ja": "ガソリンが切れかかっている。",
+"en": "We're running out of gas."
+},
+{
+"ja": "タンクにガソリンは入ってるの？",
+"en": "Is there gas in the tank?"
+}
+]
+},
+{
+"id": "n4v0008",
+"word": "鳴る",
+"reading": "なる",
+"meaning": "to sound, to ring (v.i.)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "鳥は鳴く。",
+"en": "Birds sing."
+},
+{
+"ja": "電話が鳴った。",
+"en": "My phone rang."
+}
+]
+},
+{
+"id": "n4v0009",
+"word": "しっかり",
+"reading": "しっかり",
+"meaning": "firmly, steady",
+"pos": "adverb, suru verb",
+"examples": [
+{
+"ja": "しっかり勉強しなさい。",
+"en": "Study hard."
+},
+{
+"ja": "しっかり勉強して下さい。",
+"en": "Study hard."
+}
+]
+},
+{
+"id": "n4v0010",
+"word": "生きる",
+"reading": "いきる",
+"meaning": "to live",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "生きたい。",
+"en": "I want to live."
+},
+{
+"ja": "生きてっか？",
+"en": "Are you alive?"
+}
+]
+},
+{
+"id": "n4v0011",
+"word": "苦い",
+"reading": "にがい",
+"meaning": "bitter",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "この薬はにがい味がする。",
+"en": "This medicine tastes bitter."
+}
+]
+},
+{
+"id": "n4v0012",
+"word": "沸く",
+"reading": "わく",
+"meaning": "to boil, to grow hot",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "トムは、やかんが沸くのを待っていました。",
+"en": "Tom waited for the kettle to boil."
+}
+]
+},
+{
+"id": "n4v0013",
+"word": "意見",
+"reading": "いけん",
+"meaning": "opinion, view, idea",
+"pos": "noun",
+"examples": [
+{
+"ja": "同意見です。",
+"en": "I agree with you."
+},
+{
+"ja": "ほかの意見もある。",
+"en": "There are also other opinions."
+}
+]
+},
+{
+"id": "n4v0014",
+"word": "やはり",
+"reading": "やはり",
+"meaning": "as I thought, absolutely",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0015",
+"word": "漫画",
+"reading": "まんが",
+"meaning": "comic (book), cartoon",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は漫画家です。",
+"en": "I'm a cartoonist."
+},
+{
+"ja": "漫画は読まないんだ。",
+"en": "I don't read comic books."
+}
+]
+},
+{
+"id": "n4v0016",
+"word": "ステレオ",
+"reading": "ステレオ",
+"meaning": "stereo",
+"pos": "noun",
+"examples": [
+{
+"ja": "ステレオの音、小さくしてよ。",
+"en": "Turn down the stereo."
+}
+]
+},
+{
+"id": "n4v0017",
+"word": "医学",
+"reading": "いがく",
+"meaning": "medical science",
+"pos": "noun",
+"examples": [
+{
+"ja": "二人の医者が医学の話をしていた。",
+"en": "Two doctors were talking shop."
+},
+{
+"ja": "近年における医学の進歩はめざましい。",
+"en": "Recent advances in medicine are remarkable."
+}
+]
+},
+{
+"id": "n4v0018",
+"word": "テキスト",
+"reading": "テキスト",
+"meaning": "text; text book",
+"pos": "noun",
+"examples": [
+{
+"ja": "テキストエディタは何を使っていますか？",
+"en": "What text editor do you use?"
+}
+]
+},
+{
+"id": "n4v0019",
+"word": "～月",
+"reading": "～つき",
+"meaning": "month",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0020",
+"word": "折る",
+"reading": "おる",
+"meaning": "to snap, to break; to bend",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "左折して。",
+"en": "Turn to the left."
+},
+{
+"ja": "私は右折した。",
+"en": "I turned right."
+}
+]
+},
+{
+"id": "n4v0021",
+"word": "～会",
+"reading": "～かい",
+"meaning": "~ meeting",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0022",
+"word": "うかがう",
+"reading": "うかがう",
+"meaning": "to ask",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "それでは後ほどうかがいます。",
+"en": "I'll see you later."
+},
+{
+"ja": "日曜日の３時にうかがいます。",
+"en": "I'll come and see you at 3:00 p.m. on Sunday."
+}
+]
+},
+{
+"id": "n4v0023",
+"word": "聞こえる",
+"reading": "きこえる",
+"meaning": "to be heard, to be audible",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "聞こえますか。",
+"en": "Do you read me?"
+},
+{
+"ja": "聞こえてます。",
+"en": "I can hear you."
+}
+]
+},
+{
+"id": "n4v0024",
+"word": "僕",
+"reading": "ぼく",
+"meaning": "I (used by men towards those of equal or lower status)",
+"pos": "pronoun",
+"examples": [
+{
+"ja": "僕だよ！",
+"en": "It's me!"
+},
+{
+"ja": "僕だよ！",
+"en": "It's me."
+}
+]
+},
+{
+"id": "n4v0025",
+"word": "必ず",
+"reading": "かならず",
+"meaning": "surely, certainly",
+"pos": "adverb",
+"examples": [
+{
+"ja": "人は必ず死ぬ。",
+"en": "Man is mortal."
+},
+{
+"ja": "必ずやってよ。",
+"en": "Do it by all means."
+}
+]
+},
+{
+"id": "n4v0026",
+"word": "壊す",
+"reading": "こわす",
+"meaning": "to break, to break down",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "私が壊した。",
+"en": "I broke it."
+},
+{
+"ja": "壊れてないよ。",
+"en": "It isn't broken."
+}
+]
+},
+{
+"id": "n4v0027",
+"word": "怒る",
+"reading": "おこる",
+"meaning": "to get angry; to scold angrily",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "怒った？",
+"en": "Are you mad?"
+},
+{
+"ja": "怒った？",
+"en": "Are you angry?"
+}
+]
+},
+{
+"id": "n4v0028",
+"word": "床屋",
+"reading": "とこや",
+"meaning": "barber's (shop)",
+"pos": "noun",
+"examples": [
+{
+"ja": "床屋に行くつもりだよ。",
+"en": "I intend to go to the barbershop."
+},
+{
+"ja": "月に一度、床屋に行きます。",
+"en": "I go to the barber once a month."
+}
+]
+},
+{
+"id": "n4v0029",
+"word": "オートバイ",
+"reading": "オートバイ",
+"meaning": "motorcycle (lit: auto-bi(ke))",
+"pos": "noun",
+"examples": [
+{
+"ja": "オートバイを買うんだ。",
+"en": "I going to buy a motorcycle."
+},
+{
+"ja": "オートバイを買うんだ。",
+"en": "I'm going to buy myself a motorcycle."
+}
+]
+},
+{
+"id": "n4v0030",
+"word": "運動",
+"reading": "うんどうする",
+"meaning": "exercise",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "運動した。",
+"en": "I exercised."
+},
+{
+"ja": "これ運んで。",
+"en": "Carry this."
+}
+]
+},
+{
+"id": "n4v0031",
+"word": "止む",
+"reading": "やむ",
+"meaning": "to cease, to stop",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "止まれ！",
+"en": "Stop!"
+},
+{
+"ja": "もう止めて！",
+"en": "Now stop!"
+}
+]
+},
+{
+"id": "n4v0032",
+"word": "もし",
+"reading": "もし",
+"meaning": "if",
+"pos": "adverb",
+"examples": [
+{
+"ja": "もしもし。",
+"en": "Hi."
+},
+{
+"ja": "もしもし。",
+"en": "Hello!"
+}
+]
+},
+{
+"id": "n4v0033",
+"word": "表",
+"reading": "おもて",
+"meaning": "surface; front; outside",
+"pos": "noun",
+"examples": [
+{
+"ja": "表に出ろ。",
+"en": "Step outside."
+},
+{
+"ja": "通知表はどこなの？",
+"en": "Where's your report card?"
+}
+]
+},
+{
+"id": "n4v0034",
+"word": "大学生",
+"reading": "だいがくせい",
+"meaning": "college student, university student",
+"pos": "noun",
+"examples": [
+{
+"ja": "大学生です。",
+"en": "I'm a college student."
+},
+{
+"ja": "大学生です。",
+"en": "I am a college student."
+}
+]
+},
+{
+"id": "n4v0035",
+"word": "運転手",
+"reading": "うんてんしゅ",
+"meaning": "driver (by occupation)",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムはバスの運転手だ。",
+"en": "Tom is a bus driver."
+},
+{
+"ja": "運転手がドアを開けた。",
+"en": "The driver opened the door."
+}
+]
+},
+{
+"id": "n4v0036",
+"word": "予習",
+"reading": "よしゅう",
+"meaning": "preparation of lessons (for class)",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "すべてがトムの予言通りに進んでいる。",
+"en": "Everything is working out just as Tom predicted."
+}
+]
+},
+{
+"id": "n4v0037",
+"word": "心配",
+"reading": "しんぱいする",
+"meaning": "worry, concern",
+"pos": "noun, suru verb, na-adjective",
+"examples": [
+{
+"ja": "安心して。",
+"en": "Don't worry."
+},
+{
+"ja": "その心は？",
+"en": "What does that mean?"
+}
+]
+},
+{
+"id": "n4v0038",
+"word": "別",
+"reading": "べつ",
+"meaning": "distinction, different",
+"pos": "noun",
+"examples": [
+{
+"ja": "別人みたい。",
+"en": "You look like a completely different person."
+},
+{
+"ja": "それは別問題だ。",
+"en": "That's another matter."
+}
+]
+},
+{
+"id": "n4v0039",
+"word": "非常に",
+"reading": "ひじょうに",
+"meaning": "extremely; very",
+"pos": "adverb",
+"examples": [
+{
+"ja": "食事は非常によかった。",
+"en": "The food was very good."
+},
+{
+"ja": "先月は非常に寒かった。",
+"en": "It was very cold last month."
+}
+]
+},
+{
+"id": "n4v0040",
+"word": "お宅",
+"reading": "おたく",
+"meaning": "(someone else's) house; home -- polite word for 家 (いえ) --",
+"pos": "noun",
+"examples": [
+{
+"ja": "おたく、どこ住み？",
+"en": "Where's your house?"
+},
+{
+"ja": "おたく、どこ住み？",
+"en": "Where is your house?"
+}
+]
+},
+{
+"id": "n4v0041",
+"word": "柔らかい",
+"reading": "やわらかい",
+"meaning": "soft (in reference to texture), tender",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "この牛肉は柔らかい。",
+"en": "This beef is tender."
+},
+{
+"ja": "この肉はすごく柔らかい。",
+"en": "This meat is really tender."
+}
+]
+},
+{
+"id": "n4v0042",
+"word": "拾う",
+"reading": "ひろう",
+"meaning": "to pick up (something), to find",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "それ拾って。",
+"en": "Pick it up."
+},
+{
+"ja": "いくら拾ったの？",
+"en": "How much money did you find?"
+}
+]
+},
+{
+"id": "n4v0043",
+"word": "～ございます",
+"reading": "～ございます",
+"meaning": "to be (polite), to exist",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0044",
+"word": "気",
+"reading": "き",
+"meaning": "spirit, mood",
+"pos": "noun",
+"examples": [
+{
+"ja": "元気です。",
+"en": "I'm OK."
+},
+{
+"ja": "元気です。",
+"en": "I'm fine."
+}
+]
+},
+{
+"id": "n4v0045",
+"word": "比べる",
+"reading": "くらべる",
+"meaning": "to compare",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "お父さんと比べないでよ。",
+"en": "Don't compare me to your dad."
+},
+{
+"ja": "お父さんと比べないでよ。",
+"en": "Don't compare me to my father."
+}
+]
+},
+{
+"id": "n4v0046",
+"word": "ほとんど",
+"reading": "ほとんど",
+"meaning": "mostly, almost",
+"pos": "adverb",
+"examples": [
+{
+"ja": "ほとんど終わった？",
+"en": "Are you almost done?"
+},
+{
+"ja": "ほとんど話せない。",
+"en": "He can hardly speak."
+}
+]
+},
+{
+"id": "n4v0047",
+"word": "つもり",
+"reading": "つもり",
+"meaning": "intention, plan",
+"pos": "noun",
+"examples": [
+{
+"ja": "何のつもりだ？",
+"en": "What's the big idea?"
+},
+{
+"ja": "何するつもり？",
+"en": "What do you plan to do?"
+}
+]
+},
+{
+"id": "n4v0048",
+"word": "郊外",
+"reading": "こうがい",
+"meaning": "suburb, outskirts",
+"pos": "noun",
+"examples": [
+{
+"ja": "私の家は郊外にある。",
+"en": "My house is in the suburbs."
+},
+{
+"ja": "トムは郊外に住んでいます。",
+"en": "Tom lives on the outskirts of the city."
+}
+]
+},
+{
+"id": "n4v0049",
+"word": "だめ",
+"reading": "だめ",
+"meaning": "useless, no good, hopeless",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "来ちゃだめだ。",
+"en": "You can't come."
+},
+{
+"ja": "まだめまいする？",
+"en": "Are you still dizzy?"
+}
+]
+},
+{
+"id": "n4v0050",
+"word": "売り場",
+"reading": "うりば",
+"meaning": "place where things are sold",
+"pos": "noun",
+"examples": [
+{
+"ja": "CD売り場はどこですか？",
+"en": "Where can I buy a CD?"
+},
+{
+"ja": "チケット売り場はどこでしょうか。",
+"en": "Where is the ticket window?"
+}
+]
+},
+{
+"id": "n4v0051",
+"word": "正月",
+"reading": "しょうがつ",
+"meaning": "New Year, New Year's Day",
+"pos": "noun",
+"examples": [
+{
+"ja": "お正月は何するの？",
+"en": "What are you doing for New Year's?"
+},
+{
+"ja": "お正月は何してるの？",
+"en": "What are you doing for New Year's?"
+}
+]
+},
+{
+"id": "n4v0052",
+"word": "規則",
+"reading": "きそく",
+"meaning": "rule, regulation",
+"pos": "noun",
+"examples": [
+{
+"ja": "これが新しい規則なの？",
+"en": "Is this a new rule?"
+},
+{
+"ja": "トムは規則を知らない。",
+"en": "Tom doesn't know the rules."
+}
+]
+},
+{
+"id": "n4v0053",
+"word": "うん",
+"reading": "うん",
+"meaning": "yes (informal), all right (ok)",
+"pos": "interjection",
+"examples": [
+{
+"ja": "うんと言ってよ。",
+"en": "Just say yes."
+},
+{
+"ja": "魚はうんざりだよ。",
+"en": "I'm sick of eating fish."
+}
+]
+},
+{
+"id": "n4v0054",
+"word": "発音",
+"reading": "はつおん",
+"meaning": "pronunciation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "出発した。",
+"en": "I left."
+},
+{
+"ja": "発音がいいね。",
+"en": "You have good pronunciation."
+}
+]
+},
+{
+"id": "n4v0055",
+"word": "焼く",
+"reading": "やく",
+"meaning": "to bake, to grill",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "魚を焼いてるよ。",
+"en": "I'm grilling fish."
+},
+{
+"ja": "私は日焼けをした。",
+"en": "I got a suntan."
+}
+]
+},
+{
+"id": "n4v0056",
+"word": "屋上",
+"reading": "おくじょう",
+"meaning": "rooftop",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0057",
+"word": "失礼",
+"reading": "しつれい",
+"meaning": "discourtesy, impoliteness; Excuse me",
+"pos": "noun, suru verb, na-adjective",
+"examples": [
+{
+"ja": "どうも失礼。",
+"en": "I'm sorry."
+},
+{
+"ja": "失礼な人ね。",
+"en": "You're rude."
+}
+]
+},
+{
+"id": "n4v0058",
+"word": "ごみ",
+"reading": "ごみ",
+"meaning": "trash, garbage",
+"pos": "noun",
+"examples": [
+{
+"ja": "ごみを外に出して。",
+"en": "Take out the trash."
+},
+{
+"ja": "ごみを外に出して。",
+"en": "Take the trash out."
+}
+]
+},
+{
+"id": "n4v0059",
+"word": "アフリカ",
+"reading": "アフリカ",
+"meaning": "Africa",
+"pos": "noun",
+"examples": [
+{
+"ja": "南アフリカは遠い。",
+"en": "South Africa is far away."
+},
+{
+"ja": "ナイル川はアフリカにあります。",
+"en": "The Nile is in Africa."
+}
+]
+},
+{
+"id": "n4v0060",
+"word": "点",
+"reading": "てん",
+"meaning": "mark, score, grade; point, dot",
+"pos": "noun",
+"examples": [
+{
+"ja": "早合点しないで。",
+"en": "Don't jump to conclusions."
+},
+{
+"ja": "テスト、何点だった？",
+"en": "What did you get on the test?"
+}
+]
+},
+{
+"id": "n4v0061",
+"word": "一生懸命",
+"reading": "いっしょうけんめい",
+"meaning": "very hard (as in \"to work hard\"), with utmost effort",
+"pos": "adverb, na-adjective, noun",
+"examples": [
+{
+"ja": "一生懸命働いた。",
+"en": "I worked hard."
+},
+{
+"ja": "一生懸命働いた。",
+"en": "He worked hard."
+}
+]
+},
+{
+"id": "n4v0062",
+"word": "今度",
+"reading": "こんど",
+"meaning": "now, this time, near future, one of these days, next time",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "今食事中。",
+"en": "I'm eating."
+},
+{
+"ja": "今食事中。",
+"en": "I'm eating now."
+}
+]
+},
+{
+"id": "n4v0063",
+"word": "機会",
+"reading": "きかい",
+"meaning": "chance, opportunity",
+"pos": "noun",
+"examples": [
+{
+"ja": "土いじりは好きかい？",
+"en": "Do you like gardening?"
+},
+{
+"ja": "土いじりは好きかい？",
+"en": "Do you like playing in the dirt?"
+}
+]
+},
+{
+"id": "n4v0064",
+"word": "建てる",
+"reading": "たてる",
+"meaning": "to build",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "音をたてるな。",
+"en": "Don't make noise."
+},
+{
+"ja": "音をたてるな。",
+"en": "Don't make a noise."
+}
+]
+},
+{
+"id": "n4v0065",
+"word": "複雑",
+"reading": "ふくざつ",
+"meaning": "complexity, complication",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "これには複雑な気持ちだ。",
+"en": "I have mixed feelings about this."
+},
+{
+"ja": "これはとても複雑な問題です。",
+"en": "This is a very complex issue."
+}
+]
+},
+{
+"id": "n4v0066",
+"word": "彼",
+"reading": "かれ",
+"meaning": "he, boyfriend",
+"pos": "pronoun",
+"examples": [
+{
+"ja": "彼は走る。",
+"en": "He runs."
+},
+{
+"ja": "彼を見た。",
+"en": "I saw him."
+}
+]
+},
+{
+"id": "n4v0067",
+"word": "いらっしゃる",
+"reading": "いらっしゃる",
+"meaning": "-- honorific expression for いく, くる, and いる --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "いらっしゃい。",
+"en": "Welcome."
+},
+{
+"ja": "いらっしゃい。",
+"en": "Come on in."
+}
+]
+},
+{
+"id": "n4v0068",
+"word": "布団",
+"reading": "ふとん",
+"meaning": "futon",
+"pos": "noun",
+"examples": [
+{
+"ja": "布団をたたみなさい。",
+"en": "Fold up your bedding."
+},
+{
+"ja": "布団をしまいなさい。",
+"en": "Put your bedding away."
+}
+]
+},
+{
+"id": "n4v0069",
+"word": "大事",
+"reading": "だいじ",
+"meaning": "important, valuable, serious matter",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "お大事に。",
+"en": "Take care."
+},
+{
+"ja": "お大事に。",
+"en": "Take care of yourself."
+}
+]
+},
+{
+"id": "n4v0070",
+"word": "贈り物",
+"reading": "おくりもの",
+"meaning": "a gift; a present",
+"pos": "noun",
+"examples": [
+{
+"ja": "贈り物があります。",
+"en": "I have some gifts."
+},
+{
+"ja": "すばらしい贈り物をありがとう。",
+"en": "Thank you for the wonderful gift."
+}
+]
+},
+{
+"id": "n4v0071",
+"word": "泥棒",
+"reading": "どろぼう",
+"meaning": "thief; burglar",
+"pos": "noun",
+"examples": [
+{
+"ja": "泥棒じゃないよ。",
+"en": "I'm not a thief."
+},
+{
+"ja": "持ってけ、泥棒。",
+"en": "You can have it for nothing."
+}
+]
+},
+{
+"id": "n4v0072",
+"word": "～製",
+"reading": "～せい",
+"meaning": "made in ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0073",
+"word": "注意",
+"reading": "ちゅうい",
+"meaning": "caution, attention",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "スリに注意。",
+"en": "Beware of pickpockets."
+},
+{
+"ja": "スリに注意。",
+"en": "Watch out for pickpockets."
+}
+]
+},
+{
+"id": "n4v0074",
+"word": "台風",
+"reading": "たいふう",
+"meaning": "typhoon",
+"pos": "noun",
+"examples": [
+{
+"ja": "台風が来てます。",
+"en": "A typhoon's coming."
+},
+{
+"ja": "台風が来てるって。",
+"en": "I heard a typhoon is coming."
+}
+]
+},
+{
+"id": "n4v0075",
+"word": "日",
+"reading": "ひ",
+"meaning": "sun, sunshine, day",
+"pos": "noun",
+"examples": [
+{
+"ja": "また明日。",
+"en": "See you tomorrow."
+},
+{
+"ja": "また明日。",
+"en": "Goodbye till tomorrow."
+}
+]
+},
+{
+"id": "n4v0076",
+"word": "～軒",
+"reading": "～けん",
+"meaning": "counter for houses",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0077",
+"word": "そう",
+"reading": "そう",
+"meaning": "really, (is that) so; yes, right",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "そう思う。",
+"en": "I think so."
+},
+{
+"ja": "そうなの？",
+"en": "Is that so?"
+}
+]
+},
+{
+"id": "n4v0078",
+"word": "通る",
+"reading": "とおる",
+"meaning": "to pass (by), to go through",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "その通り！",
+"en": "That's right!"
+},
+{
+"ja": "その通り！",
+"en": "That's right."
+}
+]
+},
+{
+"id": "n4v0079",
+"word": "過ぎる",
+"reading": "すぎる",
+"meaning": "to exceed, to go beyond",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "暑すぎる。",
+"en": "It's too hot."
+},
+{
+"ja": "多すぎる？",
+"en": "Is it too much?"
+}
+]
+},
+{
+"id": "n4v0080",
+"word": "レポート",
+"reading": "レポート",
+"meaning": "report",
+"pos": "",
+"examples": [
+{
+"ja": "レポートのコピー、送って。",
+"en": "Send me a copy of the report."
+},
+{
+"ja": "レポートのコピー、送って。",
+"en": "Send a copy of the report to me."
+}
+]
+},
+{
+"id": "n4v0081",
+"word": "葉",
+"reading": "は",
+"meaning": "leaf",
+"pos": "noun",
+"examples": [
+{
+"ja": "木の葉が赤くなった。",
+"en": "The leaves on the tree have turned red."
+},
+{
+"ja": "木の葉が赤くなった。",
+"en": "The leaves of the trees have turned red."
+}
+]
+},
+{
+"id": "n4v0082",
+"word": "必要",
+"reading": "ひつよう",
+"meaning": "necessary",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "紙が必要だ。",
+"en": "I need some paper."
+},
+{
+"ja": "トムが必要だ。",
+"en": "I need Tom."
+}
+]
+},
+{
+"id": "n4v0083",
+"word": "課長",
+"reading": "かちょう",
+"meaning": "section manager",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0084",
+"word": "地震",
+"reading": "じしん",
+"meaning": "earthquake",
+"pos": "noun",
+"examples": [
+{
+"ja": "地震だった？",
+"en": "Was it an earthquake?"
+},
+{
+"ja": "地震だった？",
+"en": "Was that an earthquake?"
+}
+]
+},
+{
+"id": "n4v0085",
+"word": "すると",
+"reading": "すると",
+"meaning": "and, then",
+"pos": "conjunction",
+"examples": [
+{
+"ja": "旅行はやめにすると言った。",
+"en": "He told me that the trip was off."
+},
+{
+"ja": "トムは写真映えがすると思う。",
+"en": "I think Tom is photogenic."
+}
+]
+},
+{
+"id": "n4v0086",
+"word": "止める",
+"reading": "やめる",
+"meaning": "to end, to stop",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "もう止めて！",
+"en": "Now stop!"
+},
+{
+"ja": "車を止めて。",
+"en": "Stop the car."
+}
+]
+},
+{
+"id": "n4v0087",
+"word": "ガラス",
+"reading": "ガラス",
+"meaning": "glass, pane",
+"pos": "noun",
+"examples": [
+{
+"ja": "フロントガラスをふきますか。",
+"en": "Should I clean your windshield?"
+},
+{
+"ja": "ビールびんはガラスでできている。",
+"en": "Beer bottles are made of glass."
+}
+]
+},
+{
+"id": "n4v0088",
+"word": "～学部",
+"reading": "～がくぶ",
+"meaning": "department of a university",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0089",
+"word": "厳しい",
+"reading": "きびしい",
+"meaning": "hard; rigorous; strict",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "厳しい冬だった。",
+"en": "It was a harsh winter."
+},
+{
+"ja": "厳しい冬だった。",
+"en": "We had a difficult winter."
+}
+]
+},
+{
+"id": "n4v0090",
+"word": "エスカレーター",
+"reading": "エスカレーター",
+"meaning": "escalator",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0091",
+"word": "人口",
+"reading": "じんこう",
+"meaning": "population",
+"pos": "noun",
+"examples": [
+{
+"ja": "フランスの人口は何人ですか？",
+"en": "What is the population of France?"
+},
+{
+"ja": "東京の人口は一千万人以上だ。",
+"en": "Tokyo has a population of over ten million."
+}
+]
+},
+{
+"id": "n4v0092",
+"word": "月",
+"reading": "つき",
+"meaning": "moon",
+"pos": "noun",
+"examples": [
+{
+"ja": "月見て！",
+"en": "Look at the moon."
+},
+{
+"ja": "月が出た。",
+"en": "The moon is out."
+}
+]
+},
+{
+"id": "n4v0093",
+"word": "絹",
+"reading": "きぬ",
+"meaning": "silk",
+"pos": "noun",
+"examples": [
+{
+"ja": "これは本物の絹ですか？",
+"en": "Is this real silk?"
+}
+]
+},
+{
+"id": "n4v0094",
+"word": "ちっとも",
+"reading": "ちっとも",
+"meaning": "not at all (neg. verb)",
+"pos": "adverb",
+"examples": [
+{
+"ja": "ちっとも気にしてない。",
+"en": "I'm not the least bit worried about it."
+},
+{
+"ja": "私にはちっともわからん。",
+"en": "It's beyond me."
+}
+]
+},
+{
+"id": "n4v0095",
+"word": "深い",
+"reading": "ふかい",
+"meaning": "deep, profound",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "どのくらい深い？",
+"en": "How deep?"
+},
+{
+"ja": "注意深く見なさい。",
+"en": "Watch carefully."
+}
+]
+},
+{
+"id": "n4v0096",
+"word": "壊れる",
+"reading": "こわれる",
+"meaning": "to be broken, to break",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "壊れてないよ。",
+"en": "It isn't broken."
+},
+{
+"ja": "壊れてないよ。",
+"en": "It's not broken."
+}
+]
+},
+{
+"id": "n4v0097",
+"word": "揺れる",
+"reading": "ゆれる",
+"meaning": "to shake, to sway",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "今、揺れなかった？",
+"en": "Was that just an earthquake?"
+},
+{
+"ja": "今、揺れなかった？",
+"en": "Did you just feel an earthquake?"
+}
+]
+},
+{
+"id": "n4v0098",
+"word": "落る",
+"reading": "おちる",
+"meaning": "to fall, to drop",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "落ち着け！",
+"en": "Calm down!"
+},
+{
+"ja": "落ち着け！",
+"en": "Calm down."
+}
+]
+},
+{
+"id": "n4v0099",
+"word": "できるだけ",
+"reading": "できるだけ",
+"meaning": "if at all possible, as much as possible",
+"pos": "expression, adverb, no-adjective",
+"examples": [
+{
+"ja": "できるだけ早くね。",
+"en": "Be as quick as possible."
+},
+{
+"ja": "できるだけ早く来ます。",
+"en": "I'll come as soon as I can."
+}
+]
+},
+{
+"id": "n4v0100",
+"word": "悲しい",
+"reading": "かなしい",
+"meaning": "sad, sorrowful",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "悲しい。",
+"en": "How sad!"
+},
+{
+"ja": "悲しい。",
+"en": "I'm sad."
+}
+]
+},
+{
+"id": "n4v0101",
+"word": "中学校",
+"reading": "ちゅうがっこう",
+"meaning": "junior high school pupil",
+"pos": "noun",
+"examples": [
+{
+"ja": "中学校は家から遠かった？",
+"en": "Was your junior high school far from your home?"
+}
+]
+},
+{
+"id": "n4v0102",
+"word": "ガス",
+"reading": "ガス",
+"meaning": "gas",
+"pos": "noun",
+"examples": [
+{
+"ja": "ガスを止めろ。",
+"en": "Turn off the gas."
+},
+{
+"ja": "ガスは止めた？",
+"en": "Did you turn off the gas?"
+}
+]
+},
+{
+"id": "n4v0103",
+"word": "祈る",
+"reading": "いのる",
+"meaning": "to pray; to wish",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "お祈りしましょう。",
+"en": "Let's pray."
+},
+{
+"ja": "トムは祈っている。",
+"en": "Tom is praying."
+}
+]
+},
+{
+"id": "n4v0104",
+"word": "盛ん",
+"reading": "さかん",
+"meaning": "prosperous, active, thriving",
+"pos": "na-adjective",
+"examples": []
+},
+{
+"id": "n4v0105",
+"word": "アルバイト",
+"reading": "アルバイト",
+"meaning": "part-time job",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "私もアルバイトしたいなあ。",
+"en": "I want to have a part-time job, too."
+},
+{
+"ja": "アルバイトを見つけなくては。",
+"en": "I have to find a part-time job."
+}
+]
+},
+{
+"id": "n4v0106",
+"word": "起こす",
+"reading": "おこす",
+"meaning": "to wake (someone) up",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "何が起こったの？",
+"en": "What happened?"
+},
+{
+"ja": "何が起こったの？",
+"en": "What's happened?"
+}
+]
+},
+{
+"id": "n4v0107",
+"word": "致す",
+"reading": "いたす",
+"meaning": "-- extra-modest expression for する --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "どう致しまして。",
+"en": "You're welcome."
+},
+{
+"ja": "意見が一致している。",
+"en": "We agree."
+}
+]
+},
+{
+"id": "n4v0108",
+"word": "噛む",
+"reading": "かむ",
+"meaning": "to bite, to chew",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "噛んだ。",
+"en": "I bit."
+},
+{
+"ja": "噛みついた。",
+"en": "I bit."
+}
+]
+},
+{
+"id": "n4v0109",
+"word": "赤ちゃん",
+"reading": "あかちゃん",
+"meaning": "baby, infant",
+"pos": "noun",
+"examples": [
+{
+"ja": "赤ちゃんできたの？",
+"en": "Are you pregnant?"
+},
+{
+"ja": "トムは赤ちゃんなんだ。",
+"en": "Tom is a baby."
+}
+]
+},
+{
+"id": "n4v0110",
+"word": "浅い",
+"reading": "あさい",
+"meaning": "shallow, superficial",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "この池は浅いです。",
+"en": "This pond is shallow."
+},
+{
+"ja": "トムは浅はかだと思うよ。",
+"en": "I think Tom is shallow."
+}
+]
+},
+{
+"id": "n4v0111",
+"word": "うそ",
+"reading": "嘘",
+"meaning": "lie",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "うそを言うな。",
+"en": "Don't tell lies."
+},
+{
+"ja": "もうそれで十分だ。",
+"en": "That'll do."
+}
+]
+},
+{
+"id": "n4v0112",
+"word": "小説",
+"reading": "しょうせつ",
+"meaning": "novel",
+"pos": "noun",
+"examples": [
+{
+"ja": "この小説はつまらない。",
+"en": "This novel is boring."
+},
+{
+"ja": "トムは小説を読んでいる。",
+"en": "Tom is reading a novel."
+}
+]
+},
+{
+"id": "n4v0113",
+"word": "親",
+"reading": "おや",
+"meaning": "a parent",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは親切だ。",
+"en": "Tom is kind."
+},
+{
+"ja": "私は母親です。",
+"en": "I'm a mother."
+}
+]
+},
+{
+"id": "n4v0114",
+"word": "それに",
+"reading": "それに",
+"meaning": "moreover; besides",
+"pos": "conjunction",
+"examples": [
+{
+"ja": "それについて教えて。",
+"en": "Tell me about it."
+},
+{
+"ja": "それに近づかないで。",
+"en": "Stay away from it."
+}
+]
+},
+{
+"id": "n4v0115",
+"word": "西洋",
+"reading": "せいよう",
+"meaning": "the West, Western countries",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0116",
+"word": "思う",
+"reading": "おもう",
+"meaning": "to think, to feel",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "そう思う。",
+"en": "I think so."
+},
+{
+"ja": "どう思う？",
+"en": "What do you think?"
+}
+]
+},
+{
+"id": "n4v0117",
+"word": "パート (タイム)",
+"reading": "パート (タイム)",
+"meaning": "part time (esp. female part time employees)",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0118",
+"word": "時代",
+"reading": "じだい",
+"meaning": "age, period, epoch, era",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは高校時代の友人です。",
+"en": "Tom and I went to the same high school."
+},
+{
+"ja": "今の時代、何でもありだからね。",
+"en": "In this day and age, anything's possible."
+}
+]
+},
+{
+"id": "n4v0119",
+"word": "申し上げる",
+"reading": "もうしあげる",
+"meaning": "(humble)to say, to tell",
+"pos": "ichidan verb",
+"examples": []
+},
+{
+"id": "n4v0120",
+"word": "～式",
+"reading": "～しき",
+"meaning": "~ ceremony; ~ style",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0121",
+"word": "出席",
+"reading": "しゅっせきする",
+"meaning": "attendance",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "出てけ！",
+"en": "Get out!"
+},
+{
+"ja": "上出来！",
+"en": "Well done!"
+}
+]
+},
+{
+"id": "n4v0122",
+"word": "～家",
+"reading": "～か",
+"meaning": "person who is specialized in ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0123",
+"word": "迎える",
+"reading": "むかえる",
+"meaning": "to welcome; to meet; to greet",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "迎えに来て。",
+"en": "Come pick me up."
+},
+{
+"ja": "迎えが来たよ。",
+"en": "Your ride's here."
+}
+]
+},
+{
+"id": "n4v0124",
+"word": "触る",
+"reading": "さわる",
+"meaning": "to touch, to feel",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "触るな！",
+"en": "Hands off."
+},
+{
+"ja": "触るな！",
+"en": "Don't touch it."
+}
+]
+},
+{
+"id": "n4v0125",
+"word": "建て",
+"reading": "～だて",
+"meaning": "~ storied, separate housing",
+"pos": "suffix",
+"examples": [
+{
+"ja": "トムがこれを建てた。",
+"en": "Tom built this."
+},
+{
+"ja": "お前のために建てたんだぞ。",
+"en": "I built this for you."
+}
+]
+},
+{
+"id": "n4v0126",
+"word": "社長",
+"reading": "しゃちょう",
+"meaning": "president of a company",
+"pos": "noun",
+"examples": [
+{
+"ja": "社長はどこですか。",
+"en": "Where's the boss?"
+},
+{
+"ja": "社長はどこですか。",
+"en": "Where's the president?"
+}
+]
+},
+{
+"id": "n4v0127",
+"word": "動物園",
+"reading": "どうぶつえん",
+"meaning": "zoo",
+"pos": "noun",
+"examples": [
+{
+"ja": "動物園に行こう。",
+"en": "Let's go to the zoo."
+},
+{
+"ja": "私は動物園へ行った。",
+"en": "I went to the zoo."
+}
+]
+},
+{
+"id": "n4v0128",
+"word": "捕まえる",
+"reading": "つかまえる",
+"meaning": "to catch, to arrest",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "捕まえた。",
+"en": "Got it!"
+},
+{
+"ja": "トムを捕まえろ。",
+"en": "Grab Tom."
+}
+]
+},
+{
+"id": "n4v0129",
+"word": "季節",
+"reading": "きせつ",
+"meaning": "season (in reference to weather)",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "スキーの季節です。",
+"en": "It's the ski season."
+},
+{
+"ja": "イチゴの季節です。",
+"en": "It's strawberry season."
+}
+]
+},
+{
+"id": "n4v0130",
+"word": "寄る",
+"reading": "よる",
+"meaning": "to stop by",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "耳寄りな話がある。",
+"en": "I've got an attractive proposition for you."
+},
+{
+"ja": "寄りかかっていいよ。",
+"en": "Lean on me."
+}
+]
+},
+{
+"id": "n4v0131",
+"word": "決まる",
+"reading": "きまる",
+"meaning": "to be set; fixed (v.i.)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "話は決まった。",
+"en": "Let's leave it at that."
+},
+{
+"ja": "これで決まりだ。",
+"en": "This is it."
+}
+]
+},
+{
+"id": "n4v0132",
+"word": "開く",
+"reading": "ひらく",
+"meaning": "to open; to hold (an event)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "開けろ。",
+"en": "Open up."
+},
+{
+"ja": "開けてくれ。",
+"en": "Open up."
+}
+]
+},
+{
+"id": "n4v0133",
+"word": "逃げる",
+"reading": "にげる",
+"meaning": "to escape, to run away",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "逃げたさ。",
+"en": "I ran away."
+},
+{
+"ja": "逃げるな。",
+"en": "Don't run off."
+}
+]
+},
+{
+"id": "n4v0134",
+"word": "だから",
+"reading": "だから",
+"meaning": "so; therefore",
+"pos": "conjunction",
+"examples": [
+{
+"ja": "だから何？",
+"en": "What's your point?"
+},
+{
+"ja": "だから、なに？",
+"en": "So what are you implying?"
+}
+]
+},
+{
+"id": "n4v0135",
+"word": "残念",
+"reading": "ざんねん",
+"meaning": "regret; regrettable",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "残念だ！",
+"en": "What a pity!"
+},
+{
+"ja": "残念ですが。",
+"en": "That's too bad."
+}
+]
+},
+{
+"id": "n4v0136",
+"word": "畳",
+"reading": "たたみ",
+"meaning": "tatami mat (Japanese straw mat)",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0137",
+"word": "丁寧",
+"reading": "ていねい",
+"meaning": "polite, courteous, careful",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "丁寧におじぎをしました。",
+"en": "I bowed politely."
+},
+{
+"ja": "もっと丁寧にやらないといけませんよ。",
+"en": "It must be done more carefully."
+}
+]
+},
+{
+"id": "n4v0138",
+"word": "地理",
+"reading": "ちり",
+"meaning": "geography",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは地理の先生です。",
+"en": "Tom is a geography teacher."
+},
+{
+"ja": "私はボストンの地理にあまり明るくない。",
+"en": "I don't know my way around Boston."
+}
+]
+},
+{
+"id": "n4v0139",
+"word": "さっき",
+"reading": "さっき",
+"meaning": "a little while ago",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "トムはさった。",
+"en": "Tom left."
+},
+{
+"ja": "トムはさった。",
+"en": "Tom has left."
+}
+]
+},
+{
+"id": "n4v0140",
+"word": "怖い",
+"reading": "こわい",
+"meaning": "scary, frightening",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "怖いよ。",
+"en": "I'm afraid."
+},
+{
+"ja": "怖いよ。",
+"en": "I'm scared."
+}
+]
+},
+{
+"id": "n4v0141",
+"word": "包む",
+"reading": "つつむ",
+"meaning": "to wrap, to cover",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "それ包んで。",
+"en": "Wrap that up."
+},
+{
+"ja": "それを包んで下さい。",
+"en": "Please wrap it."
+}
+]
+},
+{
+"id": "n4v0142",
+"word": "なるべく",
+"reading": "なるべく",
+"meaning": "if possible, as much as possible",
+"pos": "adverb",
+"examples": [
+{
+"ja": "なるべくしてなった。",
+"en": "It was bound to happen."
+},
+{
+"ja": "なるべく早く行くよ。",
+"en": "I'll come as soon as I can."
+}
+]
+},
+{
+"id": "n4v0143",
+"word": "無理",
+"reading": "むり",
+"meaning": "unreasonable, impossible",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "もう無理。",
+"en": "I can't stand it."
+},
+{
+"ja": "無理だよ！",
+"en": "This is impossible."
+}
+]
+},
+{
+"id": "n4v0144",
+"word": "サンドイッチ",
+"reading": "サンドイッチ",
+"meaning": "sandwich",
+"pos": "noun",
+"examples": [
+{
+"ja": "サンドイッチはいかが？",
+"en": "How about a sandwich?"
+},
+{
+"ja": "大きなサンドイッチね。",
+"en": "That's a big sandwich."
+}
+]
+},
+{
+"id": "n4v0145",
+"word": "会議室",
+"reading": "かいぎしつ",
+"meaning": "conference room",
+"pos": "noun",
+"examples": [
+{
+"ja": "会議室はどこ？",
+"en": "Where is the meeting room?"
+},
+{
+"ja": "会議室はどこ？",
+"en": "Where's the conference room?"
+}
+]
+},
+{
+"id": "n4v0146",
+"word": "品物",
+"reading": "しなもの",
+"meaning": "goods",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0147",
+"word": "人形",
+"reading": "にんぎょう",
+"meaning": "doll, figure",
+"pos": "noun",
+"examples": [
+{
+"ja": "それは日本人形だ。",
+"en": "That is a Japanese doll."
+},
+{
+"ja": "この人形は私のです。",
+"en": "This doll belongs to me."
+}
+]
+},
+{
+"id": "n4v0148",
+"word": "利用",
+"reading": "りよう",
+"meaning": "use, utilization",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "あそこで自転車を借りよう。",
+"en": "Let's rent a bike there."
+},
+{
+"ja": "あそこで自転車を借りよう。",
+"en": "Let's rent bicycles over there."
+}
+]
+},
+{
+"id": "n4v0149",
+"word": "飾る",
+"reading": "かざる",
+"meaning": "to decorate, to adorn",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "飾りつけしたのは私じゃありません。",
+"en": "I didn't decorate it."
+},
+{
+"ja": "トムは飾らないメアリーが好きなんだよ。",
+"en": "Tom likes Mary just the way she is."
+}
+]
+},
+{
+"id": "n4v0150",
+"word": "止める",
+"reading": "とめる",
+"meaning": "to stop (something)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "もう止めて！",
+"en": "Now stop!"
+},
+{
+"ja": "車を止めて。",
+"en": "Stop the car."
+}
+]
+},
+{
+"id": "n4v0151",
+"word": "恥ずかしい",
+"reading": "はずかしい",
+"meaning": "ashamed, embarrassed",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "気恥ずかしいな。",
+"en": "I'm embarrassed."
+},
+{
+"ja": "恥ずかしいなぁ！",
+"en": "How embarrassing!"
+}
+]
+},
+{
+"id": "n4v0152",
+"word": "いくら～ても",
+"reading": "いくら～ても",
+"meaning": "however much one may ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0153",
+"word": "用事",
+"reading": "ようじ",
+"meaning": "business to take care of; tasks; errands",
+"pos": "noun",
+"examples": [
+{
+"ja": "今日用事あるの？",
+"en": "Is there anything you need to do today?"
+},
+{
+"ja": "つまようじをください。",
+"en": "Give me a toothpick."
+}
+]
+},
+{
+"id": "n4v0154",
+"word": "ビル",
+"reading": "ビル",
+"meaning": "(abbr.) building",
+"pos": "noun",
+"examples": [
+{
+"ja": "あのビルのとなりです。",
+"en": "It's next to that building."
+},
+{
+"ja": "そのビルの後ろですよ。",
+"en": "It's at the back of the building."
+}
+]
+},
+{
+"id": "n4v0155",
+"word": "けんかする",
+"reading": "けんかする",
+"meaning": "quarrel",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0156",
+"word": "頑張る",
+"reading": "がんばる",
+"meaning": "to try one's best, to try hard, to persist",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "頑張れ！",
+"en": "Hang on!"
+},
+{
+"ja": "頑張れ！",
+"en": "Go for it."
+}
+]
+},
+{
+"id": "n4v0157",
+"word": "投げる",
+"reading": "なげる",
+"meaning": "to pitch, to cast away",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "投げ出すな。",
+"en": "Don't throw in the towel."
+},
+{
+"ja": "そのボール投げて。",
+"en": "Pitch the ball."
+}
+]
+},
+{
+"id": "n4v0158",
+"word": "故障",
+"reading": "こしょうする",
+"meaning": "breakdown",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "テレビが故障した。",
+"en": "The TV is broken."
+},
+{
+"ja": "事故にあいました。",
+"en": "I had an accident."
+}
+]
+},
+{
+"id": "n4v0159",
+"word": "力",
+"reading": "ちから",
+"meaning": "strength, power",
+"pos": "noun",
+"examples": [
+{
+"ja": "力が出ません。",
+"en": "I feel lethargic."
+},
+{
+"ja": "名前を入力して。",
+"en": "Input your name."
+}
+]
+},
+{
+"id": "n4v0160",
+"word": "受ける",
+"reading": "うける",
+"meaning": "to take (an examination, interview, etc.); to receive",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "私も受けました。",
+"en": "I've received it, too."
+},
+{
+"ja": "真に受けなるなよ。",
+"en": "Don't take it seriously."
+}
+]
+},
+{
+"id": "n4v0161",
+"word": "気分",
+"reading": "きぶん",
+"meaning": "feeling, mood",
+"pos": "noun",
+"examples": [
+{
+"ja": "気分が悪い。",
+"en": "I feel bad."
+},
+{
+"ja": "気分が悪い。",
+"en": "I feel sick."
+}
+]
+},
+{
+"id": "n4v0162",
+"word": "間違える",
+"reading": "まちがえる",
+"meaning": "to make a mistake",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "間違えた。",
+"en": "I made a mistake."
+},
+{
+"ja": "間違えました。",
+"en": "I made a mistake."
+}
+]
+},
+{
+"id": "n4v0163",
+"word": "そんな",
+"reading": "そんな",
+"meaning": "such, like that, that sort of",
+"pos": "pre-noun adjective",
+"examples": [
+{
+"ja": "そんなバカな！",
+"en": "No way!"
+},
+{
+"ja": "そんなものだよ。",
+"en": "It's normal."
+}
+]
+},
+{
+"id": "n4v0164",
+"word": "星",
+"reading": "ほし",
+"meaning": "star",
+"pos": "noun",
+"examples": [
+{
+"ja": "図星です。",
+"en": "That's it."
+},
+{
+"ja": "図星です。",
+"en": "You guessed right."
+}
+]
+},
+{
+"id": "n4v0165",
+"word": "場合",
+"reading": "ばあい",
+"meaning": "case, situation",
+"pos": "noun",
+"examples": [
+{
+"ja": "雨の場合私は行かない。",
+"en": "I won't go if it rains."
+},
+{
+"ja": "雨の場合私は行かない。",
+"en": "In case it rains, I won't go."
+}
+]
+},
+{
+"id": "n4v0166",
+"word": "やっと",
+"reading": "やっと",
+"meaning": "at last, finally",
+"pos": "adverb",
+"examples": [
+{
+"ja": "やった。",
+"en": "I did it."
+},
+{
+"ja": "やった。",
+"en": "We did it."
+}
+]
+},
+{
+"id": "n4v0167",
+"word": "足りる",
+"reading": "たりる",
+"meaning": "to be sufficient; to be enough",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "これで足りる？",
+"en": "Is this enough?"
+},
+{
+"ja": "事足りないよ。",
+"en": "It isn't enough."
+}
+]
+},
+{
+"id": "n4v0168",
+"word": "行う",
+"reading": "おこなう",
+"meaning": "to carry out; to conduct (typically used in written language)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "行くよ。",
+"en": "I'll go."
+},
+{
+"ja": "行くよ。",
+"en": "Let's go!"
+}
+]
+},
+{
+"id": "n4v0169",
+"word": "ぶどう",
+"reading": "ぶどう",
+"meaning": "grapes",
+"pos": "noun",
+"examples": [
+{
+"ja": "それワインじゃなくてぶどうジュースだよ。",
+"en": "That isn't wine. It's grape juice."
+},
+{
+"ja": "それワインじゃなくてぶどうジュースだよ。",
+"en": "That's not wine. It's grape juice."
+}
+]
+},
+{
+"id": "n4v0170",
+"word": "無くなる",
+"reading": "なくなる",
+"meaning": "to disappear, to get lost",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "時々、切なくなるの。",
+"en": "I feel sad every now and then."
+},
+{
+"ja": "電車に間に合わなくなるよ。",
+"en": "You'll miss the train."
+}
+]
+},
+{
+"id": "n4v0171",
+"word": "準備",
+"reading": "じゅんびする",
+"meaning": "prepare",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "準備できてる？",
+"en": "Are you ready?"
+},
+{
+"ja": "準備できてる？",
+"en": "Are you guys ready?"
+}
+]
+},
+{
+"id": "n4v0172",
+"word": "世界",
+"reading": "せかい",
+"meaning": "world",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は世界市民である。",
+"en": "I'm a citizen of the world."
+},
+{
+"ja": "それは大きな世界です。",
+"en": "It's a big world."
+}
+]
+},
+{
+"id": "n4v0173",
+"word": "住所",
+"reading": "じゅうしょ",
+"meaning": "address; place of residence",
+"pos": "noun",
+"examples": [
+{
+"ja": "これが住所です。",
+"en": "Here's the address."
+},
+{
+"ja": "住所はどこなの？",
+"en": "What's your address?"
+}
+]
+},
+{
+"id": "n4v0174",
+"word": "再来月",
+"reading": "さらいげつ",
+"meaning": "the month after next",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "また再来週。",
+"en": "See you in two weeks."
+},
+{
+"ja": "また再来週。",
+"en": "See you the week after next week."
+}
+]
+},
+{
+"id": "n4v0175",
+"word": "林",
+"reading": "はやし",
+"meaning": "woods, forest",
+"pos": "noun",
+"examples": [
+{
+"ja": "森林の空気はおいしい。",
+"en": "The air is wonderful in the woods."
+}
+]
+},
+{
+"id": "n4v0176",
+"word": "倍",
+"reading": "ばい",
+"meaning": "double",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "８は２の４倍です。",
+"en": "Eight is four times two."
+},
+{
+"ja": "８は４の２倍です。",
+"en": "Eight is two times four."
+}
+]
+},
+{
+"id": "n4v0177",
+"word": "痩せる",
+"reading": "やせる",
+"meaning": "to lose weight",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "痩せたいの？",
+"en": "Do you want to slim down?"
+},
+{
+"ja": "今週は痩せたよ。",
+"en": "I lost weight this week."
+}
+]
+},
+{
+"id": "n4v0178",
+"word": "線",
+"reading": "せん",
+"meaning": "line, wire",
+"pos": "noun",
+"examples": [
+{
+"ja": "いい線いってるよ。",
+"en": "I think you're on the right track."
+},
+{
+"ja": "紙に線を引きなさい。",
+"en": "Draw a line on the paper."
+}
+]
+},
+{
+"id": "n4v0179",
+"word": "戦争",
+"reading": "せんそう",
+"meaning": "war",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "戦争はよくない。",
+"en": "War isn't good."
+},
+{
+"ja": "トムは戦えない。",
+"en": "Tom can't fight."
+}
+]
+},
+{
+"id": "n4v0180",
+"word": "決める",
+"reading": "きめる",
+"meaning": "to decide (v.t.)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "決めました。",
+"en": "I've decided."
+},
+{
+"ja": "決めました。",
+"en": "I made my decision."
+}
+]
+},
+{
+"id": "n4v0181",
+"word": "調べる",
+"reading": "しらべる",
+"meaning": "to check; to look up; to inquire; to search",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "調べてみるよ。",
+"en": "I'll look into it."
+},
+{
+"ja": "調べてみるよ。",
+"en": "I'm going to look into it."
+}
+]
+},
+{
+"id": "n4v0182",
+"word": "寝坊",
+"reading": "ねぼう",
+"meaning": "sleeping in late",
+"pos": "noun, suru verb, na-adjective, no-adjective",
+"examples": [
+{
+"ja": "寝たら？",
+"en": "Why don't you go to bed?"
+},
+{
+"ja": "寝るなよ。",
+"en": "Stay awake."
+}
+]
+},
+{
+"id": "n4v0183",
+"word": "パパ",
+"reading": "パパ",
+"meaning": "papa, daddy",
+"pos": "noun",
+"examples": [
+{
+"ja": "パパ、どこ？",
+"en": "Where's my daddy?"
+},
+{
+"ja": "パパ、おやすみ。",
+"en": "Good night, Dad."
+}
+]
+},
+{
+"id": "n4v0184",
+"word": "光る",
+"reading": "ひかる",
+"meaning": "to shine, to glitter",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "私、日光アレルギーなの。",
+"en": "I'm allergic to sunlight."
+}
+]
+},
+{
+"id": "n4v0185",
+"word": "夫",
+"reading": "おっと",
+"meaning": "husband",
+"pos": "noun",
+"examples": [
+{
+"ja": "食べ物、買おっと。",
+"en": "I'll buy some food."
+},
+{
+"ja": "食べ物、買おっと。",
+"en": "I'm going to buy food."
+}
+]
+},
+{
+"id": "n4v0186",
+"word": "雲",
+"reading": "くも",
+"meaning": "cloud",
+"pos": "noun",
+"examples": [
+{
+"ja": "雨雲が出てるよ。",
+"en": "Those are rain clouds."
+},
+{
+"ja": "雨雲のようだね。",
+"en": "Those look like rain clouds."
+}
+]
+},
+{
+"id": "n4v0187",
+"word": "坂",
+"reading": "さか",
+"meaning": "slope, hill",
+"pos": "noun",
+"examples": [
+{
+"ja": "それはとても急な坂です。",
+"en": "It's a very steep slope."
+},
+{
+"ja": "この道は上り坂になっている。",
+"en": "This is an uphill road."
+}
+]
+},
+{
+"id": "n4v0188",
+"word": "～(て) しまう",
+"reading": "～(て) しまう",
+"meaning": "to end up ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0189",
+"word": "飛行場",
+"reading": "ひこうじょう",
+"meaning": "airport",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0190",
+"word": "柔道",
+"reading": "じゅうどう",
+"meaning": "judo",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0191",
+"word": "決して",
+"reading": "けっして",
+"meaning": "never",
+"pos": "adverb",
+"examples": [
+{
+"ja": "日本人ならそんなことはけっしてしないでしょう。",
+"en": "A Japanese person would never do such a thing."
+}
+]
+},
+{
+"id": "n4v0192",
+"word": "事務所",
+"reading": "じむしょ",
+"meaning": "office",
+"pos": "noun",
+"examples": [
+{
+"ja": "事務所にいます。",
+"en": "I'm in my office."
+},
+{
+"ja": "事務所にいます。",
+"en": "I'm at the office."
+}
+]
+},
+{
+"id": "n4v0193",
+"word": "連絡",
+"reading": "れんらく",
+"meaning": "communication, contact, connection",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "連絡してね。",
+"en": "Keep in touch."
+},
+{
+"ja": "連絡ちょうだい！",
+"en": "Keep in touch!"
+}
+]
+},
+{
+"id": "n4v0194",
+"word": "小学校",
+"reading": "しょうがっこう",
+"meaning": "elementary school",
+"pos": "noun",
+"examples": [
+{
+"ja": "あなたは小学校に通っているの？",
+"en": "Do you go to an elementary school?"
+},
+{
+"ja": "この本はね、小学校の時に読んだよ。",
+"en": "I read this book when I was in elementary school."
+}
+]
+},
+{
+"id": "n4v0195",
+"word": "客",
+"reading": "きゃく",
+"meaning": "guest, customer",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは客だ。",
+"en": "Tom is a guest."
+},
+{
+"ja": "客足が遠のいた。",
+"en": "Customers stopped coming to our shop."
+}
+]
+},
+{
+"id": "n4v0196",
+"word": "昔",
+"reading": "むかし",
+"meaning": "old days; past",
+"pos": "noun, no-adjective, adverb",
+"examples": [
+{
+"ja": "昔の写真だよ。",
+"en": "It's an old picture."
+},
+{
+"ja": "昔はよかった。",
+"en": "I've seen better days."
+}
+]
+},
+{
+"id": "n4v0197",
+"word": "美しい",
+"reading": "うつくしい",
+"meaning": "beautiful, lovely",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "私は美しい。",
+"en": "I'm beautiful."
+},
+{
+"ja": "人生は美しい。",
+"en": "Life is beautiful."
+}
+]
+},
+{
+"id": "n4v0198",
+"word": "捨てる",
+"reading": "すてる",
+"meaning": "throw away (trash), dump, discard",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "捨てよう。",
+"en": "Let's chuck it."
+},
+{
+"ja": "捨てよう。",
+"en": "Let's get rid of it."
+}
+]
+},
+{
+"id": "n4v0199",
+"word": "なさる",
+"reading": "なさる",
+"meaning": "-- honorific expression for する --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "行きなさい。",
+"en": "Go."
+},
+{
+"ja": "起きなさい！",
+"en": "Get up."
+}
+]
+},
+{
+"id": "n4v0200",
+"word": "事",
+"reading": "こと",
+"meaning": "thing(s), matter(s), fact",
+"pos": "noun",
+"examples": [
+{
+"ja": "火事だ！",
+"en": "Fire!"
+},
+{
+"ja": "お見事！",
+"en": "Good job!"
+}
+]
+},
+{
+"id": "n4v0201",
+"word": "どんどん",
+"reading": "どんどん",
+"meaning": "quickly and steadily; at a rapid pace",
+"pos": "adverb",
+"examples": [
+{
+"ja": "風がどんどん強くなった。",
+"en": "The wind got stronger and stronger."
+},
+{
+"ja": "風がどんどん強くなった。",
+"en": "The wind grew stronger and stronger."
+}
+]
+},
+{
+"id": "n4v0202",
+"word": "試合",
+"reading": "しあい",
+"meaning": "match, game, competition",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "物は試し。",
+"en": "You'll never know unless you try."
+},
+{
+"ja": "物は試し。",
+"en": "Don't knock it till you've tried it."
+}
+]
+},
+{
+"id": "n4v0203",
+"word": "適当",
+"reading": "てきとう",
+"meaning": "fitness, suitability",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "適当にやって。",
+"en": "Let's just do it."
+},
+{
+"ja": "適当にやって。",
+"en": "Let's just wing it."
+}
+]
+},
+{
+"id": "n4v0204",
+"word": "素晴らしい",
+"reading": "すばらしい",
+"meaning": "wonderful; terrific",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "すばらしい天気ですね。",
+"en": "Beautiful day, isn't it?"
+},
+{
+"ja": "すばらしい天気ですね。",
+"en": "Great weather, isn't it?"
+}
+]
+},
+{
+"id": "n4v0205",
+"word": "美術館",
+"reading": "びじゅつかん",
+"meaning": "art gallery, art museum",
+"pos": "noun",
+"examples": [
+{
+"ja": "今日は美術館に行くんだ。",
+"en": "I'll go to a museum today."
+},
+{
+"ja": "今日は美術館に行くんだ。",
+"en": "I'll visit a museum today."
+}
+]
+},
+{
+"id": "n4v0206",
+"word": "文法",
+"reading": "ぶんぽう",
+"meaning": "grammar",
+"pos": "noun",
+"examples": [
+{
+"ja": "文法の本ならあるよ。",
+"en": "I have a grammar book."
+},
+{
+"ja": "文法はとても大事だ。",
+"en": "Grammar is very important."
+}
+]
+},
+{
+"id": "n4v0207",
+"word": "終わり",
+"reading": "おわり",
+"meaning": "end",
+"pos": "noun",
+"examples": [
+{
+"ja": "終わりはない。",
+"en": "It never ends."
+},
+{
+"ja": "もう終わりです。",
+"en": "Time is up."
+}
+]
+},
+{
+"id": "n4v0208",
+"word": "壁",
+"reading": "かべ",
+"meaning": "wall",
+"pos": "noun",
+"examples": [
+{
+"ja": "壁に耳あり。",
+"en": "Walls have ears."
+},
+{
+"ja": "壁にもたれるな。",
+"en": "Don't lean against the wall."
+}
+]
+},
+{
+"id": "n4v0209",
+"word": "一度",
+"reading": "いちど",
+"meaning": "once, one time",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "一人だ。",
+"en": "I'm alone."
+},
+{
+"ja": "もう一回。",
+"en": "Once again."
+}
+]
+},
+{
+"id": "n4v0210",
+"word": "お礼",
+"reading": "おれい",
+"meaning": "expression of gratitude; thanking; gift of appreciation; bow",
+"pos": "noun",
+"examples": [
+{
+"ja": "お礼が言いたいです。",
+"en": "I want to say thank you."
+},
+{
+"ja": "お礼が言いたいです。",
+"en": "I would like to thank you."
+}
+]
+},
+{
+"id": "n4v0211",
+"word": "親切",
+"reading": "しんせつ",
+"meaning": "kindness",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "トムは親切だ。",
+"en": "Tom is kind."
+},
+{
+"ja": "なんて親切なの！",
+"en": "How nice of you!"
+}
+]
+},
+{
+"id": "n4v0212",
+"word": "知らせる",
+"reading": "しらせる",
+"meaning": "to notify",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "私に知らせて。",
+"en": "Let me know."
+},
+{
+"ja": "トムに知らせろ。",
+"en": "Let Tom know."
+}
+]
+},
+{
+"id": "n4v0213",
+"word": "歯医者",
+"reading": "はいしゃ",
+"meaning": "dentist",
+"pos": "noun",
+"examples": [
+{
+"ja": "歯医者に行かないと。",
+"en": "I've got to see a dentist."
+},
+{
+"ja": "歯医者に行った方がいいよ。",
+"en": "You ought to see a dentist."
+}
+]
+},
+{
+"id": "n4v0214",
+"word": "熱心",
+"reading": "ねっしん",
+"meaning": "enthusiasm",
+"pos": "na-adjective, noun",
+"examples": []
+},
+{
+"id": "n4v0215",
+"word": "始める",
+"reading": "はじめる",
+"meaning": "to start, to begin",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "始めていい？",
+"en": "Can I begin?"
+},
+{
+"ja": "始めていい？",
+"en": "May I begin?"
+}
+]
+},
+{
+"id": "n4v0216",
+"word": "もらう",
+"reading": "もらう",
+"meaning": "to receive",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "入ってもらって。",
+"en": "Let them come in."
+},
+{
+"ja": "一口もらっていい？",
+"en": "Can I have a sip?"
+}
+]
+},
+{
+"id": "n4v0217",
+"word": "泣く",
+"reading": "なく",
+"meaning": "to cry",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "泣けるぅ。",
+"en": "How touching!"
+},
+{
+"ja": "泣かないで。",
+"en": "Don't cry."
+}
+]
+},
+{
+"id": "n4v0218",
+"word": "治る",
+"reading": "なおる",
+"meaning": "to get better; to recover from illness (v.i.)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "かぜがなおるのに３週間かかった。",
+"en": "It took three weeks for me to get over my cold."
+}
+]
+},
+{
+"id": "n4v0219",
+"word": "熱",
+"reading": "ねつ",
+"meaning": "fever, temperature",
+"pos": "noun",
+"examples": [
+{
+"ja": "熱あるの？",
+"en": "Do you have a fever?"
+},
+{
+"ja": "熱っぽいの。",
+"en": "I feel feverish."
+}
+]
+},
+{
+"id": "n4v0220",
+"word": "お祭り",
+"reading": "おまつり",
+"meaning": "festival",
+"pos": "noun",
+"examples": [
+{
+"ja": "みんな、お祭り気分だった。",
+"en": "Everyone was in a festive mood."
+},
+{
+"ja": "そのお祭りを見たいのですが。",
+"en": "I'd like to see the festival."
+}
+]
+},
+{
+"id": "n4v0221",
+"word": "水道",
+"reading": "すいどう",
+"meaning": "water service, water line",
+"pos": "noun",
+"examples": [
+{
+"ja": "水道がないんです。",
+"en": "There's no running water."
+},
+{
+"ja": "トムは水道を止めた。",
+"en": "Tom turned off the water."
+}
+]
+},
+{
+"id": "n4v0222",
+"word": "匂い",
+"reading": "におい",
+"meaning": "odor, smell",
+"pos": "noun",
+"examples": [
+{
+"ja": "家においで。",
+"en": "Come to my house."
+},
+{
+"ja": "家においでよ。",
+"en": "Come over."
+}
+]
+},
+{
+"id": "n4v0223",
+"word": "ベル",
+"reading": "ベル",
+"meaning": "bell",
+"pos": "noun",
+"examples": [
+{
+"ja": "ベルの音がしたよ。",
+"en": "I heard a bell ringing."
+},
+{
+"ja": "シャベル持ってきて。",
+"en": "Bring a shovel."
+}
+]
+},
+{
+"id": "n4v0224",
+"word": "赤ん坊",
+"reading": "あかんぼう",
+"meaning": "baby",
+"pos": "noun",
+"examples": [
+{
+"ja": "赤ん坊はよく転ぶ。",
+"en": "Babies often fall down."
+},
+{
+"ja": "その赤ん坊はまだ歩かない。",
+"en": "The baby doesn't walk yet."
+}
+]
+},
+{
+"id": "n4v0225",
+"word": "おかしい",
+"reading": "おかしい",
+"meaning": "strange; odd; funny",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "おかしくない？",
+"en": "Do I look OK?"
+},
+{
+"ja": "おかしかった？",
+"en": "Was it funny?"
+}
+]
+},
+{
+"id": "n4v0226",
+"word": "事故",
+"reading": "じこ",
+"meaning": "accident",
+"pos": "noun",
+"examples": [
+{
+"ja": "事故にあいました。",
+"en": "I had an accident."
+},
+{
+"ja": "事故したんだって？",
+"en": "I heard you had an accident."
+}
+]
+},
+{
+"id": "n4v0227",
+"word": "変",
+"reading": "へん",
+"meaning": "strange, odd",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "変なの！",
+"en": "It's funny."
+},
+{
+"ja": "変なの！",
+"en": "That's odd."
+}
+]
+},
+{
+"id": "n4v0228",
+"word": "辞典",
+"reading": "じてん",
+"meaning": "encyclopedia, reference book",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは中日辞典を買った。",
+"en": "Tom bought a Chinese-Japanese dictionary."
+},
+{
+"ja": "トムは日中辞典を買った。",
+"en": "Tom bought a Japanese-Chinese dictionary."
+}
+]
+},
+{
+"id": "n4v0229",
+"word": "残る",
+"reading": "のこる",
+"meaning": "to remain (v.i.), to be left",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "私は残れます。",
+"en": "I can stay."
+},
+{
+"ja": "一つ残ってるよ。",
+"en": "There's one left."
+}
+]
+},
+{
+"id": "n4v0230",
+"word": "立てる",
+"reading": "たてる",
+"meaning": "to stand (something) up, to erect (something)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "立てますか？",
+"en": "Can you stand up?"
+},
+{
+"ja": "音をたてるな。",
+"en": "Don't make noise."
+}
+]
+},
+{
+"id": "n4v0231",
+"word": "くれる",
+"reading": "くれる",
+"meaning": "to give, to do for",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "水をくれ。",
+"en": "Pass me the water."
+},
+{
+"ja": "水をくれ。",
+"en": "Give me some water."
+}
+]
+},
+{
+"id": "n4v0232",
+"word": "～員",
+"reading": "～いん",
+"meaning": "member of ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0233",
+"word": "原因",
+"reading": "げんいん",
+"meaning": "cause, origin, source",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "原因は？",
+"en": "What's the cause?"
+},
+{
+"ja": "何が原因ですか。",
+"en": "What's the cause?"
+}
+]
+},
+{
+"id": "n4v0234",
+"word": "驚く",
+"reading": "おどろく",
+"meaning": "to be surprised, to be astonished",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "驚いた。",
+"en": "I'm surprised."
+},
+{
+"ja": "驚いた？",
+"en": "Are you surprised?"
+}
+]
+},
+{
+"id": "n4v0235",
+"word": "いただく",
+"reading": "頂く",
+"meaning": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "これをいただきます。",
+"en": "I'll take this."
+},
+{
+"ja": "お茶をいただけますか？",
+"en": "Can I have some tea?"
+}
+]
+},
+{
+"id": "n4v0236",
+"word": "祖母",
+"reading": "そぼ",
+"meaning": "grandmother",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は祖母が大好きです。",
+"en": "I love my grandmother very much."
+},
+{
+"ja": "祖母はバイクに乗れるんです。",
+"en": "My grandmother can ride a motorcycle."
+}
+]
+},
+{
+"id": "n4v0237",
+"word": "場所",
+"reading": "ばしょ",
+"meaning": "place, location",
+"pos": "noun",
+"examples": [
+{
+"ja": "場所教えて。",
+"en": "Tell me where it is."
+},
+{
+"ja": "場所教えて。",
+"en": "Tell me where it's located."
+}
+]
+},
+{
+"id": "n4v0238",
+"word": "答",
+"reading": "こたえ",
+"meaning": "answer, response",
+"pos": "noun",
+"examples": [
+{
+"ja": "何問答えた？",
+"en": "How many questions did you answer?"
+},
+{
+"ja": "何て答えたの？",
+"en": "How did you reply?"
+}
+]
+},
+{
+"id": "n4v0239",
+"word": "もちろん",
+"reading": "もちろん",
+"meaning": "certainly, of course",
+"pos": "adverb",
+"examples": [
+{
+"ja": "もちろん！",
+"en": "Of course!"
+},
+{
+"ja": "もちろん。",
+"en": "Of course!"
+}
+]
+},
+{
+"id": "n4v0240",
+"word": "漬ける",
+"reading": "つける",
+"meaning": "to soak, to moisten, to pickle",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "トムはメアリーを見つける。",
+"en": "Tom will find Mary."
+},
+{
+"ja": "本、見つけることができた？",
+"en": "Were you able to find the book?"
+}
+]
+},
+{
+"id": "n4v0241",
+"word": "受付",
+"reading": "うけつけ",
+"meaning": "reception(ist) desk",
+"pos": "noun",
+"examples": [
+{
+"ja": "受付は二時半からです。",
+"en": "Registration starts at 2:30."
+},
+{
+"ja": "受付は2時半スタートです。",
+"en": "Registration starts at 2:30."
+}
+]
+},
+{
+"id": "n4v0242",
+"word": "内",
+"reading": "うち",
+"meaning": "within, inside",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "私は内気だ。",
+"en": "I'm the bashful type."
+},
+{
+"ja": "私は内気ではない。",
+"en": "I'm not shy."
+}
+]
+},
+{
+"id": "n4v0243",
+"word": "スクリーン",
+"reading": "スクリーン",
+"meaning": "screen",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0244",
+"word": "増える",
+"reading": "ふえる",
+"meaning": "to increase, to multiply",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "体重が増えたんだ。",
+"en": "I've gained weight."
+},
+{
+"ja": "体重が増えたんだ。",
+"en": "I've put on weight."
+}
+]
+},
+{
+"id": "n4v0245",
+"word": "または",
+"reading": "または",
+"meaning": "or, otherwise",
+"pos": "conjunction",
+"examples": [
+{
+"ja": "一日または二日ください。",
+"en": "Give me a day or two."
+},
+{
+"ja": "一日または二日ください。",
+"en": "Please give me a day or two."
+}
+]
+},
+{
+"id": "n4v0246",
+"word": "けがする",
+"reading": "けがする",
+"meaning": "injury (to animate object), hurt",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0247",
+"word": "以下",
+"reading": "いか",
+"meaning": "less than, below",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0248",
+"word": "選ぶ",
+"reading": "えらぶ",
+"meaning": "to choose; to select",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "一つ選んで。",
+"en": "Choose one."
+},
+{
+"ja": "色を選んで。",
+"en": "Pick a color."
+}
+]
+},
+{
+"id": "n4v0249",
+"word": "～ばかり",
+"reading": "～ばかり",
+"meaning": "just did ~, only",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0250",
+"word": "心",
+"reading": "こころ",
+"meaning": "heart, mind",
+"pos": "noun",
+"examples": [
+{
+"ja": "安心して。",
+"en": "Don't worry."
+},
+{
+"ja": "その心は？",
+"en": "What does that mean?"
+}
+]
+},
+{
+"id": "n4v0251",
+"word": "～だす",
+"reading": "～だす",
+"meaning": "to start doing ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0252",
+"word": "サラダ",
+"reading": "サラダ",
+"meaning": "salad",
+"pos": "noun",
+"examples": [
+{
+"ja": "サラダはいかがですか。",
+"en": "Would you like some salad?"
+},
+{
+"ja": "サラダの作り方を教えて。",
+"en": "Show me how to make a salad."
+}
+]
+},
+{
+"id": "n4v0253",
+"word": "届ける",
+"reading": "とどける",
+"meaning": "to deliver (v.t.)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "お届けまでに３週間かかります。",
+"en": "Allow three weeks for delivery."
+},
+{
+"ja": "今日の夕方にはお届けできます。",
+"en": "We can deliver it this evening."
+}
+]
+},
+{
+"id": "n4v0254",
+"word": "あいさつする",
+"reading": "挨拶",
+"meaning": "greet(ing)",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0255",
+"word": "景色",
+"reading": "けしき",
+"meaning": "scenery, landscape",
+"pos": "noun",
+"examples": [
+{
+"ja": "見事な景色だ。",
+"en": "The view is lovely."
+},
+{
+"ja": "見事な景色だ。",
+"en": "The view is awesome."
+}
+]
+},
+{
+"id": "n4v0256",
+"word": "確か",
+"reading": "たしか",
+"meaning": "if I remember correctly; certain, definite",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "その意見には同意いたしかねます。",
+"en": "I don't agree with that opinion."
+},
+{
+"ja": "たしかトムのアイデアだったと思う。",
+"en": "I think it was Tom's idea."
+}
+]
+},
+{
+"id": "n4v0257",
+"word": "ステーキ",
+"reading": "ステーキ",
+"meaning": "steak",
+"pos": "noun",
+"examples": [
+{
+"ja": "ステーキ食べたい。",
+"en": "I want to eat steak."
+},
+{
+"ja": "ステーキ食べたい。",
+"en": "I want to eat a steak."
+}
+]
+},
+{
+"id": "n4v0258",
+"word": "食料品",
+"reading": "しょくりょうひん",
+"meaning": "foodstuff, groceries",
+"pos": "noun",
+"examples": [
+{
+"ja": "食料品買わなくちゃ。",
+"en": "I need to buy some groceries."
+},
+{
+"ja": "食料品の買い出しに行かなくちゃ。",
+"en": "I need to get groceries."
+}
+]
+},
+{
+"id": "n4v0259",
+"word": "森",
+"reading": "もり",
+"meaning": "forest",
+"pos": "noun",
+"examples": [
+{
+"ja": "森でウサギを見かけた。",
+"en": "I saw a rabbit in the forest."
+},
+{
+"ja": "森では鳥が歌っていた。",
+"en": "Birds were singing in the woods."
+}
+]
+},
+{
+"id": "n4v0260",
+"word": "以内",
+"reading": "いない",
+"meaning": "within, less (no more) than",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "以上です。",
+"en": "That's all."
+},
+{
+"ja": "以上です。",
+"en": "This is it."
+}
+]
+},
+{
+"id": "n4v0261",
+"word": "予定",
+"reading": "よてい",
+"meaning": "plans, arrangement, schedule",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "予定があるの？",
+"en": "Do you have a plan?"
+},
+{
+"ja": "今日の予定は？",
+"en": "What's today's plan?"
+}
+]
+},
+{
+"id": "n4v0262",
+"word": "オーバー",
+"reading": "オーバー",
+"meaning": "overcoat; over, exceeding, exaggeration",
+"pos": "noun",
+"examples": [
+{
+"ja": "お前はいつもオーバーなんだよ。",
+"en": "You're always exaggerating."
+},
+{
+"ja": "このバッグは４キロオーバーですよ。",
+"en": "This bag is 4 kilograms overweight."
+}
+]
+},
+{
+"id": "n4v0263",
+"word": "乾く",
+"reading": "かわく",
+"meaning": "to get dry",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "服が乾いてないぞ。",
+"en": "The clothes aren't dry."
+},
+{
+"ja": "ぜんぜん乾いてないね。",
+"en": "It's not dry at all."
+}
+]
+},
+{
+"id": "n4v0264",
+"word": "石",
+"reading": "いし",
+"meaning": "stone",
+"pos": "noun",
+"examples": [
+{
+"ja": "石けんをください。",
+"en": "I need some soap."
+},
+{
+"ja": "石けんをください。",
+"en": "Please give me some soap."
+}
+]
+},
+{
+"id": "n4v0265",
+"word": "思い出す",
+"reading": "おもいだす",
+"meaning": "to recall, to remember",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "思い出せない。",
+"en": "I can't remember."
+},
+{
+"ja": "思い出せません。",
+"en": "I can't remember."
+}
+]
+},
+{
+"id": "n4v0266",
+"word": "踊る",
+"reading": "おどる",
+"meaning": "to dance",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "さあ踊ろう。",
+"en": "Let's dance."
+},
+{
+"ja": "踊れますか？",
+"en": "Can you dance?"
+}
+]
+},
+{
+"id": "n4v0267",
+"word": "細かい",
+"reading": "こまかい",
+"meaning": "small; fine, minute",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "心細かったの。",
+"en": "I was lonely."
+},
+{
+"ja": "私は細かいんだ。",
+"en": "I'm fussy."
+}
+]
+},
+{
+"id": "n4v0268",
+"word": "塗る",
+"reading": "ぬる",
+"meaning": "to paint, to plaster",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "ペンキを塗らなくちゃ。",
+"en": "I have to paint it."
+},
+{
+"ja": "ペンキを塗るからいいわ。",
+"en": "We'll paint it."
+}
+]
+},
+{
+"id": "n4v0269",
+"word": "ご主人",
+"reading": "ごしゅじん",
+"meaning": "(your, her) husband",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムはメアリーのご主人の親友なんですよ。",
+"en": "Tom is Mary's husband's best friend."
+}
+]
+},
+{
+"id": "n4v0270",
+"word": "珍しい",
+"reading": "めずらしい",
+"meaning": "unusual, rare",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "珍しい名前だね。",
+"en": "It's an unusual name."
+},
+{
+"ja": "これは珍しいことなの？",
+"en": "Is this uncommon?"
+}
+]
+},
+{
+"id": "n4v0271",
+"word": "用",
+"reading": "よう",
+"meaning": "errand, task, business (to take care of)",
+"pos": "noun",
+"examples": [
+{
+"ja": "何の用だ。",
+"en": "What do you want?"
+},
+{
+"ja": "何の用だ。",
+"en": "What are you here for?"
+}
+]
+},
+{
+"id": "n4v0272",
+"word": "公務員",
+"reading": "こうむいん",
+"meaning": "government worker, public servant",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は公務員です。",
+"en": "I'm a government worker."
+}
+]
+},
+{
+"id": "n4v0273",
+"word": "お嬢さん",
+"reading": "おじょうさん",
+"meaning": "(someone's) daughter (polite)",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0274",
+"word": "用意",
+"reading": "ようい",
+"meaning": "preparation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "何の用だ。",
+"en": "What do you want?"
+},
+{
+"ja": "何の用だ。",
+"en": "What are you here for?"
+}
+]
+},
+{
+"id": "n4v0275",
+"word": "探す",
+"reading": "さがす",
+"meaning": "to search, to seek, to look for",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "出口を探そう。",
+"en": "Let's find the exit."
+},
+{
+"ja": "何探してるの？",
+"en": "What're you looking for?"
+}
+]
+},
+{
+"id": "n4v0276",
+"word": "形",
+"reading": "かたち",
+"meaning": "shape",
+"pos": "noun",
+"examples": [
+{
+"ja": "それは日本人形だ。",
+"en": "That is a Japanese doll."
+},
+{
+"ja": "この人形は私のです。",
+"en": "This doll belongs to me."
+}
+]
+},
+{
+"id": "n4v0277",
+"word": "運転",
+"reading": "うんてんする",
+"meaning": "driving",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "運動した。",
+"en": "I exercised."
+},
+{
+"ja": "これ運んで。",
+"en": "Carry this."
+}
+]
+},
+{
+"id": "n4v0278",
+"word": "すっかり",
+"reading": "すっかり",
+"meaning": "all, completely",
+"pos": "adverb",
+"examples": [
+{
+"ja": "もうすっからかんだ。",
+"en": "I'm all out of money."
+},
+{
+"ja": "もうすっかり秋めいてきました。",
+"en": "It looks as if autumn is really here."
+}
+]
+},
+{
+"id": "n4v0279",
+"word": "アナウンサー",
+"reading": "アナウンサー",
+"meaning": "announcer",
+"pos": "noun",
+"examples": [
+{
+"ja": "アナウンサーは英語を話した。",
+"en": "The announcer spoke English."
+},
+{
+"ja": "その子の母親はアナウンサーなんです。",
+"en": "The mother of that child is an announcer."
+}
+]
+},
+{
+"id": "n4v0280",
+"word": "お土産",
+"reading": "おみやげ",
+"meaning": "souvenir",
+"pos": "noun",
+"examples": [
+{
+"ja": "お土産何買ったの？",
+"en": "What souvenirs did you buy?"
+},
+{
+"ja": "これはお土産です。",
+"en": "This is a little gift for you."
+}
+]
+},
+{
+"id": "n4v0281",
+"word": "消しゴム",
+"reading": "けしゴム",
+"meaning": "eraser",
+"pos": "noun",
+"examples": [
+{
+"ja": "消しゴム借りていい？",
+"en": "May I borrow your eraser?"
+},
+{
+"ja": "消しゴム貸してくれる？",
+"en": "Can you lend me your eraser?"
+}
+]
+},
+{
+"id": "n4v0282",
+"word": "旅館",
+"reading": "りょかん",
+"meaning": "a Japanese inn",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は、それを旅館に持って帰った。",
+"en": "I took it back to the inn."
+},
+{
+"ja": "私は、それを旅館に持って帰った。",
+"en": "I brought it back to the inn."
+}
+]
+},
+{
+"id": "n4v0283",
+"word": "海岸",
+"reading": "かいがん",
+"meaning": "coast, seashore",
+"pos": "noun",
+"examples": [
+{
+"ja": "海岸に行ったよ。",
+"en": "We went to the beach."
+},
+{
+"ja": "海岸に行ったよ。",
+"en": "They went to the beach."
+}
+]
+},
+{
+"id": "n4v0284",
+"word": "寂しい",
+"reading": "さびしい",
+"meaning": "lonely, lonesome",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "寂しいわ。",
+"en": "I'm lonely."
+},
+{
+"ja": "寂しいの？",
+"en": "Are you lonely?"
+}
+]
+},
+{
+"id": "n4v0285",
+"word": "火",
+"reading": "ひ",
+"meaning": "fire",
+"pos": "noun",
+"examples": [
+{
+"ja": "火事だ！",
+"en": "Fire!"
+},
+{
+"ja": "火元はなに？",
+"en": "What started the fire?"
+}
+]
+},
+{
+"id": "n4v0286",
+"word": "育てる",
+"reading": "そだてる",
+"meaning": "to raise (v.t.); to bring up",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "花を育てるのが好きなんです。",
+"en": "I like to grow flowers."
+},
+{
+"ja": "うちの赤ちゃんはミルクで育ててます。",
+"en": "I'm bottle-feeding my baby."
+}
+]
+},
+{
+"id": "n4v0287",
+"word": "味噌",
+"reading": "みそ",
+"meaning": "miso, bean paste",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0288",
+"word": "お祝い",
+"reading": "おいわい",
+"meaning": "congratulation, celebration",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0289",
+"word": "乗り物",
+"reading": "のりもの",
+"meaning": "vehicle",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0290",
+"word": "案内",
+"reading": "あんないする",
+"meaning": "information, guidance",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "名案だ。",
+"en": "That's a good idea!"
+},
+{
+"ja": "名案だ。",
+"en": "That's a good idea."
+}
+]
+},
+{
+"id": "n4v0291",
+"word": "通う",
+"reading": "かよう",
+"meaning": "to go back and forth; to commute",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "その通り！",
+"en": "That's right!"
+},
+{
+"ja": "その通り！",
+"en": "That's right."
+}
+]
+},
+{
+"id": "n4v0292",
+"word": "連れる",
+"reading": "つれる",
+"meaning": "to lead, to take (a person)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "トムを連れてきて。",
+"en": "Get Tom."
+},
+{
+"ja": "弟、連れて来いよ。",
+"en": "Bring your brother."
+}
+]
+},
+{
+"id": "n4v0293",
+"word": "技術",
+"reading": "ぎじゅつ",
+"meaning": "technique, technology, skill",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0294",
+"word": "小鳥",
+"reading": "ことり",
+"meaning": "small bird",
+"pos": "noun",
+"examples": [
+{
+"ja": "ほら！あの木に小鳥がいる。",
+"en": "Look! There's a bird in that tree."
+}
+]
+},
+{
+"id": "n4v0295",
+"word": "下宿",
+"reading": "げしゅく",
+"meaning": "lodging, boarding house",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "下を見ろ。",
+"en": "See below."
+},
+{
+"ja": "下がって。",
+"en": "Step back."
+}
+]
+},
+{
+"id": "n4v0296",
+"word": "ジャム",
+"reading": "ジャム",
+"meaning": "jam",
+"pos": "noun",
+"examples": [
+{
+"ja": "ジャムの作り方知ってる？",
+"en": "Do you know how to make jam?"
+}
+]
+},
+{
+"id": "n4v0297",
+"word": "招待",
+"reading": "しょうたいする",
+"meaning": "invitation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "招待された？",
+"en": "Were you invited?"
+},
+{
+"ja": "ランチに招かれた。",
+"en": "I was invited to lunch."
+}
+]
+},
+{
+"id": "n4v0298",
+"word": "鏡",
+"reading": "かがみ",
+"meaning": "mirror",
+"pos": "noun",
+"examples": [
+{
+"ja": "鏡はどこですか。",
+"en": "Where's a mirror?"
+},
+{
+"ja": "鏡はどこですか。",
+"en": "Where's the mirror?"
+}
+]
+},
+{
+"id": "n4v0299",
+"word": "はず",
+"reading": "はず",
+"meaning": "it should be so",
+"pos": "noun",
+"examples": [
+{
+"ja": "知ってるはずだ。",
+"en": "You ought to know."
+},
+{
+"ja": "４０近いはずだ。",
+"en": "He must be nearly forty."
+}
+]
+},
+{
+"id": "n4v0300",
+"word": "法律",
+"reading": "ほうりつ",
+"meaning": "law",
+"pos": "noun",
+"examples": [
+{
+"ja": "法律ですから。",
+"en": "It's the law."
+},
+{
+"ja": "法律は法律です。",
+"en": "The law is the law."
+}
+]
+},
+{
+"id": "n4v0301",
+"word": "進む",
+"reading": "すすむ",
+"meaning": "to advance, to proceed",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "進んで。",
+"en": "Go on."
+},
+{
+"ja": "前に進んでください。",
+"en": "Move along, please!"
+}
+]
+},
+{
+"id": "n4v0302",
+"word": "楽む",
+"reading": "たのしむ",
+"meaning": "to enjoy",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "楽しんでね。",
+"en": "Have fun."
+},
+{
+"ja": "楽しかった。",
+"en": "I had fun."
+}
+]
+},
+{
+"id": "n4v0303",
+"word": "貿易",
+"reading": "ぼうえき",
+"meaning": "trade",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "日本はイギリスと多くの貿易をしている。",
+"en": "Japan does a lot of trade with Britain."
+}
+]
+},
+{
+"id": "n4v0304",
+"word": "反対",
+"reading": "はんたい",
+"meaning": "oppose, opposition, resistance",
+"pos": "noun, suru verb, no-adjective, na-adjective",
+"examples": [
+{
+"ja": "反対です。",
+"en": "I disagree."
+},
+{
+"ja": "私は反対です。",
+"en": "I oppose it."
+}
+]
+},
+{
+"id": "n4v0305",
+"word": "おる",
+"reading": "おる",
+"meaning": "-- extra-modest expression for いる --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "かぜがなおるのに３週間かかった。",
+"en": "It took three weeks for me to get over my cold."
+}
+]
+},
+{
+"id": "n4v0306",
+"word": "申す",
+"reading": "もうす",
+"meaning": "-- extra-modest (humble) expression for 言う (いう) --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "もうすぐ夏ね。",
+"en": "It's almost summer."
+},
+{
+"ja": "もうすぐ夏ね。",
+"en": "It'll be summer soon."
+}
+]
+},
+{
+"id": "n4v0307",
+"word": "試験",
+"reading": "しけん",
+"meaning": "an exam",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "物は試し。",
+"en": "You'll never know unless you try."
+},
+{
+"ja": "物は試し。",
+"en": "Don't knock it till you've tried it."
+}
+]
+},
+{
+"id": "n4v0308",
+"word": "真面目",
+"reading": "まじめ",
+"meaning": "diligent, serious",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "真面目におやり。",
+"en": "Be serious."
+},
+{
+"ja": "もう少し真面目に考えてよ。",
+"en": "Take things a little more seriously."
+}
+]
+},
+{
+"id": "n4v0309",
+"word": "ごらんになる",
+"reading": "",
+"meaning": "-- honorific expression for みる --",
+"pos": "expression, godan verb",
+"examples": []
+},
+{
+"id": "n4v0310",
+"word": "店員",
+"reading": "てんいん",
+"meaning": "clerk; shop-employee",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0311",
+"word": "泊まる",
+"reading": "とまる",
+"meaning": "to stay (over night) (v.i.)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "泊まってもいい？",
+"en": "Can I stay the night?"
+},
+{
+"ja": "ここに泊まろうよ。",
+"en": "Let's stay here."
+}
+]
+},
+{
+"id": "n4v0312",
+"word": "よろしい",
+"reading": "よろしい",
+"meaning": "(hon.) good, OK, all right",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "よろしくね！",
+"en": "Thank you in advance."
+},
+{
+"ja": "万事よろしい。",
+"en": "All is well."
+}
+]
+},
+{
+"id": "n4v0313",
+"word": "今夜",
+"reading": "こんや",
+"meaning": "this evening, tonight",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "今食事中。",
+"en": "I'm eating."
+},
+{
+"ja": "今食事中。",
+"en": "I'm eating now."
+}
+]
+},
+{
+"id": "n4v0314",
+"word": "おつり",
+"reading": "おつり",
+"meaning": "change; balance of money returned to the purchaser",
+"pos": "noun",
+"examples": [
+{
+"ja": "はい、おつりです。",
+"en": "Here's your change."
+},
+{
+"ja": "はい、おつりです。",
+"en": "Here is your change."
+}
+]
+},
+{
+"id": "n4v0315",
+"word": "チェックする",
+"reading": "チェックする",
+"meaning": "check",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0316",
+"word": "会話",
+"reading": "かいわ",
+"meaning": "conversation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "会いたい。",
+"en": "I want to see you."
+},
+{
+"ja": "また会おう！",
+"en": "See you!"
+}
+]
+},
+{
+"id": "n4v0317",
+"word": "空気",
+"reading": "くうき",
+"meaning": "air, atmosphere",
+"pos": "noun",
+"examples": [
+{
+"ja": "空気読んでよ。",
+"en": "Read between the lines."
+},
+{
+"ja": "空気読みなよ。",
+"en": "You have to read between the lines."
+}
+]
+},
+{
+"id": "n4v0318",
+"word": "交通",
+"reading": "こうつう",
+"meaning": "traffic, transportation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "人は交わる友によってその人物がわかる。",
+"en": "A man is known by the company he keeps."
+}
+]
+},
+{
+"id": "n4v0319",
+"word": "ワープロ",
+"reading": "ワープロ",
+"meaning": "word processor",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0320",
+"word": "喜ぶ",
+"reading": "よろこぶ",
+"meaning": "to rejoice, to be delighted, to be glad",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "ええ、喜んで。",
+"en": "I'll be glad to."
+},
+{
+"ja": "喜んでやるよ。",
+"en": "I'll be glad to."
+}
+]
+},
+{
+"id": "n4v0321",
+"word": "急行",
+"reading": "きゅうこう",
+"meaning": "express train or bus",
+"pos": "noun, suru verb, no-adjective",
+"examples": [
+{
+"ja": "急ごう。",
+"en": "Let's hurry."
+},
+{
+"ja": "急ごう。",
+"en": "Let's hurry up."
+}
+]
+},
+{
+"id": "n4v0322",
+"word": "皆",
+"reading": "みな",
+"meaning": "everyone",
+"pos": "noun, pronoun, adverb",
+"examples": [
+{
+"ja": "皆まで言うな。",
+"en": "Say no more."
+},
+{
+"ja": "皆さんはお元気？",
+"en": "How is everyone?"
+}
+]
+},
+{
+"id": "n4v0323",
+"word": "味",
+"reading": "あじ",
+"meaning": "flavor, taste",
+"pos": "noun",
+"examples": [
+{
+"ja": "魚は不味い。",
+"en": "The fish doesn't taste good."
+},
+{
+"ja": "どういう意味？",
+"en": "What do you mean?"
+}
+]
+},
+{
+"id": "n4v0324",
+"word": "空港",
+"reading": "くうこう",
+"meaning": "airport",
+"pos": "noun",
+"examples": [
+{
+"ja": "空港まで送るよ。",
+"en": "I'll drive you to the airport."
+},
+{
+"ja": "空港って、遠いの？",
+"en": "Is the airport far?"
+}
+]
+},
+{
+"id": "n4v0325",
+"word": "手袋",
+"reading": "てぶくろ",
+"meaning": "glove(s)",
+"pos": "noun",
+"examples": [
+{
+"ja": "手袋してる？",
+"en": "Are you wearing gloves?"
+},
+{
+"ja": "私の手袋どこ？",
+"en": "Where are my gloves?"
+}
+]
+},
+{
+"id": "n4v0326",
+"word": "校長",
+"reading": "こうちょう",
+"meaning": "principal, headmaster",
+"pos": "noun",
+"examples": [
+{
+"ja": "あれはきっと校長先生だ。",
+"en": "He must be the principal."
+},
+{
+"ja": "あれはきっと校長先生だ。",
+"en": "I bet he is our principal."
+}
+]
+},
+{
+"id": "n4v0327",
+"word": "ごちそう",
+"reading": "ごちそう",
+"meaning": "feast, treating (someone)",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "ごちそうさま。",
+"en": "I'm done."
+},
+{
+"ja": "ごちそうさま。",
+"en": "I'm full."
+}
+]
+},
+{
+"id": "n4v0328",
+"word": "踊り",
+"reading": "おどり",
+"meaning": "dance",
+"pos": "noun",
+"examples": [
+{
+"ja": "踊りましょうか。",
+"en": "Let's dance, shall we?"
+},
+{
+"ja": "踊りに行きませんか。",
+"en": "Let's go dancing."
+}
+]
+},
+{
+"id": "n4v0329",
+"word": "興味",
+"reading": "きょうみ",
+"meaning": "interest (in something)",
+"pos": "noun",
+"examples": [
+{
+"ja": "興味ないわ。",
+"en": "I'm not interested."
+},
+{
+"ja": "音楽に興味ある？",
+"en": "Are you interested in music?"
+}
+]
+},
+{
+"id": "n4v0330",
+"word": "引っ越す",
+"reading": "ひっこす",
+"meaning": "to move to a new place of residence",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "引っ越すの？",
+"en": "Are we moving?"
+},
+{
+"ja": "引っ越すの？",
+"en": "Are you moving?"
+}
+]
+},
+{
+"id": "n4v0331",
+"word": "冷房",
+"reading": "れいぼう",
+"meaning": "cooling, air conditioning",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "頭を冷やせ。",
+"en": "Cool off!"
+},
+{
+"ja": "頭を冷やせ。",
+"en": "Calm down."
+}
+]
+},
+{
+"id": "n4v0332",
+"word": "都合",
+"reading": "つごう",
+"meaning": "circumstances, convenience",
+"pos": "noun",
+"examples": [
+{
+"ja": "どこが都合がいい？",
+"en": "Where's convenient for you?"
+},
+{
+"ja": "どこが都合がいい？",
+"en": "Where would be convenient for you?"
+}
+]
+},
+{
+"id": "n4v0333",
+"word": "遠慮",
+"reading": "えんりょする",
+"meaning": "restraint, reserve, hesitate",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "遠すぎるわ。",
+"en": "It's too far."
+},
+{
+"ja": "待ち遠しいよ。",
+"en": "I can't wait."
+}
+]
+},
+{
+"id": "n4v0334",
+"word": "亡くなる",
+"reading": "なくなる",
+"meaning": "to pass away",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "時々、切なくなるの。",
+"en": "I feel sad every now and then."
+},
+{
+"ja": "電車に間に合わなくなるよ。",
+"en": "You'll miss the train."
+}
+]
+},
+{
+"id": "n4v0335",
+"word": "科学",
+"reading": "かがく",
+"meaning": "science",
+"pos": "noun",
+"examples": [
+{
+"ja": "科学者になりたいんです。",
+"en": "I want to be a scientist."
+},
+{
+"ja": "科学は好きではありません。",
+"en": "I don't like science."
+}
+]
+},
+{
+"id": "n4v0336",
+"word": "はっきり",
+"reading": "はっきり",
+"meaning": "clearly, distinctly",
+"pos": "adverb",
+"examples": [
+{
+"ja": "はっきり言えよ。",
+"en": "Get to the point!"
+},
+{
+"ja": "はっきり言えよ。",
+"en": "Get to the point."
+}
+]
+},
+{
+"id": "n4v0337",
+"word": "差し上げる",
+"reading": "さしあげる",
+"meaning": "-- humble expression for あげる --",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "差し上げます。",
+"en": "I will give it to you."
+},
+{
+"ja": "これは差し上げます。",
+"en": "This is for you."
+}
+]
+},
+{
+"id": "n4v0338",
+"word": "気持ち",
+"reading": "きもち",
+"meaning": "feeling, sensation, mood",
+"pos": "noun",
+"examples": [
+{
+"ja": "気持ちが悪い。",
+"en": "I feel awful."
+},
+{
+"ja": "気持ち分かるよ。",
+"en": "I feel for you."
+}
+]
+},
+{
+"id": "n4v0339",
+"word": "祖父",
+"reading": "そふ",
+"meaning": "grandfather",
+"pos": "noun",
+"examples": [
+{
+"ja": "私の祖父です。",
+"en": "This is my grandfather."
+},
+{
+"ja": "祖父は朝が早いんですよ。",
+"en": "My grandfather gets up early."
+}
+]
+},
+{
+"id": "n4v0340",
+"word": "港",
+"reading": "みなと",
+"meaning": "harbor, port",
+"pos": "noun",
+"examples": [
+{
+"ja": "空港まで送るよ。",
+"en": "I'll drive you to the airport."
+},
+{
+"ja": "空港って、遠いの？",
+"en": "Is the airport far?"
+}
+]
+},
+{
+"id": "n4v0341",
+"word": "予約",
+"reading": "よやく",
+"meaning": "reservation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "予約した？",
+"en": "Did you make a reservation?"
+},
+{
+"ja": "予約してある。",
+"en": "I have a reservation."
+}
+]
+},
+{
+"id": "n4v0342",
+"word": "凄い",
+"reading": "すごい",
+"meaning": "terrific, great",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "すごい！",
+"en": "Wow!"
+},
+{
+"ja": "すごいぞ！",
+"en": "Awesome!"
+}
+]
+},
+{
+"id": "n4v0343",
+"word": "入学",
+"reading": "にゅうがくする",
+"meaning": "entry to school or university",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "入って。",
+"en": "Come in."
+},
+{
+"ja": "入って。",
+"en": "Do come in."
+}
+]
+},
+{
+"id": "n4v0344",
+"word": "片付ける",
+"reading": "かたづける",
+"meaning": "to (clean) tidy up (v.t.), to put away",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "片付けなさいよ。",
+"en": "Tidy up."
+},
+{
+"ja": "片付けなさいよ。",
+"en": "Straighten up."
+}
+]
+},
+{
+"id": "n4v0345",
+"word": "写す",
+"reading": "うつす",
+"meaning": "to copy (v.t.); to photograph",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "写真見せて。",
+"en": "Show me the photo."
+},
+{
+"ja": "写真見して。",
+"en": "Show me the photo."
+}
+]
+},
+{
+"id": "n4v0346",
+"word": "パソコン",
+"reading": "パソコン",
+"meaning": "(personal) computer",
+"pos": "noun",
+"examples": [
+{
+"ja": "パソコンは使える？",
+"en": "Can you use a computer?"
+},
+{
+"ja": "パソコンは使える？",
+"en": "Do you know how to use a computer?"
+}
+]
+},
+{
+"id": "n4v0347",
+"word": "部長",
+"reading": "ぶちょう",
+"meaning": "department (division) manager",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0348",
+"word": "火事",
+"reading": "かじ",
+"meaning": "fire",
+"pos": "noun",
+"examples": [
+{
+"ja": "火事だ！",
+"en": "Fire!"
+},
+{
+"ja": "火事があったの？",
+"en": "Was there a fire?"
+}
+]
+},
+{
+"id": "n4v0349",
+"word": "足す",
+"reading": "たす",
+"meaning": "to add (numbers)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "足が寒い。",
+"en": "My feet are cold."
+},
+{
+"ja": "足音がする。",
+"en": "I hear footsteps."
+}
+]
+},
+{
+"id": "n4v0350",
+"word": "教会",
+"reading": "きょうかい",
+"meaning": "church",
+"pos": "noun",
+"examples": [
+{
+"ja": "教会に行きました。",
+"en": "I went to church."
+},
+{
+"ja": "教会に行きました。",
+"en": "We went to church."
+}
+]
+},
+{
+"id": "n4v0351",
+"word": "彼ら",
+"reading": "かれら",
+"meaning": "they (usually male)",
+"pos": "pronoun",
+"examples": [
+{
+"ja": "彼らは青い。",
+"en": "They're green."
+},
+{
+"ja": "彼らは去った。",
+"en": "They left."
+}
+]
+},
+{
+"id": "n4v0352",
+"word": "いっぱい",
+"reading": "一杯",
+"meaning": "full, to the utmost",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "いっぱいあるなぁ。",
+"en": "There's so much."
+},
+{
+"ja": "頭がいっぱいです。",
+"en": "I've been preoccupied."
+}
+]
+},
+{
+"id": "n4v0353",
+"word": "アメリカ",
+"reading": "アメリカ",
+"meaning": "America, U.S.A.",
+"pos": "noun",
+"examples": [
+{
+"ja": "アメリカから来ました。",
+"en": "I'm from America."
+},
+{
+"ja": "アメリカはとても大きい。",
+"en": "America is very big."
+}
+]
+},
+{
+"id": "n4v0354",
+"word": "男性",
+"reading": "だんせい",
+"meaning": "man; male",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "３人の男性がいた。",
+"en": "There were three men."
+},
+{
+"ja": "トムは男性の名前です。",
+"en": "Tom is a male name."
+}
+]
+},
+{
+"id": "n4v0355",
+"word": "理由",
+"reading": "りゆう",
+"meaning": "reason",
+"pos": "noun",
+"examples": [
+{
+"ja": "理由聞いてもいい？",
+"en": "Can I ask why?"
+},
+{
+"ja": "理由聞いてもいい？",
+"en": "May I ask why?"
+}
+]
+},
+{
+"id": "n4v0356",
+"word": "生産",
+"reading": "せいさんする",
+"meaning": "production; to produce",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "学生です。",
+"en": "I'm a student."
+},
+{
+"ja": "学生です。",
+"en": "I'm in school."
+}
+]
+},
+{
+"id": "n4v0357",
+"word": "着物",
+"reading": "きもの",
+"meaning": "kimono; Japanese traditional dress",
+"pos": "noun",
+"examples": [
+{
+"ja": "着物は着ますか。",
+"en": "Do you wear a kimono?"
+},
+{
+"ja": "着物なんて、年に一回しか着ないよ。",
+"en": "I only wear a kimono about once a year."
+}
+]
+},
+{
+"id": "n4v0358",
+"word": "おもちゃ",
+"reading": "おもちゃ",
+"meaning": "a toy",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムの家はおもちゃだらけだ。",
+"en": "Tom's house is full of toys."
+},
+{
+"ja": "近所におもちゃ屋があります。",
+"en": "There is a toy shop in the neighborhood."
+}
+]
+},
+{
+"id": "n4v0359",
+"word": "暮れる",
+"reading": "くれる",
+"meaning": "to get dark, to come to an end",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "してくれる？",
+"en": "Will you do it for me?"
+},
+{
+"ja": "乗せてくれる？",
+"en": "Can you give me a ride?"
+}
+]
+},
+{
+"id": "n4v0360",
+"word": "釣る",
+"reading": "つる",
+"meaning": "to fish",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "釣りが好きだ。",
+"en": "I like fishing."
+},
+{
+"ja": "釣りに行った。",
+"en": "I went fishing."
+}
+]
+},
+{
+"id": "n4v0361",
+"word": "～ちゃん",
+"reading": "～ちゃん",
+"meaning": "suffix for familiar (female) person",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0362",
+"word": "打つ",
+"reading": "うつ",
+"meaning": "to hit, to strike",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "打つ手がないね。",
+"en": "I'm all out of tricks."
+},
+{
+"ja": "不意打ちを食らった。",
+"en": "I was thrown off guard."
+}
+]
+},
+{
+"id": "n4v0363",
+"word": "あんな",
+"reading": "あんな",
+"meaning": "such, like that",
+"pos": "pre-noun adjective",
+"examples": [
+{
+"ja": "あんなこと言ってごめんね。",
+"en": "I'm sorry I said the things I did."
+},
+{
+"ja": "２度とあんなことをするな。",
+"en": "Don't ever do that kind of thing again."
+}
+]
+},
+{
+"id": "n4v0364",
+"word": "謝る",
+"reading": "あやまる",
+"meaning": "to apologize",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "謝った。",
+"en": "I apologized."
+},
+{
+"ja": "謝ったの？",
+"en": "Did you apologize?"
+}
+]
+},
+{
+"id": "n4v0365",
+"word": "昼間",
+"reading": "ひるま",
+"meaning": "daytime, during the day",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "お昼にね。",
+"en": "See you at lunch."
+},
+{
+"ja": "お昼ですよ。",
+"en": "Lunch is on."
+}
+]
+},
+{
+"id": "n4v0366",
+"word": "教育",
+"reading": "きょういく",
+"meaning": "education",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "教えて。",
+"en": "Tell me."
+},
+{
+"ja": "教えてよ！",
+"en": "Tell me."
+}
+]
+},
+{
+"id": "n4v0367",
+"word": "女性",
+"reading": "じょせい",
+"meaning": "woman",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "私は女性です。",
+"en": "I'm a woman."
+},
+{
+"ja": "色っぽい女性。",
+"en": "She is a fox."
+}
+]
+},
+{
+"id": "n4v0368",
+"word": "米",
+"reading": "こめ",
+"meaning": "uncooked rice",
+"pos": "noun",
+"examples": [
+{
+"ja": "お米はあるの？",
+"en": "Do you have rice?"
+},
+{
+"ja": "お米はあったの？",
+"en": "Did you have rice?"
+}
+]
+},
+{
+"id": "n4v0369",
+"word": "邪魔",
+"reading": "じゃま",
+"meaning": "hindrance, intrusion",
+"pos": "noun, na-adjective, suru verb",
+"examples": [
+{
+"ja": "バスがじゃまだった。",
+"en": "There was a bus in the way."
+},
+{
+"ja": "いすをどかして下さい。じゃまなのです。",
+"en": "Please move the chair. It's in the way."
+}
+]
+},
+{
+"id": "n4v0370",
+"word": "国際",
+"reading": "こくさい",
+"meaning": "international",
+"pos": "no-adjective, noun",
+"examples": [
+{
+"ja": "国際電話をかけたいのですが。",
+"en": "I'd like to make an overseas call."
+},
+{
+"ja": "英語は国際語であり、世界中で使われています。",
+"en": "English is a universal language and is used all over the world."
+}
+]
+},
+{
+"id": "n4v0371",
+"word": "隅",
+"reading": "すみ",
+"meaning": "corner",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0372",
+"word": "伺う",
+"reading": "うかがう",
+"meaning": "humble form of 行く (いく), 聞く (きく) and 来る (くる)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "伺います。",
+"en": "We'll visit you."
+},
+{
+"ja": "明日お伺いします。",
+"en": "I'll visit you tomorrow."
+}
+]
+},
+{
+"id": "n4v0373",
+"word": "再来週",
+"reading": "さらいしゅう",
+"meaning": "the week after next",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "また再来週。",
+"en": "See you in two weeks."
+},
+{
+"ja": "また再来週。",
+"en": "See you the week after next week."
+}
+]
+},
+{
+"id": "n4v0374",
+"word": "夢",
+"reading": "ゆめ",
+"meaning": "a dream",
+"pos": "noun",
+"examples": [
+{
+"ja": "夢みたいだ。",
+"en": "It's like a dream."
+},
+{
+"ja": "夢みたいだ。",
+"en": "It's like a dream come true."
+}
+]
+},
+{
+"id": "n4v0375",
+"word": "喉",
+"reading": "のど",
+"meaning": "throat",
+"pos": "noun",
+"examples": [
+{
+"ja": "喉がかわいた。",
+"en": "I'm thirsty."
+},
+{
+"ja": "喉がカラカラ。",
+"en": "I'm so thirsty."
+}
+]
+},
+{
+"id": "n4v0376",
+"word": "最近",
+"reading": "さいきん",
+"meaning": "recently, nowadays, in recent years, most recent, latest",
+"pos": "noun, no-adjective, adverb",
+"examples": [
+{
+"ja": "最悪だ。",
+"en": "That's the worst."
+},
+{
+"ja": "最悪だ。",
+"en": "You're the worst."
+}
+]
+},
+{
+"id": "n4v0377",
+"word": "周り",
+"reading": "まわり",
+"meaning": "surroundings",
+"pos": "noun",
+"examples": [
+{
+"ja": "それはひまわりです。",
+"en": "It's a sunflower."
+},
+{
+"ja": "それはひまわりです。",
+"en": "Those are sunflowers."
+}
+]
+},
+{
+"id": "n4v0378",
+"word": "歴史",
+"reading": "れきし",
+"meaning": "history",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は歴史が好きだ。",
+"en": "I like history."
+},
+{
+"ja": "歴史を教えています。",
+"en": "I teach history."
+}
+]
+},
+{
+"id": "n4v0379",
+"word": "不便",
+"reading": "ふべん",
+"meaning": "inconvenience",
+"pos": "noun, na-adjective",
+"examples": [
+{
+"ja": "電話がないのは不便だ。",
+"en": "Not having a telephone is an inconvenience."
+}
+]
+},
+{
+"id": "n4v0380",
+"word": "血",
+"reading": "ち",
+"meaning": "blood",
+"pos": "noun",
+"examples": [
+{
+"ja": "あれって、血？",
+"en": "Is that blood?"
+},
+{
+"ja": "血だらけだよ。",
+"en": "There's blood everywhere."
+}
+]
+},
+{
+"id": "n4v0381",
+"word": "～続ける",
+"reading": "～つづける",
+"meaning": "to continue doing ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0382",
+"word": "毛",
+"reading": "け",
+"meaning": "hair, fur",
+"pos": "noun",
+"examples": [
+{
+"ja": "毛先をそろえますか。",
+"en": "Do you want a trim?"
+},
+{
+"ja": "トムって、ロン毛なの？",
+"en": "Does Tom have long hair?"
+}
+]
+},
+{
+"id": "n4v0383",
+"word": "ひどい",
+"reading": "ひどい",
+"meaning": "terrible, awful, unfair, cruel",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "ひどい天気！",
+"en": "What awful weather!"
+},
+{
+"ja": "ひどい天気！",
+"en": "What horrible weather!"
+}
+]
+},
+{
+"id": "n4v0384",
+"word": "例えば",
+"reading": "たとえば",
+"meaning": "for example, e.g.",
+"pos": "adverb",
+"examples": [
+{
+"ja": "「何かしろよ！」「例えば？」",
+"en": "\"Do something!\" \"Like what?\""
+},
+{
+"ja": "人生はしばしば旅に例えられる。",
+"en": "Life is often compared to a journey."
+}
+]
+},
+{
+"id": "n4v0385",
+"word": "中々",
+"reading": "なかなか",
+"meaning": "very, considerably, quite",
+"pos": "adverb, na-adjective",
+"examples": [
+{
+"ja": "今食事中。",
+"en": "I'm eating."
+},
+{
+"ja": "今食事中。",
+"en": "I'm eating now."
+}
+]
+},
+{
+"id": "n4v0386",
+"word": "随分",
+"reading": "ずいぶん",
+"meaning": "extremely",
+"pos": "adverb",
+"examples": [
+{
+"ja": "ずいぶんと暗いな。",
+"en": "It's so dark."
+},
+{
+"ja": "ずいぶんと古いな。",
+"en": "It's very old."
+}
+]
+},
+{
+"id": "n4v0387",
+"word": "～やすい",
+"reading": "～やすい",
+"meaning": "easy to do ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0388",
+"word": "押し入れ",
+"reading": "おしいれ",
+"meaning": "closet",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0389",
+"word": "電灯",
+"reading": "でんとう",
+"meaning": "electric light",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0390",
+"word": "叱る",
+"reading": "しかる",
+"meaning": "to scold",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "叱っとくよ。",
+"en": "I'll scold him."
+},
+{
+"ja": "私は先生に叱られた。",
+"en": "I was scolded by my teacher."
+}
+]
+},
+{
+"id": "n4v0391",
+"word": "サンダル",
+"reading": "サンダル",
+"meaning": "sandal",
+"pos": "noun",
+"examples": [
+{
+"ja": "サンダルを買った。",
+"en": "I bought sandals."
+},
+{
+"ja": "サンダルを買った。",
+"en": "I bought a pair of sandals."
+}
+]
+},
+{
+"id": "n4v0392",
+"word": "びっくりする",
+"reading": "びっくりする",
+"meaning": "to be surprised",
+"pos": "",
+"examples": [
+{
+"ja": "私がそんなことしたら、あなたびっくりするでしょ？",
+"en": "You'd be surprised if I did that, wouldn't you?"
+}
+]
+},
+{
+"id": "n4v0393",
+"word": "うまい",
+"reading": "うまい",
+"meaning": "delicious; skillful; fortunate",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "うまく行った！",
+"en": "It worked."
+},
+{
+"ja": "うまくいった。",
+"en": "That worked."
+}
+]
+},
+{
+"id": "n4v0394",
+"word": "変える",
+"reading": "かえる",
+"meaning": "to change, to alter, to vary",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "話題変えよう。",
+"en": "Let's change the topic."
+},
+{
+"ja": "話変えてもいい？",
+"en": "Can we change the subject?"
+}
+]
+},
+{
+"id": "n4v0395",
+"word": "講堂",
+"reading": "こうどう",
+"meaning": "auditorium",
+"pos": "noun",
+"examples": [
+{
+"ja": "この講堂は300人まで入れる。",
+"en": "This auditorium can seat up to 300 people."
+}
+]
+},
+{
+"id": "n4v0396",
+"word": "子",
+"reading": "こ",
+"meaning": "child",
+"pos": "noun",
+"examples": [
+{
+"ja": "悪い子ね！",
+"en": "You're bad."
+},
+{
+"ja": "男の子ですよ。",
+"en": "It's a boy."
+}
+]
+},
+{
+"id": "n4v0397",
+"word": "沸かす",
+"reading": "わかす",
+"meaning": "to boil",
+"pos": "godan verb",
+"examples": []
+},
+{
+"id": "n4v0398",
+"word": "レジ",
+"reading": "レジ",
+"meaning": "register",
+"pos": "noun",
+"examples": [
+{
+"ja": "レジはあそこよ。",
+"en": "The cash register is over there."
+},
+{
+"ja": "レジはどこですか。",
+"en": "Where's the checkout counter?"
+}
+]
+},
+{
+"id": "n4v0399",
+"word": "しばらく",
+"reading": "しばらく",
+"meaning": "little while",
+"pos": "adverb, suru verb",
+"examples": [
+{
+"ja": "しばらくいると思う。",
+"en": "I guess I'll stay a while."
+},
+{
+"ja": "しばらくお待ちください。",
+"en": "Wait a moment."
+}
+]
+},
+{
+"id": "n4v0400",
+"word": "特に",
+"reading": "とくに",
+"meaning": "particularly",
+"pos": "adverb",
+"examples": [
+{
+"ja": "今朝は特に寒い。",
+"en": "It is especially cold this morning."
+},
+{
+"ja": "今日はとくに暑い。",
+"en": "It is especially hot today."
+}
+]
+},
+{
+"id": "n4v0401",
+"word": "空く",
+"reading": "あく",
+"meaning": "to open, to become empty (vacant)",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "空っぽだ。",
+"en": "It's empty."
+},
+{
+"ja": "空っぽだ。",
+"en": "This is empty."
+}
+]
+},
+{
+"id": "n4v0402",
+"word": "計画",
+"reading": "けいかくする",
+"meaning": "plan, project, schedule",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "時計してる？",
+"en": "Are you wearing a watch?"
+},
+{
+"ja": "計画はできた。",
+"en": "Our plan is made."
+}
+]
+},
+{
+"id": "n4v0403",
+"word": "通り",
+"reading": "とおり",
+"meaning": "~ Street, ~ Avenue",
+"pos": "noun",
+"examples": [
+{
+"ja": "その通り！",
+"en": "That's right!"
+},
+{
+"ja": "その通り！",
+"en": "That's right."
+}
+]
+},
+{
+"id": "n4v0404",
+"word": "下着",
+"reading": "したぎ",
+"meaning": "underwear",
+"pos": "noun",
+"examples": [
+{
+"ja": "この下着は、洗わないと。",
+"en": "This underwear needs to be washed."
+},
+{
+"ja": "下着までビショビショです。",
+"en": "I got soaked to the skin."
+}
+]
+},
+{
+"id": "n4v0405",
+"word": "経済",
+"reading": "けいざい",
+"meaning": "economics, finance, economy",
+"pos": "noun",
+"examples": [
+{
+"ja": "ストは国の経済をさまたげた。",
+"en": "The strike affected the nation's economy."
+},
+{
+"ja": "大学では経済学を勉強しています。",
+"en": "I'm studying economics in college."
+}
+]
+},
+{
+"id": "n4v0406",
+"word": "こう",
+"reading": "こう",
+"meaning": "like this, this way",
+"pos": "adverb",
+"examples": [
+{
+"ja": "聞こう。",
+"en": "Let's listen."
+},
+{
+"ja": "聞こう。",
+"en": "Let's just listen."
+}
+]
+},
+{
+"id": "n4v0407",
+"word": "是非",
+"reading": "ぜひ",
+"meaning": "certainly, by all means; without fail",
+"pos": "adverb",
+"examples": [
+{
+"ja": "是非ともそうしてください。",
+"en": "Please do so by all means."
+},
+{
+"ja": "是非ともアドバイスをいただきたいです。",
+"en": "We do need your advice."
+}
+]
+},
+{
+"id": "n4v0408",
+"word": "裏",
+"reading": "うら",
+"meaning": "reverse side, back",
+"pos": "noun",
+"examples": [
+{
+"ja": "裏には裏がある。",
+"en": "There are wheels within wheels."
+},
+{
+"ja": "裏には裏がある。",
+"en": "There's more to this than meets the eye."
+}
+]
+},
+{
+"id": "n4v0409",
+"word": "為",
+"reading": "ため",
+"meaning": "good, advantage, in order to",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "それは売名行為だ。",
+"en": "That's just a cheap publicity stunt."
+},
+{
+"ja": "すごく為になります。",
+"en": "That's very helpful."
+}
+]
+},
+{
+"id": "n4v0410",
+"word": "おいでになる",
+"reading": "おいでになる",
+"meaning": "(hon.) to be",
+"pos": "expression, godan verb",
+"examples": [
+{
+"ja": "おいでになるのを楽しみにしています。",
+"en": "I'm looking forward to your visit."
+}
+]
+},
+{
+"id": "n4v0411",
+"word": "変わる",
+"reading": "かわる",
+"meaning": "to change (v.i.), to be transformed, to vary",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "これは生死にかかわる問題だ。",
+"en": "It is a matter of life or death."
+}
+]
+},
+{
+"id": "n4v0412",
+"word": "以外",
+"reading": "いがい",
+"meaning": "other than, with the exception of, excepting",
+"pos": "noun",
+"examples": [
+{
+"ja": "水以外何も見えない。",
+"en": "I can't see anything but water."
+},
+{
+"ja": "水以外何も見えない。",
+"en": "I can't see anything except water."
+}
+]
+},
+{
+"id": "n4v0413",
+"word": "済む",
+"reading": "すむ",
+"meaning": "to finish, to end",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "仕事は済んだよ。",
+"en": "The work is done."
+},
+{
+"ja": "仕事は済んだの？",
+"en": "Are you done with work?"
+}
+]
+},
+{
+"id": "n4v0414",
+"word": "ハンバーグ",
+"reading": "ハンバーグ",
+"meaning": "hamburger steak",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0415",
+"word": "市",
+"reading": "し",
+"meaning": "city",
+"pos": "noun",
+"examples": [
+{
+"ja": "工業都市です。",
+"en": "It's an industrial city."
+},
+{
+"ja": "私は世界市民である。",
+"en": "I'm a citizen of the world."
+}
+]
+},
+{
+"id": "n4v0416",
+"word": "引き出し",
+"reading": "ひきだし",
+"meaning": "drawer",
+"pos": "noun",
+"examples": [
+{
+"ja": "それは引き出しに入れておきました。",
+"en": "I put it in the drawer."
+},
+{
+"ja": "これ、お前の引き出しの中にあったぞ。",
+"en": "This was in your drawer."
+}
+]
+},
+{
+"id": "n4v0417",
+"word": "遊び",
+"reading": "あそび",
+"meaning": "play",
+"pos": "noun",
+"examples": [
+{
+"ja": "遊びましょう。",
+"en": "Let's play."
+},
+{
+"ja": "遊びにこいよ。",
+"en": "Come and see me."
+}
+]
+},
+{
+"id": "n4v0418",
+"word": "支度",
+"reading": "したくする",
+"meaning": "preparation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "あなたを支持します。",
+"en": "I'm on your side."
+},
+{
+"ja": "夕飯の支度が出来ました。",
+"en": "Dinner is ready."
+}
+]
+},
+{
+"id": "n4v0419",
+"word": "～始める",
+"reading": "～はじめる",
+"meaning": "to start doing ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0420",
+"word": "見える",
+"reading": "みえる",
+"meaning": "to be visible; -- polite verb meaning 来る (くる) --",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "家が見える。",
+"en": "I see a house."
+},
+{
+"ja": "何か見える？",
+"en": "Do you see anything?"
+}
+]
+},
+{
+"id": "n4v0421",
+"word": "十分",
+"reading": "じゅうぶん",
+"meaning": "enough",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "それで十分？",
+"en": "Is it enough?"
+},
+{
+"ja": "それで十分？",
+"en": "Is that enough?"
+}
+]
+},
+{
+"id": "n4v0422",
+"word": "音",
+"reading": "おと",
+"meaning": "sound, note",
+"pos": "noun",
+"examples": [
+{
+"ja": "この音何？",
+"en": "What's this sound?"
+},
+{
+"ja": "今の音何？",
+"en": "What was that sound?"
+}
+]
+},
+{
+"id": "n4v0423",
+"word": "きっと",
+"reading": "きっと",
+"meaning": "surely, definitely, undoubtedly, certainly",
+"pos": "adverb",
+"examples": [
+{
+"ja": "きっと立ち見よ。",
+"en": "There'll be standing room only."
+},
+{
+"ja": "１０時きっかりです。",
+"en": "It's exactly 10:00."
+}
+]
+},
+{
+"id": "n4v0424",
+"word": "まず",
+"reading": "まず",
+"meaning": "first (of all), to start with",
+"pos": "adverb",
+"examples": [
+{
+"ja": "まずは食べよう。",
+"en": "Let's eat first."
+},
+{
+"ja": "まずいぞ、トム。",
+"en": "That's no good, Tom."
+}
+]
+},
+{
+"id": "n4v0425",
+"word": "遠く",
+"reading": "とおく",
+"meaning": "far away, distant",
+"pos": "noun, adverb, no-adjective",
+"examples": [
+{
+"ja": "遠すぎるわ。",
+"en": "It's too far."
+},
+{
+"ja": "待ち遠しいよ。",
+"en": "I can't wait."
+}
+]
+},
+{
+"id": "n4v0426",
+"word": "大体",
+"reading": "だいたい",
+"meaning": "approximately; in most cases; in general; to begin with (same as もともと)",
+"pos": "adverb",
+"examples": [
+{
+"ja": "大きいね。",
+"en": "It's big."
+},
+{
+"ja": "お大事に。",
+"en": "Take care."
+}
+]
+},
+{
+"id": "n4v0427",
+"word": "折れる",
+"reading": "おれる",
+"meaning": "to break, to be folded, to give in; to turn (a corner)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "どっちの足も折れている。",
+"en": "Both my legs are broken."
+}
+]
+},
+{
+"id": "n4v0428",
+"word": "正しい",
+"reading": "ただしい",
+"meaning": "correct",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "私、正しい？",
+"en": "Am I right?"
+},
+{
+"ja": "私、正しい？",
+"en": "Am I correct?"
+}
+]
+},
+{
+"id": "n4v0429",
+"word": "輸入",
+"reading": "ゆにゅう",
+"meaning": "import",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "これはドイツからの輸入車です。",
+"en": "This is a car imported from Germany."
+},
+{
+"ja": "その店は輸入品を売っています。",
+"en": "They sell imported goods at that shop."
+}
+]
+},
+{
+"id": "n4v0430",
+"word": "返事",
+"reading": "へんじ",
+"meaning": "reply, answer",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "返してよ。",
+"en": "Give it back."
+},
+{
+"ja": "返してよ。",
+"en": "Give it back to me."
+}
+]
+},
+{
+"id": "n4v0431",
+"word": "都",
+"reading": "と",
+"meaning": "metropolitan",
+"pos": "noun",
+"examples": [
+{
+"ja": "工業都市です。",
+"en": "It's an industrial city."
+},
+{
+"ja": "私は、京都に行く。",
+"en": "I'll go to Kyoto."
+}
+]
+},
+{
+"id": "n4v0432",
+"word": "産業",
+"reading": "さんぎょう",
+"meaning": "industry",
+"pos": "noun",
+"examples": [
+{
+"ja": "この町の主な産業は何ですか。",
+"en": "What is the main industry in this town?"
+},
+{
+"ja": "デトロイトは自動車産業で有名だ。",
+"en": "Detroit is famous for its car industry."
+}
+]
+},
+{
+"id": "n4v0433",
+"word": "伝える",
+"reading": "つたえる",
+"meaning": "to convey (a message); to tell, to report",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "トムに伝えて。",
+"en": "Tell Tom."
+},
+{
+"ja": "そう伝えます。",
+"en": "I'll tell him that."
+}
+]
+},
+{
+"id": "n4v0434",
+"word": "お金持ち",
+"reading": "かねもち",
+"meaning": "rich person",
+"pos": "noun",
+"examples": [
+{
+"ja": "お金持ちだったらなあ。",
+"en": "I wish I were rich."
+},
+{
+"ja": "お金持ちだったらなあ。",
+"en": "I wish that I were rich."
+}
+]
+},
+{
+"id": "n4v0435",
+"word": "説明",
+"reading": "せつめい",
+"meaning": "explanation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "説明させて。",
+"en": "Let me explain."
+},
+{
+"ja": "説明させて。",
+"en": "Let me try to explain."
+}
+]
+},
+{
+"id": "n4v0436",
+"word": "島",
+"reading": "しま",
+"meaning": "island",
+"pos": "noun",
+"examples": [
+{
+"ja": "日本は島国だ。",
+"en": "Japan is an island country."
+},
+{
+"ja": "この島はきれいだな。",
+"en": "This island is beautiful."
+}
+]
+},
+{
+"id": "n4v0437",
+"word": "道具",
+"reading": "どうぐ",
+"meaning": "tool",
+"pos": "noun",
+"examples": [
+{
+"ja": "キャンプの道具は持ってないな。",
+"en": "I don't have any camping equipment."
+}
+]
+},
+{
+"id": "n4v0438",
+"word": "滑る",
+"reading": "すべる",
+"meaning": "to slide, to slip",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "スキーは滑る？",
+"en": "Do you ski?"
+},
+{
+"ja": "そんなにうまく滑れないよ。",
+"en": "I can't ski that well."
+}
+]
+},
+{
+"id": "n4v0439",
+"word": "それほど",
+"reading": "それほど",
+"meaning": "to that degree; extent",
+"pos": "adverb",
+"examples": [
+{
+"ja": "歩いてもそれほど遠くないよ。",
+"en": "It isn't too far to walk."
+},
+{
+"ja": "歩いてもそれほど遠くないよ。",
+"en": "It's not too far to walk."
+}
+]
+},
+{
+"id": "n4v0440",
+"word": "以上",
+"reading": "いじょう",
+"meaning": "more than; this is all",
+"pos": "noun",
+"examples": [
+{
+"ja": "以上です。",
+"en": "That's all."
+},
+{
+"ja": "以上です。",
+"en": "This is it."
+}
+]
+},
+{
+"id": "n4v0441",
+"word": "～まま",
+"reading": "～まま",
+"meaning": "as it is",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0442",
+"word": "特急",
+"reading": "とっきゅう",
+"meaning": "limited express (train faster than an express)",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0443",
+"word": "プレゼント",
+"reading": "プレゼント",
+"meaning": "present, gift",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "プレゼントをどうぞ。",
+"en": "It's a present for you."
+},
+{
+"ja": "プレゼントをどうぞ。",
+"en": "This is a present for you."
+}
+]
+},
+{
+"id": "n4v0444",
+"word": "～(に) よると",
+"reading": "～(に) よると",
+"meaning": "according to ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0445",
+"word": "妻",
+"reading": "つま",
+"meaning": "wife (humble)",
+"pos": "noun",
+"examples": [
+{
+"ja": "妻にキスをした。",
+"en": "I kissed my wife."
+},
+{
+"ja": "私の妻は医者です。",
+"en": "My wife is a doctor."
+}
+]
+},
+{
+"id": "n4v0446",
+"word": "帰り",
+"reading": "かえり",
+"meaning": "return, coming back",
+"pos": "noun",
+"examples": [
+{
+"ja": "おかえり。",
+"en": "Welcome back."
+},
+{
+"ja": "おかえり。",
+"en": "Welcome home."
+}
+]
+},
+{
+"id": "n4v0447",
+"word": "具合",
+"reading": "ぐあい",
+"meaning": "condition, state, health",
+"pos": "noun",
+"examples": [
+{
+"ja": "具合はどう？",
+"en": "How do you feel?"
+},
+{
+"ja": "具合悪いの？",
+"en": "Are you feeling under the weather?"
+}
+]
+},
+{
+"id": "n4v0448",
+"word": "堅",
+"reading": "かたい",
+"meaning": "solid, hard, firm",
+"pos": "",
+"examples": [
+{
+"ja": "口は堅い？",
+"en": "Are you good at keeping secrets?"
+},
+{
+"ja": "トムは口が堅い。",
+"en": "Tom can keep a secret."
+}
+]
+},
+{
+"id": "n4v0449",
+"word": "駐車場",
+"reading": "ちゅうしゃじょう",
+"meaning": "parking lot",
+"pos": "noun",
+"examples": [
+{
+"ja": "駐車場はある？",
+"en": "Is there a parking lot?"
+},
+{
+"ja": "駐車場はありますか。",
+"en": "Is there a parking lot?"
+}
+]
+},
+{
+"id": "n4v0450",
+"word": "スーツ",
+"reading": "スーツ",
+"meaning": "suit",
+"pos": "noun",
+"examples": [
+{
+"ja": "そのスーツケース重い？",
+"en": "Are your suitcases heavy?"
+},
+{
+"ja": "スーツケースはこちらへ。",
+"en": "Put your suitcase over here."
+}
+]
+},
+{
+"id": "n4v0451",
+"word": "危険",
+"reading": "きけん",
+"meaning": "danger, risk, hazard",
+"pos": "noun, na-adjective",
+"examples": [
+{
+"ja": "火は危険です。",
+"en": "Fire is dangerous."
+},
+{
+"ja": "危険なんですか？",
+"en": "Is it dangerous?"
+}
+]
+},
+{
+"id": "n4v0452",
+"word": "髪",
+"reading": "かみ",
+"meaning": "hair",
+"pos": "noun",
+"examples": [
+{
+"ja": "髪切った？",
+"en": "Did you get a haircut?"
+},
+{
+"ja": "白髪があるの。",
+"en": "I have gray hair."
+}
+]
+},
+{
+"id": "n4v0453",
+"word": "天気予報",
+"reading": "てんきよほう",
+"meaning": "weather forecast",
+"pos": "noun",
+"examples": [
+{
+"ja": "天気予報だと午後は雨ですよ。",
+"en": "The weatherman says it'll rain in the afternoon."
+},
+{
+"ja": "天気予報だと午後は雨ですよ。",
+"en": "The weatherman says that it'll rain in the afternoon."
+}
+]
+},
+{
+"id": "n4v0454",
+"word": "彼女",
+"reading": "かのじょ",
+"meaning": "girlfriend; she",
+"pos": "pronoun",
+"examples": [
+{
+"ja": "彼女は試した。",
+"en": "She tried."
+},
+{
+"ja": "彼女は親切だ。",
+"en": "She is kind."
+}
+]
+},
+{
+"id": "n4v0455",
+"word": "間",
+"reading": "あいだ",
+"meaning": "space, interval",
+"pos": "noun",
+"examples": [
+{
+"ja": "時間なの？",
+"en": "Is it time?"
+},
+{
+"ja": "時間ある？",
+"en": "Is there time?"
+}
+]
+},
+{
+"id": "n4v0456",
+"word": "卒業",
+"reading": "そつぎょう",
+"meaning": "graduation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "トムは大卒だ。",
+"en": "Tom is a college graduate."
+},
+{
+"ja": "トムは卒業した。",
+"en": "Tom graduated."
+}
+]
+},
+{
+"id": "n4v0457",
+"word": "それで",
+"reading": "それで",
+"meaning": "and (conj.), thereupon, because of that",
+"pos": "conjunction",
+"examples": [
+{
+"ja": "それで十分？",
+"en": "Is it enough?"
+},
+{
+"ja": "それでいい？",
+"en": "Is that okay?"
+}
+]
+},
+{
+"id": "n4v0458",
+"word": "枝",
+"reading": "えだ",
+"meaning": "branch, twig",
+"pos": "noun",
+"examples": [
+{
+"ja": "その木の枝を切ったんだ。",
+"en": "I cut a branch from the tree."
+},
+{
+"ja": "たくさんの鳥が枝にとまっている。",
+"en": "Many birds are on the branch."
+}
+]
+},
+{
+"id": "n4v0459",
+"word": "専門",
+"reading": "せんもん",
+"meaning": "major; speciality",
+"pos": "noun",
+"examples": [
+{
+"ja": "専門家に聞いて。",
+"en": "Ask an expert."
+},
+{
+"ja": "これは、私の専門外だ。",
+"en": "This is outside my area of expertise."
+}
+]
+},
+{
+"id": "n4v0460",
+"word": "そろそろ",
+"reading": "そろそろ",
+"meaning": "gradually, soon",
+"pos": "adverb",
+"examples": [
+{
+"ja": "そろそろ時間だ。",
+"en": "It's about time."
+},
+{
+"ja": "そろそろ時間だ。",
+"en": "It's almost time."
+}
+]
+},
+{
+"id": "n4v0461",
+"word": "送る",
+"reading": "おくる",
+"meaning": "to send, to dispatch",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "本送ったの？",
+"en": "Did you send the book?"
+},
+{
+"ja": "写真、送って。",
+"en": "Send a photo."
+}
+]
+},
+{
+"id": "n4v0462",
+"word": "あげる",
+"reading": "あげる",
+"meaning": "to give",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "手をあげろ！",
+"en": "Put your hands up!"
+},
+{
+"ja": "してあげる。",
+"en": "I'll do it for you."
+}
+]
+},
+{
+"id": "n4v0463",
+"word": "騒ぐ",
+"reading": "さわぐ",
+"meaning": "to make noise, to clamor",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "騒ぐな。",
+"en": "Don't be noisy."
+},
+{
+"ja": "騒ぐな！",
+"en": "Don't make noise."
+}
+]
+},
+{
+"id": "n4v0464",
+"word": "尋ねる",
+"reading": "たずねる",
+"meaning": "to inquire (same as 質問する)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "みんながいつも私にそれをたずねる。",
+"en": "Everyone always asks me that."
+}
+]
+},
+{
+"id": "n4v0465",
+"word": "放送",
+"reading": "ほうそうする",
+"meaning": "broadcasting",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "放っておけ。",
+"en": "Leave it."
+},
+{
+"ja": "トムを放せ。",
+"en": "Set Tom free."
+}
+]
+},
+{
+"id": "n4v0466",
+"word": "政治",
+"reading": "せいじ",
+"meaning": "politics",
+"pos": "noun",
+"examples": [
+{
+"ja": "私のせいじゃない！",
+"en": "It isn't my fault."
+},
+{
+"ja": "私のせいじゃない。",
+"en": "It isn't my fault."
+}
+]
+},
+{
+"id": "n4v0467",
+"word": "市民",
+"reading": "しみん",
+"meaning": "citizen",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は世界市民である。",
+"en": "I'm a citizen of the world."
+}
+]
+},
+{
+"id": "n4v0468",
+"word": "ファックス",
+"reading": "ファックス",
+"meaning": "fax",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "ファックスしなきゃ。",
+"en": "I need to send a fax."
+},
+{
+"ja": "ファックス送らなきゃ。",
+"en": "I need to send a fax."
+}
+]
+},
+{
+"id": "n4v0469",
+"word": "負ける",
+"reading": "まける",
+"meaning": "to lose (a game) (v.i.), to be defeated",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "負けない！",
+"en": "I won't lose!"
+},
+{
+"ja": "負けるな。",
+"en": "Don't give in."
+}
+]
+},
+{
+"id": "n4v0470",
+"word": "指輪",
+"reading": "ゆびわ",
+"meaning": "(finger) ring",
+"pos": "noun",
+"examples": [
+{
+"ja": "これは指輪。",
+"en": "This is a ring."
+},
+{
+"ja": "指輪がない。",
+"en": "My ring is gone."
+}
+]
+},
+{
+"id": "n4v0471",
+"word": "田舎",
+"reading": "いなか",
+"meaning": "rural, countryside",
+"pos": "noun",
+"examples": [
+{
+"ja": "女の子しかいなかった。",
+"en": "There were only girls."
+},
+{
+"ja": "トムは家にいなかった。",
+"en": "Tom wasn't in the house."
+}
+]
+},
+{
+"id": "n4v0472",
+"word": "見つける",
+"reading": "みつける",
+"meaning": "to discover, to find (v.t.)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "見つけた！",
+"en": "I found it."
+},
+{
+"ja": "見つけたよ。",
+"en": "I've found it."
+}
+]
+},
+{
+"id": "n4v0473",
+"word": "高校生",
+"reading": "こうこうせい",
+"meaning": "high school student",
+"pos": "noun",
+"examples": [
+{
+"ja": "高校生なの？",
+"en": "Are you a high school student?"
+},
+{
+"ja": "高校生ですか？",
+"en": "Are you a high school student?"
+}
+]
+},
+{
+"id": "n4v0474",
+"word": "講義",
+"reading": "こうぎ",
+"meaning": "a lecture",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "講義ってもう終わった？",
+"en": "Is the lecture already finished?"
+},
+{
+"ja": "講義は時間通り始まった。",
+"en": "The lecture started on schedule."
+}
+]
+},
+{
+"id": "n4v0475",
+"word": "そんなに",
+"reading": "そんなに",
+"meaning": "so much, like that",
+"pos": "adverb",
+"examples": [
+{
+"ja": "そんなバカな！",
+"en": "No way!"
+},
+{
+"ja": "そんなものだよ。",
+"en": "It's normal."
+}
+]
+},
+{
+"id": "n4v0476",
+"word": "昼休み",
+"reading": "ひるやすみ",
+"meaning": "lunch break, noon recess",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "お昼休みはいつ？",
+"en": "When is your lunch break?"
+},
+{
+"ja": "お昼休みは、１時間です。",
+"en": "Lunch break is an hour long."
+}
+]
+},
+{
+"id": "n4v0477",
+"word": "忘れ物",
+"reading": "わすれもの",
+"meaning": "lost article, something forgotten",
+"pos": "noun",
+"examples": [
+{
+"ja": "忘れ物ない？",
+"en": "Do you have everything?"
+},
+{
+"ja": "忘れ物ない？",
+"en": "Did you forget anything?"
+}
+]
+},
+{
+"id": "n4v0478",
+"word": "下りる",
+"reading": "おりる",
+"meaning": "to get down, to go; come down",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "トム、下りてらっしゃい。",
+"en": "Come downstairs, Tom."
+},
+{
+"ja": "夜のとばりが下りつつある。",
+"en": "Darkness is falling."
+}
+]
+},
+{
+"id": "n4v0479",
+"word": "腕",
+"reading": "うで",
+"meaning": "arm (in reference to body)",
+"pos": "noun",
+"examples": [
+{
+"ja": "腕見て、腕。",
+"en": "Look at my arm."
+},
+{
+"ja": "腕時計してる？",
+"en": "Are you wearing a watch?"
+}
+]
+},
+{
+"id": "n4v0480",
+"word": "訳",
+"reading": "わけ",
+"meaning": "reason; explanation",
+"pos": "noun",
+"examples": [
+{
+"ja": "これを訳しなさい。",
+"en": "Translate this."
+},
+{
+"ja": "トムは通訳者です。",
+"en": "Tom is an interpreter."
+}
+]
+},
+{
+"id": "n4v0481",
+"word": "承知",
+"reading": "しょうちする",
+"meaning": "consent, acceptance",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "承知の上です。",
+"en": "I'm aware of that."
+},
+{
+"ja": "百も承知です。",
+"en": "You're telling me."
+}
+]
+},
+{
+"id": "n4v0482",
+"word": "日記",
+"reading": "にっき",
+"meaning": "diary, journal",
+"pos": "noun",
+"examples": [
+{
+"ja": "日記をつける。",
+"en": "I keep a diary."
+},
+{
+"ja": "日記をつける。",
+"en": "I keep a journal."
+}
+]
+},
+{
+"id": "n4v0483",
+"word": "高校",
+"reading": "こうこう",
+"meaning": "high school; senior high school",
+"pos": "",
+"examples": [
+{
+"ja": "高校生なの？",
+"en": "Are you a high school student?"
+},
+{
+"ja": "高校生ですか？",
+"en": "Are you a high school student?"
+}
+]
+},
+{
+"id": "n4v0484",
+"word": "似る",
+"reading": "にる",
+"meaning": "to resemble, to be similar",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "母似です。",
+"en": "I resemble my mother."
+},
+{
+"ja": "黒が似合うね。",
+"en": "Black suits you."
+}
+]
+},
+{
+"id": "n4v0485",
+"word": "～おわる",
+"reading": "～おわる",
+"meaning": "to finish doing ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0486",
+"word": "暖房",
+"reading": "だんぼう",
+"meaning": "heating",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "そこ暖かい？",
+"en": "Is it warm there?"
+},
+{
+"ja": "今日は暖かいな。",
+"en": "It's warm today."
+}
+]
+},
+{
+"id": "n4v0487",
+"word": "留守",
+"reading": "るす",
+"meaning": "absence; not at home",
+"pos": "noun, suru verb, no-adjective",
+"examples": [
+{
+"ja": "母は留守です。",
+"en": "My mother isn't at home."
+},
+{
+"ja": "私は留学したい。",
+"en": "I want to study abroad."
+}
+]
+},
+{
+"id": "n4v0488",
+"word": "割合",
+"reading": "わりあい",
+"meaning": "rate, ratio, percentage",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0489",
+"word": "寺",
+"reading": "てら",
+"meaning": "Buddhist temple",
+"pos": "noun",
+"examples": [
+{
+"ja": "寺院はどこですか？",
+"en": "Where's the temple?"
+},
+{
+"ja": "お寺はどこですか？",
+"en": "Where's the temple?"
+}
+]
+},
+{
+"id": "n4v0490",
+"word": "慣れる",
+"reading": "なれる",
+"meaning": "to grow accustomed to",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "何かお力になれることありませんか？",
+"en": "Is there anything I can do to help?"
+},
+{
+"ja": "何かお力になれることありませんか？",
+"en": "Is there anything I can do to help you?"
+}
+]
+},
+{
+"id": "n4v0491",
+"word": "普通",
+"reading": "ふつう",
+"meaning": "common; usual",
+"pos": "no-adjective, na-adjective",
+"examples": [
+{
+"ja": "普通だよ。",
+"en": "It's normal."
+},
+{
+"ja": "これは普通のこと？",
+"en": "Is this normal?"
+}
+]
+},
+{
+"id": "n4v0492",
+"word": "手伝う",
+"reading": "てつだう",
+"meaning": "to help",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "手伝って。",
+"en": "Help me."
+},
+{
+"ja": "手伝って。",
+"en": "Help us."
+}
+]
+},
+{
+"id": "n4v0493",
+"word": "なるほど",
+"reading": "なるほど",
+"meaning": "I see; I now understand",
+"pos": "interjection",
+"examples": [
+{
+"ja": "なるほど。",
+"en": "I see."
+},
+{
+"ja": "なるほど。",
+"en": "I understand."
+}
+]
+},
+{
+"id": "n4v0494",
+"word": "くださる",
+"reading": "くださる",
+"meaning": "(hon.) to give, to confer",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "これください。",
+"en": "I'll take it."
+},
+{
+"ja": "水をください。",
+"en": "Water, please."
+}
+]
+},
+{
+"id": "n4v0495",
+"word": "息子",
+"reading": "むすこ",
+"meaning": "(humble) son",
+"pos": "noun",
+"examples": [
+{
+"ja": "息子が一人います。",
+"en": "I have a son."
+},
+{
+"ja": "息子が一人います。",
+"en": "I've got a son."
+}
+]
+},
+{
+"id": "n4v0496",
+"word": "お子さん",
+"reading": "おこさん",
+"meaning": "(someone else's) child (polite)",
+"pos": "noun",
+"examples": [
+{
+"ja": "お子さんがおありですか。",
+"en": "Do you have kids?"
+},
+{
+"ja": "お子さんがおありですか。",
+"en": "Do you have any kids?"
+}
+]
+},
+{
+"id": "n4v0497",
+"word": "会場",
+"reading": "かいじょう",
+"meaning": "venue, meeting place",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0498",
+"word": "笑う",
+"reading": "わらう",
+"meaning": "to laugh, to smile",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "笑わないで。",
+"en": "Don't laugh."
+},
+{
+"ja": "笑顔！笑顔！",
+"en": "Try to smile."
+}
+]
+},
+{
+"id": "n4v0499",
+"word": "運ぶ",
+"reading": "はこぶ",
+"meaning": "to transport, to carry",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "運動した。",
+"en": "I exercised."
+},
+{
+"ja": "これ運んで。",
+"en": "Carry this."
+}
+]
+},
+{
+"id": "n4v0500",
+"word": "文学",
+"reading": "ぶんがく",
+"meaning": "literature",
+"pos": "noun",
+"examples": [
+{
+"ja": "天文学が大好きなんだ。",
+"en": "I love astronomy."
+}
+]
+},
+{
+"id": "n4v0501",
+"word": "光",
+"reading": "ひかり",
+"meaning": "light",
+"pos": "noun",
+"examples": [
+{
+"ja": "私、日光アレルギーなの。",
+"en": "I'm allergic to sunlight."
+}
+]
+},
+{
+"id": "n4v0502",
+"word": "お見舞い",
+"reading": "おみまい",
+"meaning": "calling on someone who is ill, visit",
+"pos": "noun",
+"examples": [
+{
+"ja": "お見舞いありがとう。",
+"en": "Thank you for coming."
+},
+{
+"ja": "入院してるトムのお見舞いに行ってきたんだ。",
+"en": "I visited Tom in the hospital."
+}
+]
+},
+{
+"id": "n4v0503",
+"word": "席",
+"reading": "せき",
+"meaning": "a seat",
+"pos": "noun",
+"examples": [
+{
+"ja": "出席します。",
+"en": "I'll attend."
+},
+{
+"ja": "そこは私の席です。",
+"en": "That's my seat."
+}
+]
+},
+{
+"id": "n4v0504",
+"word": "～様",
+"reading": "～さま",
+"meaning": "Mr., Mrs., Ms.",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0505",
+"word": "ご存じ",
+"reading": "ごぞんじ",
+"meaning": "knowing, acquaintance",
+"pos": "noun",
+"examples": [
+{
+"ja": "ご存じだった？",
+"en": "Were you aware of this?"
+},
+{
+"ja": "歌もよくご存じでしたよ。",
+"en": "They knew a lot of songs, too."
+}
+]
+},
+{
+"id": "n4v0506",
+"word": "下る",
+"reading": "さがる",
+"meaning": "to descend, to drop, to fall",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "下を見ろ。",
+"en": "See below."
+},
+{
+"ja": "下がって。",
+"en": "Step back."
+}
+]
+},
+{
+"id": "n4v0507",
+"word": "字",
+"reading": "じ",
+"meaning": "letter; character",
+"pos": "noun",
+"examples": [
+{
+"ja": "文字が大きすぎ。",
+"en": "The font is too large."
+},
+{
+"ja": "文字が小さすぎる。",
+"en": "The font is too small."
+}
+]
+},
+{
+"id": "n4v0508",
+"word": "アジア",
+"reading": "アジア",
+"meaning": "Asia",
+"pos": "noun",
+"examples": [
+{
+"ja": "日本人はアジア人です。",
+"en": "Japanese are Asians."
+},
+{
+"ja": "日本はアジアにあります。",
+"en": "Japan is in Asia."
+}
+]
+},
+{
+"id": "n4v0509",
+"word": "褒める",
+"reading": "ほめる",
+"meaning": "to praise; to say nice things",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "先生に褒められたの？",
+"en": "Were you praised by the teacher?"
+},
+{
+"ja": "トムはメアリーを褒めた。",
+"en": "Tom praised Mary."
+}
+]
+},
+{
+"id": "n4v0510",
+"word": "空く",
+"reading": "すく",
+"meaning": "to be empty (in reference to people), to be less crowded",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "空っぽだ。",
+"en": "It's empty."
+},
+{
+"ja": "空っぽだ。",
+"en": "This is empty."
+}
+]
+},
+{
+"id": "n4v0511",
+"word": "あ",
+"reading": "あ",
+"meaning": "Ah",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0512",
+"word": "最も",
+"reading": "もっとも",
+"meaning": "most",
+"pos": "adverb",
+"examples": [
+{
+"ja": "トムの話は、もっともだった。",
+"en": "What Tom said made sense."
+},
+{
+"ja": "そうなさるのもごもっともです。",
+"en": "You have every right to do that."
+}
+]
+},
+{
+"id": "n4v0513",
+"word": "合う",
+"reading": "あう",
+"meaning": "to fit, to match",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "間に合う？",
+"en": "Will you make it in time?"
+},
+{
+"ja": "その試合見た？",
+"en": "Did you watch the game?"
+}
+]
+},
+{
+"id": "n4v0514",
+"word": "～代",
+"reading": "～だい",
+"meaning": "~ age; period",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0515",
+"word": "最後",
+"reading": "さいご",
+"meaning": "last, end",
+"pos": "noun",
+"examples": [
+{
+"ja": "これで最後だ。",
+"en": "This is it."
+},
+{
+"ja": "これが最後だ。",
+"en": "This is the last one."
+}
+]
+},
+{
+"id": "n4v0516",
+"word": "値段",
+"reading": "ねだん",
+"meaning": "price",
+"pos": "noun",
+"examples": [
+{
+"ja": "値段聞いた？",
+"en": "Did you ask the price?"
+},
+{
+"ja": "値段が高すぎる！",
+"en": "It's too expensive."
+}
+]
+},
+{
+"id": "n4v0517",
+"word": "退院",
+"reading": "たいいんする",
+"meaning": "leaving hospital",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "引退しました。",
+"en": "I've retired."
+},
+{
+"ja": "トムは引退した。",
+"en": "Tom retired."
+}
+]
+},
+{
+"id": "n4v0518",
+"word": "展覧会",
+"reading": "てんらんかい",
+"meaning": "exhibition",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0519",
+"word": "久しぶり",
+"reading": "ひさしぶり",
+"meaning": "it has been a long time; for the first time in a long time",
+"pos": "no-adjective, na-adjective, noun",
+"examples": [
+{
+"ja": "久しぶり。",
+"en": "Long time, no see."
+},
+{
+"ja": "久しぶり。",
+"en": "I haven't seen you in ages."
+}
+]
+},
+{
+"id": "n4v0520",
+"word": "カーテン",
+"reading": "カーテン",
+"meaning": "curtain",
+"pos": "noun",
+"examples": [
+{
+"ja": "カーテンを開けてもいいかな？",
+"en": "May I open the curtains?"
+},
+{
+"ja": "カーテンを開けてもいいですか？",
+"en": "Can I open the curtain?"
+}
+]
+},
+{
+"id": "n4v0521",
+"word": "汽車",
+"reading": "きしゃ",
+"meaning": "train (steam)",
+"pos": "noun",
+"examples": [
+{
+"ja": "あ、汽車が来た。",
+"en": "Here comes the train!"
+},
+{
+"ja": "あ、汽車が来た。",
+"en": "Here comes the train."
+}
+]
+},
+{
+"id": "n4v0522",
+"word": "遅れる",
+"reading": "おくれる",
+"meaning": "to (be) become late",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "遅れます。",
+"en": "I'll be late."
+},
+{
+"ja": "遅れるな。",
+"en": "Don't be late."
+}
+]
+},
+{
+"id": "n4v0523",
+"word": "見つかる",
+"reading": "みつかる",
+"meaning": "to be found (v.i.), to be discovered",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "見つかったよ。",
+"en": "I found it."
+},
+{
+"ja": "見つかったよ。",
+"en": "I've found it."
+}
+]
+},
+{
+"id": "n4v0524",
+"word": "召し上がる",
+"reading": "めしあがる",
+"meaning": "-- honorific form of 食べる (たべる) and 飲む (のむ) --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "生でも召し上がれます。",
+"en": "You can eat it raw."
+},
+{
+"ja": "生でも召し上がれます。",
+"en": "It can be eaten raw."
+}
+]
+},
+{
+"id": "n4v0525",
+"word": "太る",
+"reading": "ふとる",
+"meaning": "to gain weight",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "太りたいの？",
+"en": "Do you want to put on weight?"
+},
+{
+"ja": "トムは太った。",
+"en": "Tom got fat."
+}
+]
+},
+{
+"id": "n4v0526",
+"word": "注射",
+"reading": "ちゅうしゃ",
+"meaning": "injection",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "スリに注意。",
+"en": "Beware of pickpockets."
+},
+{
+"ja": "スリに注意。",
+"en": "Watch out for pickpockets."
+}
+]
+},
+{
+"id": "n4v0527",
+"word": "様",
+"reading": "よう",
+"meaning": "way, manner, kind",
+"pos": "noun",
+"examples": [
+{
+"ja": "何様のつもり？",
+"en": "Who do you think you are?"
+},
+{
+"ja": "何様のつもり？",
+"en": "Who in the world do you think you are?"
+}
+]
+},
+{
+"id": "n4v0528",
+"word": "～おき",
+"reading": "～おき",
+"meaning": "after every ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0529",
+"word": "最初",
+"reading": "さいしょ",
+"meaning": "beginning, first",
+"pos": "no-adjective, noun, adverb",
+"examples": [
+{
+"ja": "最悪だ。",
+"en": "That's the worst."
+},
+{
+"ja": "最悪だ。",
+"en": "You're the worst."
+}
+]
+},
+{
+"id": "n4v0530",
+"word": "御～",
+"reading": "ご～",
+"meaning": "honorable ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0531",
+"word": "安心",
+"reading": "あんしん",
+"meaning": "peace of mind, relief",
+"pos": "noun, na-adjective, suru verb",
+"examples": [
+{
+"ja": "安いね。",
+"en": "It's cheap."
+},
+{
+"ja": "不安だ。",
+"en": "I'm worried."
+}
+]
+},
+{
+"id": "n4v0532",
+"word": "直る",
+"reading": "なおる",
+"meaning": "to be fixed",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "かぜがなおるのに３週間かかった。",
+"en": "It took three weeks for me to get over my cold."
+}
+]
+},
+{
+"id": "n4v0533",
+"word": "集める",
+"reading": "あつめる",
+"meaning": "to collect, to gather (v.t.), to assemble",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "はがきを集める。",
+"en": "I collect postcards."
+},
+{
+"ja": "切手を集めていた。",
+"en": "I collected stamps."
+}
+]
+},
+{
+"id": "n4v0534",
+"word": "直す",
+"reading": "なおす",
+"meaning": "to correct (v.t.); to fix",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "直して。",
+"en": "Fix it."
+},
+{
+"ja": "直せるよ。",
+"en": "I can fix it."
+}
+]
+},
+{
+"id": "n4v0535",
+"word": "続く",
+"reading": "つづく",
+"meaning": "to be continued",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "続けて。",
+"en": "Go on."
+},
+{
+"ja": "続けろ。",
+"en": "Go on."
+}
+]
+},
+{
+"id": "n4v0536",
+"word": "先輩",
+"reading": "せんぱい",
+"meaning": "senior members of a group",
+"pos": "noun, suffix",
+"examples": [
+{
+"ja": "トムは高校の先輩です。",
+"en": "Tom and I go to the same high school."
+},
+{
+"ja": "トムは高校の先輩です。",
+"en": "Tom and I went to the same high school."
+}
+]
+},
+{
+"id": "n4v0537",
+"word": "約束",
+"reading": "やくそく",
+"meaning": "arrangement, appointment, promise",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "約束する？",
+"en": "Do you promise?"
+},
+{
+"ja": "約束するよ。",
+"en": "I promise."
+}
+]
+},
+{
+"id": "n4v0538",
+"word": "世話",
+"reading": "せわする",
+"meaning": "looking after; to look after",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "大きなお世話だ。",
+"en": "None of your business."
+},
+{
+"ja": "大きなお世話だ。",
+"en": "Mind your own business!"
+}
+]
+},
+{
+"id": "n4v0539",
+"word": "近所",
+"reading": "きんじょ",
+"meaning": "neighborhood",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "近所の者なんですが。",
+"en": "We're your neighbors."
+},
+{
+"ja": "近所で火事が起こった。",
+"en": "A fire broke out near my house."
+}
+]
+},
+{
+"id": "n4v0540",
+"word": "将来",
+"reading": "しょうらい",
+"meaning": "(in the) future; prospects",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "自分の将来が気になる。",
+"en": "I worry about my future."
+},
+{
+"ja": "将来、何になりたいの？",
+"en": "What do you want to be in the future?"
+}
+]
+},
+{
+"id": "n4v0541",
+"word": "億",
+"reading": "おく",
+"meaning": "hundred million",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは億万長者だ。",
+"en": "Tom is a billionaire."
+},
+{
+"ja": "私たちは億万長者になりたい。",
+"en": "We want to be billionaires."
+}
+]
+},
+{
+"id": "n4v0542",
+"word": "数学",
+"reading": "すうがく",
+"meaning": "mathematics",
+"pos": "noun",
+"examples": [
+{
+"ja": "数学はムズイ。",
+"en": "Mathematics is difficult."
+},
+{
+"ja": "私は数学が好きだ。",
+"en": "I like math."
+}
+]
+},
+{
+"id": "n4v0543",
+"word": "文化",
+"reading": "ぶんか",
+"meaning": "culture",
+"pos": "noun",
+"examples": [
+{
+"ja": "私はギリシャ文化について学んだ。",
+"en": "I learned about Greek culture."
+},
+{
+"ja": "外国の文化について学ぶのは楽しい。",
+"en": "It's fun to learn about foreign cultures."
+}
+]
+},
+{
+"id": "n4v0544",
+"word": "払う",
+"reading": "はらう",
+"meaning": "to pay",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "払いました。",
+"en": "I paid."
+},
+{
+"ja": "今日払うよ。",
+"en": "I'll pay today."
+}
+]
+},
+{
+"id": "n4v0545",
+"word": "習慣",
+"reading": "しゅうかん",
+"meaning": "custom (in reference to culture)",
+"pos": "noun",
+"examples": [
+{
+"ja": "悪い習慣はつきやすい。",
+"en": "A bad habit is easily acquired."
+},
+{
+"ja": "悪い習慣はつきやすい。",
+"en": "It's easy to pick up bad habits."
+}
+]
+},
+{
+"id": "n4v0546",
+"word": "焼ける",
+"reading": "やける",
+"meaning": "to burn, to be roasted",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "私は日焼けをした。",
+"en": "I got a suntan."
+},
+{
+"ja": "私は日焼けをした。",
+"en": "I got a sunburn."
+}
+]
+},
+{
+"id": "n4v0547",
+"word": "君",
+"reading": "きみ",
+"meaning": "you (informal for men)",
+"pos": "pronoun",
+"examples": [
+{
+"ja": "君が走れ。",
+"en": "You run."
+},
+{
+"ja": "君が好きだ。",
+"en": "I like you."
+}
+]
+},
+{
+"id": "n4v0548",
+"word": "冷える",
+"reading": "ひえる",
+"meaning": "to grow cold, to cool down",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "冷えますね？",
+"en": "It's cold, isn't it?"
+},
+{
+"ja": "冷えてないよ。",
+"en": "It isn't cold."
+}
+]
+},
+{
+"id": "n4v0549",
+"word": "点く",
+"reading": "つく",
+"meaning": "to be started, to be switched on",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "早合点しないで。",
+"en": "Don't jump to conclusions."
+},
+{
+"ja": "テスト、何点だった？",
+"en": "What did you get on the test?"
+}
+]
+},
+{
+"id": "n4v0550",
+"word": "この間",
+"reading": "このあいだ",
+"meaning": "the other day, recently",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "この音何？",
+"en": "What's this sound?"
+},
+{
+"ja": "この本です。",
+"en": "It's this book."
+}
+]
+},
+{
+"id": "n4v0551",
+"word": "かっこう",
+"reading": "格好",
+"meaning": "appearance, manner, shape, form, posture",
+"pos": "noun",
+"examples": [
+{
+"ja": "とても見られたかっこうじゃないよ。",
+"en": "You're not fit to be seen."
+}
+]
+},
+{
+"id": "n4v0552",
+"word": "かまう",
+"reading": "",
+"meaning": "to mind, to care about, to be concerned about",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "パパにつかまれ！",
+"en": "Hang onto Daddy!"
+},
+{
+"ja": "私にかまわないで。",
+"en": "Leave me alone, please."
+}
+]
+},
+{
+"id": "n4v0553",
+"word": "続ける",
+"reading": "つづける",
+"meaning": "to continue, to keep up",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "続けて。",
+"en": "Go on."
+},
+{
+"ja": "続けろ。",
+"en": "Go on."
+}
+]
+},
+{
+"id": "n4v0554",
+"word": "落す",
+"reading": "おとす",
+"meaning": "to drop, to lose",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "落ち着け！",
+"en": "Calm down!"
+},
+{
+"ja": "落ち着け！",
+"en": "Calm down."
+}
+]
+},
+{
+"id": "n4v0555",
+"word": "明日",
+"reading": "あす",
+"meaning": "tomorrow",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "また明日。",
+"en": "See you tomorrow."
+},
+{
+"ja": "また明日。",
+"en": "Goodbye till tomorrow."
+}
+]
+},
+{
+"id": "n4v0556",
+"word": "出発",
+"reading": "しゅっぱつする",
+"meaning": "departure",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "出てけ！",
+"en": "Get out!"
+},
+{
+"ja": "上出来！",
+"en": "Well done!"
+}
+]
+},
+{
+"id": "n4v0557",
+"word": "拝見",
+"reading": "はいけんする",
+"meaning": "(humble) (polite) seeing, look at",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "毎日、拝んでます。",
+"en": "I pray every day."
+},
+{
+"ja": "ペンを拝借できますか。",
+"en": "Can I borrow your pen?"
+}
+]
+},
+{
+"id": "n4v0558",
+"word": "割れる",
+"reading": "われる",
+"meaning": "to break",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "それを言われると弱いなあ。",
+"en": "That sure puts me on the spot."
+},
+{
+"ja": "文頭には大文字が使われる。",
+"en": "A capital letter is used at the beginning of a sentence."
+}
+]
+},
+{
+"id": "n4v0559",
+"word": "背中",
+"reading": "せなか",
+"meaning": "back (of body)",
+"pos": "noun",
+"examples": [
+{
+"ja": "だれも正しい答えを出せなかった。",
+"en": "Nobody could give the correct answer."
+},
+{
+"ja": "トムはフランス語を上手く話せなかった。",
+"en": "Tom couldn't speak French well."
+}
+]
+},
+{
+"id": "n4v0560",
+"word": "新聞社",
+"reading": "しんぶんしゃ",
+"meaning": "newspaper company",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0561",
+"word": "いじめる",
+"reading": "いじめる",
+"meaning": "to bully, to torment",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "私はいじめられた。",
+"en": "I was bullied."
+},
+{
+"ja": "私はいじめにあった。",
+"en": "I was bullied."
+}
+]
+},
+{
+"id": "n4v0562",
+"word": "回る、回す",
+"reading": "まわる、まわす",
+"meaning": "to go around, to revolve",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0563",
+"word": "～君",
+"reading": "～くん",
+"meaning": "Mr. (junior) ~, master ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0564",
+"word": "おっしゃる",
+"reading": "おっしゃる",
+"meaning": "-- honorific expression for いう --",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "おっしゃる通りです。",
+"en": "You're right."
+},
+{
+"ja": "何とおっしゃいましたか。",
+"en": "I beg your pardon?"
+}
+]
+},
+{
+"id": "n4v0565",
+"word": "眠い",
+"reading": "ねむい",
+"meaning": "sleepy, drowsy",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "眠いの？",
+"en": "Are you sleepy?"
+},
+{
+"ja": "眠いなぁ。",
+"en": "I'm sleepy."
+}
+]
+},
+{
+"id": "n4v0566",
+"word": "濡れる",
+"reading": "ぬれる",
+"meaning": "to get wet",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "濡れちゃった。",
+"en": "I got wet."
+},
+{
+"ja": "服が濡れてる。",
+"en": "The clothes are wet."
+}
+]
+},
+{
+"id": "n4v0567",
+"word": "倒れる",
+"reading": "たおれる",
+"meaning": "to collapse, to break down",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "木が倒れた。",
+"en": "The tree fell down."
+},
+{
+"ja": "木がたくさん倒れた。",
+"en": "Many trees fell down."
+}
+]
+},
+{
+"id": "n4v0568",
+"word": "スーパー (マーケット)",
+"reading": "スーパー (マーケット)",
+"meaning": "supermarket",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0569",
+"word": "アクセサリー",
+"reading": "アクセサリー",
+"meaning": "accessory",
+"pos": "noun",
+"examples": [
+{
+"ja": "この服にはどんなアクセサリーを合わせるつもり？",
+"en": "What sort of jewelry are you going to wear with this dress?"
+}
+]
+},
+{
+"id": "n4v0570",
+"word": "考える",
+"reading": "かんがえる",
+"meaning": "to think (about); to consider",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "いい考えだ。",
+"en": "It's a good idea."
+},
+{
+"ja": "考えとくよ。",
+"en": "I'll think it over."
+}
+]
+},
+{
+"id": "n4v0571",
+"word": "向かう",
+"reading": "むかう",
+"meaning": "to face, to go towards",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "今向かってます。",
+"en": "I'm heading over there now."
+},
+{
+"ja": "バスは北へ向かっていた。",
+"en": "The bus was heading north."
+}
+]
+},
+{
+"id": "n4v0572",
+"word": "自由",
+"reading": "じゆう",
+"meaning": "freedom",
+"pos": "noun, na-adjective",
+"examples": [
+{
+"ja": "外出は自由です。",
+"en": "You're free to go out."
+},
+{
+"ja": "自由工作って好き？",
+"en": "Do you like arts and crafts?"
+}
+]
+},
+{
+"id": "n4v0573",
+"word": "仕方",
+"reading": "しかた",
+"meaning": "way (of doing something)",
+"pos": "noun",
+"examples": [
+{
+"ja": "仕方がないよ。",
+"en": "It can't be helped."
+},
+{
+"ja": "仕方がないよ。",
+"en": "There is no choice."
+}
+]
+},
+{
+"id": "n4v0574",
+"word": "首",
+"reading": "くび",
+"meaning": "neck",
+"pos": "noun",
+"examples": [
+{
+"ja": "おまえは首だ。",
+"en": "You're fired."
+},
+{
+"ja": "足首をひねった。",
+"en": "I twisted my ankle."
+}
+]
+},
+{
+"id": "n4v0575",
+"word": "程",
+"reading": "ほど",
+"meaning": "degree, extent",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "早ければ早い程よい。",
+"en": "The sooner, the better."
+},
+{
+"ja": "程なくして、月が顔を出した。",
+"en": "Before long, the moon came out."
+}
+]
+},
+{
+"id": "n4v0576",
+"word": "代わり",
+"reading": "かわり",
+"meaning": "substitute, replacement",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "おかわりをどうぞ。",
+"en": "Please have a second helping."
+},
+{
+"ja": "水のお代わりを下さい。",
+"en": "I'd like some more water."
+}
+]
+},
+{
+"id": "n4v0577",
+"word": "失敗",
+"reading": "しっぱい",
+"meaning": "failure, mistake",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "失敗した。",
+"en": "I failed."
+},
+{
+"ja": "失敗した。",
+"en": "I messed up."
+}
+]
+},
+{
+"id": "n4v0578",
+"word": "工業",
+"reading": "こうぎょう",
+"meaning": "(manufacturing) industry",
+"pos": "noun",
+"examples": [
+{
+"ja": "工業都市です。",
+"en": "It's an industrial city."
+},
+{
+"ja": "日本は工業国だ。",
+"en": "Japan is an industrial nation."
+}
+]
+},
+{
+"id": "n4v0579",
+"word": "移る",
+"reading": "うつる",
+"meaning": "to move (from a house); to transfer (from a department); to shift",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "どこに移転するの？",
+"en": "Where are you moving to?"
+},
+{
+"ja": "ボストンに移ったんだ。",
+"en": "I've moved to Boston."
+}
+]
+},
+{
+"id": "n4v0580",
+"word": "スーツケース",
+"reading": "スーツケース",
+"meaning": "suitcase",
+"pos": "noun",
+"examples": [
+{
+"ja": "そのスーツケース重い？",
+"en": "Are your suitcases heavy?"
+},
+{
+"ja": "スーツケースはこちらへ。",
+"en": "Put your suitcase over here."
+}
+]
+},
+{
+"id": "n4v0581",
+"word": "ひげ",
+"reading": "ひげ",
+"meaning": "beard",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "トムは口ひげを生やした。",
+"en": "Tom grew a mustache."
+},
+{
+"ja": "トムは口ひげを生やした。",
+"en": "Tom grew a moustache."
+}
+]
+},
+{
+"id": "n4v0582",
+"word": "研究室",
+"reading": "けんきゅうしつ",
+"meaning": "the professor's office; laboratory",
+"pos": "noun",
+"examples": [
+{
+"ja": "ジャクソン先生の研究室ってどこ？",
+"en": "Where is Professor Jackson's office?"
+}
+]
+},
+{
+"id": "n4v0583",
+"word": "工場",
+"reading": "こうじょう",
+"meaning": "factory",
+"pos": "noun",
+"examples": [
+{
+"ja": "工場で働いています。",
+"en": "I work in a factory."
+},
+{
+"ja": "工場で働きたいんだ。",
+"en": "I want to work in a factory."
+}
+]
+},
+{
+"id": "n4v0584",
+"word": "紹介",
+"reading": "しょうかい",
+"meaning": "an introduction",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "私の弟を紹介します。",
+"en": "I'll introduce you to my younger brother."
+},
+{
+"ja": "かわいい子紹介してよ。",
+"en": "Introduce me to a cute girl."
+}
+]
+},
+{
+"id": "n4v0585",
+"word": "けれど",
+"reading": "けれど",
+"meaning": "but, although",
+"pos": "",
+"examples": [
+{
+"ja": "ちょっとお話ししたいのですけれど。",
+"en": "I'd like to speak to you for a moment."
+},
+{
+"ja": "このドレスを試着してみたいのですけれど。",
+"en": "I'd like to try on this dress."
+}
+]
+},
+{
+"id": "n4v0586",
+"word": "舟",
+"reading": "ふね",
+"meaning": "ship, boat",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0587",
+"word": "動く",
+"reading": "うごく",
+"meaning": "to move",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "動くな！",
+"en": "Freeze!"
+},
+{
+"ja": "動いた！",
+"en": "It worked."
+}
+]
+},
+{
+"id": "n4v0588",
+"word": "～(に) ついて",
+"reading": "～(に) ついて",
+"meaning": "about, concerning",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0589",
+"word": "コンサート",
+"reading": "コンサート",
+"meaning": "concert",
+"pos": "noun",
+"examples": [
+{
+"ja": "コンサートよかった？",
+"en": "Did you have a good concert?"
+},
+{
+"ja": "コンサートに行くの？",
+"en": "Are you going to the concert?"
+}
+]
+},
+{
+"id": "n4v0590",
+"word": "虫",
+"reading": "むし",
+"meaning": "insect",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムは本の虫だ。",
+"en": "Tom is a bookworm."
+},
+{
+"ja": "トムって、弱虫ね。",
+"en": "Tom is a coward."
+}
+]
+},
+{
+"id": "n4v0591",
+"word": "優しい",
+"reading": "やさしい",
+"meaning": "kind (person), gentle (person), easy (problem)",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "私はその本がやさしいとわかった。",
+"en": "I found the book easy."
+},
+{
+"ja": "女の子はほとんどみんなやさしい。",
+"en": "Almost all girls are kind."
+}
+]
+},
+{
+"id": "n4v0592",
+"word": "コンピュータ",
+"reading": "コンピュータ",
+"meaning": "computer",
+"pos": "",
+"examples": [
+{
+"ja": "そのコンピュータ、ダメかも。",
+"en": "The computer might not work."
+},
+{
+"ja": "私はコンピューターを使います。",
+"en": "I'm using the computer."
+}
+]
+},
+{
+"id": "n4v0593",
+"word": "植える",
+"reading": "うえる",
+"meaning": "to plant",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "この木はいつ植えたの？",
+"en": "When did you plant this tree?"
+},
+{
+"ja": "３年前にこの木を植えた。",
+"en": "I planted this tree three years ago."
+}
+]
+},
+{
+"id": "n4v0594",
+"word": "両方",
+"reading": "りょうほう",
+"meaning": "both sides, both parties",
+"pos": "noun, no-adjective",
+"examples": [
+{
+"ja": "両方好きよ。",
+"en": "I like them both."
+},
+{
+"ja": "両方好きよ。",
+"en": "I like both of them."
+}
+]
+},
+{
+"id": "n4v0595",
+"word": "汚れる",
+"reading": "よごれる",
+"meaning": "to become dirty",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "顔が汚れてるよ。",
+"en": "Your face is dirty."
+},
+{
+"ja": "足が汚れているよ。",
+"en": "Your feet are dirty."
+}
+]
+},
+{
+"id": "n4v0596",
+"word": "水泳",
+"reading": "すいえい",
+"meaning": "swimming",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "水をくれ。",
+"en": "Pass me the water."
+},
+{
+"ja": "水をくれ。",
+"en": "Give me some water."
+}
+]
+},
+{
+"id": "n4v0597",
+"word": "経験",
+"reading": "けいけんする",
+"meaning": "experience",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "年月が経った。",
+"en": "Years passed."
+},
+{
+"ja": "時が経つのは早い。",
+"en": "Time passes quickly."
+}
+]
+},
+{
+"id": "n4v0598",
+"word": "勝つ",
+"reading": "かつ",
+"meaning": "to win",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "勝った？",
+"en": "Did I win?"
+},
+{
+"ja": "勝つよ。",
+"en": "We'll win."
+}
+]
+},
+{
+"id": "n4v0599",
+"word": "砂",
+"reading": "すな",
+"meaning": "sand",
+"pos": "noun",
+"examples": [
+{
+"ja": "目に砂が入った。",
+"en": "I got some sand in my eye."
+},
+{
+"ja": "目に砂が入りました。",
+"en": "I got some sand in my eye."
+}
+]
+},
+{
+"id": "n4v0600",
+"word": "警察",
+"reading": "けいさつ",
+"meaning": "police; police station",
+"pos": "noun",
+"examples": [
+{
+"ja": "警察に電話したよ。",
+"en": "I called the police."
+},
+{
+"ja": "警察に行ってきた。",
+"en": "I went to the police."
+}
+]
+},
+{
+"id": "n4v0601",
+"word": "取り替える",
+"reading": "とりかえる",
+"meaning": "to exchange, to replace",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "取り替えてください。",
+"en": "Please replace it."
+},
+{
+"ja": "取り替えてください。",
+"en": "Could you exchange it with a different one?"
+}
+]
+},
+{
+"id": "n4v0602",
+"word": "急ぐ",
+"reading": "いそぐ",
+"meaning": "to hurry, to be in a hurry, to rush",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "急ごう。",
+"en": "Let's hurry."
+},
+{
+"ja": "急ごう。",
+"en": "Let's hurry up."
+}
+]
+},
+{
+"id": "n4v0603",
+"word": "簡単",
+"reading": "かんたん",
+"meaning": "simple",
+"pos": "na-adjective, noun",
+"examples": [
+{
+"ja": "簡単だった。",
+"en": "It was easy."
+},
+{
+"ja": "簡単、簡単。",
+"en": "It's so easy."
+}
+]
+},
+{
+"id": "n4v0604",
+"word": "参る",
+"reading": "まいる",
+"meaning": "humble expression for 行く and 来る",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "参りました。",
+"en": "I give up."
+},
+{
+"ja": "参ったなあ。",
+"en": "Now I'm done for."
+}
+]
+},
+{
+"id": "n4v0605",
+"word": "全然",
+"reading": "ぜんぜん",
+"meaning": "not at all; wholly, entirely",
+"pos": "adverb",
+"examples": [
+{
+"ja": "バナナはぜんぜんほしくない。",
+"en": "I don't want any bananas at all."
+},
+{
+"ja": "あなたの仕事はぜんぜんなってない。",
+"en": "Your work is far from being satisfactory."
+}
+]
+},
+{
+"id": "n4v0606",
+"word": "特別",
+"reading": "とくべつ",
+"meaning": "special",
+"pos": "na-adjective, no-adjective, adverb, noun",
+"examples": [
+{
+"ja": "今朝は特に寒い。",
+"en": "It is especially cold this morning."
+},
+{
+"ja": "今日は特別な日だね。",
+"en": "It's your special day."
+}
+]
+},
+{
+"id": "n4v0607",
+"word": "復習",
+"reading": "ふくしゅう",
+"meaning": "review (of lessons), revision",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "トムは回復した。",
+"en": "Tom recovered."
+},
+{
+"ja": "トムは回復した。",
+"en": "Tom has recovered."
+}
+]
+},
+{
+"id": "n4v0608",
+"word": "間に合う",
+"reading": "まにあう",
+"meaning": "to be in time for",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "間に合う？",
+"en": "Will you make it in time?"
+},
+{
+"ja": "間に合いそう？",
+"en": "Can you make it in time?"
+}
+]
+},
+{
+"id": "n4v0609",
+"word": "役に立つ",
+"reading": "やくにたつ",
+"meaning": "to be helpful, to be useful",
+"pos": "expression, godan verb",
+"examples": [
+{
+"ja": "役に立つはずだ。",
+"en": "That ought to help."
+},
+{
+"ja": "役に立つはずだ。",
+"en": "This ought to help."
+}
+]
+},
+{
+"id": "n4v0610",
+"word": "もうすぐ",
+"reading": "もうすぐ",
+"meaning": "very soon; in a few moments; days",
+"pos": "expression, adverb",
+"examples": [
+{
+"ja": "もうすぐ夏ね。",
+"en": "It's almost summer."
+},
+{
+"ja": "もうすぐ夏ね。",
+"en": "It'll be summer soon."
+}
+]
+},
+{
+"id": "n4v0611",
+"word": "真中",
+"reading": "まんなか",
+"meaning": "middle, center",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0612",
+"word": "戻る",
+"reading": "もどる",
+"meaning": "to return (v.i.); to come back",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "５時までにもどるなら行ってもいいよ。",
+"en": "You may go on condition that you return by five."
+}
+]
+},
+{
+"id": "n4v0613",
+"word": "研究",
+"reading": "けんきゅう",
+"meaning": "study, research, investigation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "野生の花の研究が好きだ。",
+"en": "I like studying wild flowers."
+},
+{
+"ja": "研究ははかどりましたか。",
+"en": "Have you made progress in your studies?"
+}
+]
+},
+{
+"id": "n4v0614",
+"word": "ケーキ",
+"reading": "ケーキ",
+"meaning": "cake",
+"pos": "noun",
+"examples": [
+{
+"ja": "ケーキをどうぞ。",
+"en": "Please have some cake."
+},
+{
+"ja": "ケーキをどうぞ。",
+"en": "Help yourself to the cake."
+}
+]
+},
+{
+"id": "n4v0615",
+"word": "草",
+"reading": "くさ",
+"meaning": "grass",
+"pos": "noun",
+"examples": [
+{
+"ja": "牛は草を食べる。",
+"en": "Cows eat grass."
+},
+{
+"ja": "牛が草を食べている。",
+"en": "The cows are eating grass."
+}
+]
+},
+{
+"id": "n4v0616",
+"word": "込む",
+"reading": "こむ",
+"meaning": "to be crowded",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "引っ込んでて！",
+"en": "Back off!"
+},
+{
+"ja": "飲み込みが早いね。",
+"en": "You've got a good head on your shoulders."
+}
+]
+},
+{
+"id": "n4v0617",
+"word": "この頃",
+"reading": "このごろ",
+"meaning": "these days, nowadays",
+"pos": "adverb, noun",
+"examples": [
+{
+"ja": "この音何？",
+"en": "What's this sound?"
+},
+{
+"ja": "この本です。",
+"en": "It's this book."
+}
+]
+},
+{
+"id": "n4v0618",
+"word": "訪ねる",
+"reading": "たずねる",
+"meaning": "to visit",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "みんながいつも私にそれをたずねる。",
+"en": "Everyone always asks me that."
+}
+]
+},
+{
+"id": "n4v0619",
+"word": "下げる",
+"reading": "さげる",
+"meaning": "to lower (v.t.); to hang",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "頭を下げろ！",
+"en": "Duck!"
+},
+{
+"ja": "手を下げろ。",
+"en": "Put your hand down."
+}
+]
+},
+{
+"id": "n4v0620",
+"word": "花見",
+"reading": "はなみ",
+"meaning": "cherry-blossom viewing",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "本物の花？",
+"en": "Is the flower real?"
+},
+{
+"ja": "本物の花？",
+"en": "Are the flowers real?"
+}
+]
+},
+{
+"id": "n4v0621",
+"word": "途中",
+"reading": "とちゅう",
+"meaning": "on the way, midway",
+"pos": "noun, adverb",
+"examples": [
+{
+"ja": "家に帰る途中なの？",
+"en": "Are you on your way home?"
+},
+{
+"ja": "駅に行く途中なの。",
+"en": "I'm on my way to the station."
+}
+]
+},
+{
+"id": "n4v0622",
+"word": "入院",
+"reading": "にゅういんする",
+"meaning": "hospitalization",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "入って。",
+"en": "Come in."
+},
+{
+"ja": "入って。",
+"en": "Do come in."
+}
+]
+},
+{
+"id": "n4v0623",
+"word": "乗り換える",
+"reading": "のりかえる",
+"meaning": "to transfer (trains), to change (bus, train, etc.)",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "東京駅で乗り換えるんだよ。",
+"en": "Change trains at Tokyo Station."
+},
+{
+"ja": "どこで乗り換えるのでしょうか。",
+"en": "Where do I have to change trains?"
+}
+]
+},
+{
+"id": "n4v0624",
+"word": "別れる",
+"reading": "わかれる",
+"meaning": "to part from, to separate",
+"pos": "ichidan verb",
+"examples": [
+{
+"ja": "ここでお別れだ。",
+"en": "This is where we part."
+},
+{
+"ja": "トムと別れるの？",
+"en": "Are you breaking up with Tom?"
+}
+]
+},
+{
+"id": "n4v0625",
+"word": "～町",
+"reading": "～ちょう",
+"meaning": "the town of ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0626",
+"word": "安全",
+"reading": "あんぜん",
+"meaning": "safety, security",
+"pos": "noun, na-adjective",
+"examples": [
+{
+"ja": "安全な旅を。",
+"en": "Have a safe trip."
+},
+{
+"ja": "安全運転してね。",
+"en": "Drive safely."
+}
+]
+},
+{
+"id": "n4v0627",
+"word": "看護婦",
+"reading": "かんごふ",
+"meaning": "(female) nurse",
+"pos": "noun",
+"examples": [
+{
+"ja": "私は看護婦です。",
+"en": "I'm a nurse."
+},
+{
+"ja": "私は看護婦になりたい。",
+"en": "I want to be a nurse."
+}
+]
+},
+{
+"id": "n4v0628",
+"word": "見物",
+"reading": "けんぶつ",
+"meaning": "sightseeing",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "見せて。",
+"en": "Show me."
+},
+{
+"ja": "お見事！",
+"en": "Good job!"
+}
+]
+},
+{
+"id": "n4v0629",
+"word": "相談",
+"reading": "そうだんする",
+"meaning": "consultation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "医者に相談しなよ。",
+"en": "Consult a doctor."
+},
+{
+"ja": "ものは相談だけど。",
+"en": "I have something to ask of you."
+}
+]
+},
+{
+"id": "n4v0630",
+"word": "ガソリンスタンド",
+"reading": "ガソリンスタンド",
+"meaning": "gas station, service station",
+"pos": "noun",
+"examples": [
+{
+"ja": "ガソリンスタンドは１キロ先にあります。",
+"en": "A gas station is one kilometer ahead."
+},
+{
+"ja": "ガソリンスタンドは１キロ先にあります。",
+"en": "There is a gas station one kilometer ahead."
+}
+]
+},
+{
+"id": "n4v0631",
+"word": "テニス",
+"reading": "テニス",
+"meaning": "tennis",
+"pos": "noun",
+"examples": [
+{
+"ja": "テニスはするの？",
+"en": "Do you play tennis?"
+},
+{
+"ja": "テニスはしたの？",
+"en": "Did you play tennis?"
+}
+]
+},
+{
+"id": "n4v0632",
+"word": "眠る",
+"reading": "ねむる",
+"meaning": "to sleep",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "眠いの？",
+"en": "Are you sleepy?"
+},
+{
+"ja": "眠いなぁ。",
+"en": "I'm sleepy."
+}
+]
+},
+{
+"id": "n4v0633",
+"word": "上がる",
+"reading": "あがる",
+"meaning": "to rise, to go up",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "出来上がった？",
+"en": "Is it done?"
+},
+{
+"ja": "出来上がった？",
+"en": "Is it finished?"
+}
+]
+},
+{
+"id": "n4v0634",
+"word": "翻訳",
+"reading": "ほんやく",
+"meaning": "translation",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "私は翻訳家です。",
+"en": "I am a translator."
+},
+{
+"ja": "この翻訳はどう？",
+"en": "How's this translation?"
+}
+]
+},
+{
+"id": "n4v0635",
+"word": "食事",
+"reading": "しょくじする",
+"meaning": "meal",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "食べた。",
+"en": "We ate."
+},
+{
+"ja": "食べた。",
+"en": "I've eaten."
+}
+]
+},
+{
+"id": "n4v0636",
+"word": "おかげ",
+"reading": "お陰",
+"meaning": "thanks or owing to",
+"pos": "noun",
+"examples": [
+{
+"ja": "あなたのおかげです。",
+"en": "I owe you a lot."
+},
+{
+"ja": "おかげさまで元気です。",
+"en": "I'm fine, thank you."
+}
+]
+},
+{
+"id": "n4v0637",
+"word": "娘",
+"reading": "むすめ",
+"meaning": "daughter (humble)",
+"pos": "noun",
+"examples": [
+{
+"ja": "娘が大好きだ。",
+"en": "I love my daughter."
+},
+{
+"ja": "これは娘です。",
+"en": "This is my daughter."
+}
+]
+},
+{
+"id": "n4v0638",
+"word": "湯",
+"reading": "ゆ",
+"meaning": "hot water",
+"pos": "noun",
+"examples": [
+{
+"ja": "お湯が出ません。",
+"en": "There's no hot water."
+},
+{
+"ja": "お湯が出ません。",
+"en": "The hot water isn't running."
+}
+]
+},
+{
+"id": "n4v0639",
+"word": "競争",
+"reading": "きょうそう",
+"meaning": "competition, contest",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "うさぎとかめが競走した。",
+"en": "A hare raced with a tortoise."
+},
+{
+"ja": "競争それ自体は悪くない。",
+"en": "Competition isn't bad in itself."
+}
+]
+},
+{
+"id": "n4v0640",
+"word": "会議",
+"reading": "かいぎ",
+"meaning": "business meeting; conference",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "会いたい。",
+"en": "I want to see you."
+},
+{
+"ja": "また会おう！",
+"en": "See you!"
+}
+]
+},
+{
+"id": "n4v0641",
+"word": "湖",
+"reading": "みずうみ",
+"meaning": "lake",
+"pos": "noun",
+"examples": [
+{
+"ja": "この湖には魚が多い。",
+"en": "There are many fish in this lake."
+},
+{
+"ja": "この湖には魚が多い。",
+"en": "There are a lot of fish in this lake."
+}
+]
+},
+{
+"id": "n4v0642",
+"word": "集まる",
+"reading": "あつまる",
+"meaning": "to gather (v.i.), to collect",
+"pos": "godan verb",
+"examples": [
+{
+"ja": "明日集まりましょう。",
+"en": "Let's get together tomorrow."
+},
+{
+"ja": "仕事の後集まりたい？",
+"en": "Do you want to get together after work?"
+}
+]
+},
+{
+"id": "n4v0643",
+"word": "～にくい",
+"reading": "～にくい",
+"meaning": "difficult to do ~",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0644",
+"word": "生活",
+"reading": "せいかつする",
+"meaning": "living, life; to live",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "学生です。",
+"en": "I'm a student."
+},
+{
+"ja": "学生です。",
+"en": "I'm in school."
+}
+]
+},
+{
+"id": "n4v0645",
+"word": "糸",
+"reading": "いと",
+"meaning": "thread",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0646",
+"word": "関係",
+"reading": "かんけい",
+"meaning": "relation(ship), connection",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "私には関係ない！",
+"en": "It's none of my business!"
+},
+{
+"ja": "お前には関係ない。",
+"en": "None of your business."
+}
+]
+},
+{
+"id": "n4v0647",
+"word": "ピアノ",
+"reading": "ピアノ",
+"meaning": "piano",
+"pos": "noun",
+"examples": [
+{
+"ja": "ピアノは好き？",
+"en": "Do you like the piano?"
+},
+{
+"ja": "古いピアノだよ。",
+"en": "It's an old piano."
+}
+]
+},
+{
+"id": "n4v0648",
+"word": "～目",
+"reading": "～め",
+"meaning": "number ~ sequence, ~nd; ~th",
+"pos": "",
+"examples": []
+},
+{
+"id": "n4v0649",
+"word": "番組",
+"reading": "ばんぐみ",
+"meaning": "broadcast program",
+"pos": "noun",
+"examples": [
+{
+"ja": "この番組見る？",
+"en": "Do you want to watch this program?"
+},
+{
+"ja": "いい番組でした。",
+"en": "That was a good show."
+}
+]
+},
+{
+"id": "n4v0650",
+"word": "急",
+"reading": "きゅう",
+"meaning": "urgent, sudden; steep",
+"pos": "na-adjective",
+"examples": [
+{
+"ja": "急ごう。",
+"en": "Let's hurry."
+},
+{
+"ja": "急ごう。",
+"en": "Let's hurry up."
+}
+]
+},
+{
+"id": "n4v0651",
+"word": "棚",
+"reading": "たな",
+"meaning": "shelves, rack",
+"pos": "noun",
+"examples": [
+{
+"ja": "棚は空っぽです。",
+"en": "The shelves are empty."
+},
+{
+"ja": "棚には何もない。",
+"en": "The shelves are empty."
+}
+]
+},
+{
+"id": "n4v0652",
+"word": "木綿",
+"reading": "もめん",
+"meaning": "cotton",
+"pos": "noun",
+"examples": []
+},
+{
+"id": "n4v0653",
+"word": "輸出",
+"reading": "ゆしゅつする",
+"meaning": "export",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "これはドイツからの輸入車です。",
+"en": "This is a car imported from Germany."
+},
+{
+"ja": "その店は輸入品を売っています。",
+"en": "They sell imported goods at that shop."
+}
+]
+},
+{
+"id": "n4v0654",
+"word": "タイプ",
+"reading": "タイプ",
+"meaning": "type, style",
+"pos": "noun",
+"examples": [
+{
+"ja": "トムって、タイプ？",
+"en": "Is Tom your type?"
+},
+{
+"ja": "どんな子がタイプ？",
+"en": "What type of girl is your type?"
+}
+]
+},
+{
+"id": "n4v0655",
+"word": "すり",
+"reading": "すり",
+"meaning": "pickpocket",
+"pos": "noun, suru verb",
+"examples": [
+{
+"ja": "私はすりにやられた。",
+"en": "My pocket was picked."
+},
+{
+"ja": "手すりにつかまりなさい。",
+"en": "Hold the handrail."
+}
+]
+},
+{
+"id": "n4v0656",
+"word": "うれしい",
+"reading": "嬉しい",
+"meaning": "to be happy; to be glad",
+"pos": "i-adjective",
+"examples": [
+{
+"ja": "うれしくないの？",
+"en": "Aren't you happy?"
+},
+{
+"ja": "会えてうれしいよ。",
+"en": "Nice to see you."
+}
+]
+},
+{
+"id": "n4v0657",
+"word": "アルコール",
+"reading": "アルコール",
+"meaning": "alcohol",
+"pos": "noun",
+"examples": [
+{
+"ja": "アルコールは薬物だよ。",
+"en": "Alcohol is a drug."
+},
+{
+"ja": "ワインはアルコール飲料です。",
+"en": "Wine is an alcoholic beverage."
+}
+]
+},
+{
+"id": "n4v0658",
+"word": "ソフト",
+"reading": "ソフト",
+"meaning": "soft; soft hat; software",
+"pos": "na-adjective, no-adjective",
+"examples": [
+{
+"ja": "このソフトはフリーです。",
+"en": "This software is free."
+},
+{
+"ja": "ソフトドリンクはありますか。",
+"en": "Do you have any soft drinks?"
+}
+]
+},
+{
+"id": "n4v0659",
+"word": "神社",
+"reading": "じんじゃ",
+"meaning": "Shinto shrine",
+"pos": "noun",
+"examples": [
+{
+"ja": "その神社は２００年前に建てられた。",
+"en": "The shrine was built two hundred years ago."
+}
+]
+},
+{
+"id": "n4v0660",
+"word": "大分",
+"reading": "だいぶ",
+"meaning": "fairly well, to a large extent, considerably, pretty much",
+"pos": "adverb",
+"examples": [
+{
+"ja": "大きいね。",
+"en": "It's big."
+},
+{
+"ja": "お大事に。",
+"en": "Take care."
+}
+]
+},
+{
+"id": "n4v0661",
+"word": "楽しみ",
+"reading": "たのしみ",
+"meaning": "pleasure, joy",
+"pos": "noun, na-adjective",
+"examples": [
+{
+"ja": "明日楽しみだな。",
+"en": "I'm looking forward to tomorrow."
+},
+{
+"ja": "それは楽しみです。",
+"en": "I'll look forward to it."
+}
+]
+},
+{
+"id": "n4v0662",
+"word": "趣味",
+"reading": "しゅみ",
+"meaning": "hobby; pastime",
+"pos": "noun",
+"examples": [
+{
+"ja": "趣味は何ですか。",
+"en": "What's your hobby?"
+},
+{
+"ja": "トムは多趣味だ。",
+"en": "Tom has varied tastes."
+}
+]
+},
+{
+"id": "n4v0663",
+"word": "電報",
+"reading": "でんぽう",
+"meaning": "telegram",
+"pos": "noun",
+"examples": [
+{
+"ja": "電報を送りたいんですが。",
+"en": "I want to send a telegram."
+}
+]
+},
+{
+"id": "n4v0664",
+"word": "家内",
+"reading": "かない",
+"meaning": "(one's own) wife",
+"pos": "noun",
+"examples": [
+{
+"ja": "動かないで！",
+"en": "Hold it!"
+},
+{
+"ja": "動かないで。",
+"en": "Hold it."
+}
+]
+},
+{
+"id": "n4v0665",
+"word": "指",
+"reading": "ゆび",
+"meaning": "finger",
+"pos": "noun",
+"examples": [
+{
+"ja": "指を開いて。",
+"en": "Spread your fingers."
+},
+{
+"ja": "指をなめるな。",
+"en": "Don't lick your fingers."
+}
+]
+},
+{
+"id": "n4v0666",
+"word": "これから",
+"reading": "これから",
+"meaning": "from now on, after this",
+"pos": "expression",
+"examples": [
+{
+"ja": "これから帰ります。",
+"en": "I'm going home now."
+},
+{
+"ja": "夜はまだこれからだ。",
+"en": "The night is young."
+}
+]
+},
+{
+"id": "n4v0667",
+"word": "たまに",
+"reading": "たまに",
+"meaning": "occasionally",
+"pos": "adverb",
+"examples": [
+{
+"ja": "こちらに来たまえ。",
+"en": "Come over here."
+},
+{
+"ja": "たまに夕食作るよ。",
+"en": "I sometimes cook dinner."
+}
+]
+},
+{
+"id": "n4v0668",
+"word": "社会",
+"reading": "しゃかい",
+"meaning": "society",
+"pos": "noun",
+"examples": [
+{
+"ja": "われわれは文明社会に生きている。",
+"en": "We live in a civilized society."
+}
+]
+}
+]
