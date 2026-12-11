@@ -1,0 +1,13227 @@
+[
+{
+"kanji": "亡",
+"strokes": 3,
+"grade": 6,
+"on": [
+"ボウ",
+"モウ"
+],
+"kun": [
+"な.い",
+"な.き-",
+"ほろ.びる",
+"ほろ.ぶ",
+"ほろ.ぼす"
+],
+"meanings": [
+"deceased",
+"the late",
+"dying",
+"perish"
+],
+"words": [
+{
+"word": "死亡",
+"reading": "しぼう",
+"meaning": "death"
+},
+{
+"word": "亡くす",
+"reading": "なくす",
+"meaning": "to lose someone"
+}
+],
+"codepoint": "04ea1"
+},
+{
+"kanji": "予",
+"strokes": 4,
+"grade": 3,
+"on": [
+"ヨ",
+"シャ"
+],
+"kun": [
+"あらかじ.め"
+],
+"meanings": [
+"beforehand",
+"previous",
+"myself",
+"I"
+],
+"words": [
+{
+"word": "予期",
+"reading": "よき",
+"meaning": "expectation, forecast"
+},
+{
+"word": "予算",
+"reading": "よさん",
+"meaning": "estimate, budget"
+},
+{
+"word": "予測",
+"reading": "よそく",
+"meaning": "prediction, estimation"
+},
+{
+"word": "予報",
+"reading": "よほう",
+"meaning": "forecast, prediction"
+}
+],
+"codepoint": "04e88"
+},
+{
+"kanji": "互",
+"strokes": 4,
+"grade": 8,
+"on": [
+"ゴ"
+],
+"kun": [
+"たが.い",
+"かたみ.に"
+],
+"meanings": [
+"mutually",
+"reciprocally",
+"together"
+],
+"words": [
+{
+"word": "お互い",
+"reading": "おたがい",
+"meaning": "mutual, reciprocal, each other"
+},
+{
+"word": "互い",
+"reading": "たがい",
+"meaning": "mutual, each other"
+}
+],
+"codepoint": "04e92"
+},
+{
+"kanji": "公",
+"strokes": 4,
+"grade": 2,
+"on": [
+"コウ",
+"ク"
+],
+"kun": [
+"おおやけ"
+],
+"meanings": [
+"public",
+"prince",
+"official",
+"governmental"
+],
+"words": [
+{
+"word": "公正",
+"reading": "こうせい",
+"meaning": "justice, fairness, impartiality"
+},
+{
+"word": "公平",
+"reading": "こうへい",
+"meaning": "fairness, impartial, justice"
+},
+{
+"word": "公演",
+"reading": "こうえん",
+"meaning": "public performance"
+}
+],
+"codepoint": "0516c"
+},
+{
+"kanji": "化",
+"strokes": 4,
+"grade": 3,
+"on": [
+"カ",
+"ケ"
+],
+"kun": [
+"ば.ける",
+"ば.かす",
+"ふ.ける",
+"け.する"
+],
+"meanings": [
+"change",
+"take the form of",
+"influence",
+"enchant",
+"delude",
+"-ization"
+],
+"words": [
+{
+"word": "化学",
+"reading": "かがく",
+"meaning": "chemistry"
+},
+{
+"word": "化粧",
+"reading": "けしょう",
+"meaning": "make-up (cosmetic)"
+},
+{
+"word": "変化",
+"reading": "へんか",
+"meaning": "change, variation, shift"
+},
+{
+"word": "酸化",
+"reading": "さんか",
+"meaning": "oxidation"
+}
+],
+"codepoint": "05316"
+},
+{
+"kanji": "反",
+"strokes": 4,
+"grade": 3,
+"on": [
+"ハン",
+"ホン",
+"タン",
+"ホ"
+],
+"kun": [
+"そ.る",
+"そ.らす",
+"かえ.す",
+"かえ.る",
+"-かえ.る"
+],
+"meanings": [
+"anti-"
+],
+"words": [
+{
+"word": "違反",
+"reading": "いはん",
+"meaning": "violation (of law), infringement"
+},
+{
+"word": "反る",
+"reading": "かえる",
+"meaning": "to warp, to be warped, to curve"
+},
+{
+"word": "反抗",
+"reading": "はんこう",
+"meaning": "opposition, resistance"
+},
+{
+"word": "反省",
+"reading": "はんせい",
+"meaning": "reflection, reconsideration, regret"
+}
+],
+"codepoint": "053cd"
+},
+{
+"kanji": "収",
+"strokes": 4,
+"grade": 6,
+"on": [
+"シュウ"
+],
+"kun": [
+"おさ.める",
+"おさ.まる"
+],
+"meanings": [
+"income",
+"obtain",
+"reap",
+"pay",
+"supply",
+"store"
+],
+"words": [
+{
+"word": "収穫",
+"reading": "しゅうかく",
+"meaning": "harvest, crop, ingathering"
+},
+{
+"word": "収入",
+"reading": "しゅうにゅう",
+"meaning": "income, revenue"
+},
+{
+"word": "収める",
+"reading": "おさめる",
+"meaning": "to store to pay, to supply"
+},
+{
+"word": "吸収",
+"reading": "きゅうしゅう",
+"meaning": "absorption, suction"
+}
+],
+"codepoint": "053ce"
+},
+{
+"kanji": "夫",
+"strokes": 4,
+"grade": 4,
+"on": [
+"フ",
+"フウ",
+"ブ"
+],
+"kun": [
+"おっと",
+"それ"
+],
+"meanings": [
+"husband",
+"man"
+],
+"words": [
+{
+"word": "夫婦",
+"reading": "ふうふ",
+"meaning": "married couple, husband and wife"
+},
+{
+"word": "夫人",
+"reading": "ふじん",
+"meaning": "wife, Mrs, madam"
+}
+],
+"codepoint": "0592b"
+},
+{
+"kanji": "支",
+"strokes": 4,
+"grade": 5,
+"on": [
+"シ"
+],
+"kun": [
+"ささ.える",
+"つか.える",
+"か.う"
+],
+"meanings": [
+"branch",
+"support",
+"sustain",
+"branch radical (no. 65)"
+],
+"words": [
+{
+"word": "支給",
+"reading": "しきゅう",
+"meaning": "payment, allowance"
+},
+{
+"word": "支出",
+"reading": "ししゅつ",
+"meaning": "expenditure, expenses"
+},
+{
+"word": "支店",
+"reading": "してん",
+"meaning": "branch store (office)"
+},
+{
+"word": "支配",
+"reading": "しはい",
+"meaning": "rule, control, direction"
+}
+],
+"codepoint": "0652f"
+},
+{
+"kanji": "欠",
+"strokes": 4,
+"grade": 4,
+"on": [
+"ケツ",
+"ケン"
+],
+"kun": [
+"か.ける",
+"か.く"
+],
+"meanings": [
+"lack",
+"gap",
+"fail",
+"yawning radical (no. 76)"
+],
+"words": [
+{
+"word": "欠ける",
+"reading": "かける",
+"meaning": "to be lacking"
+},
+{
+"word": "欠陥",
+"reading": "けっかん",
+"meaning": "defect, fault, deficiency"
+},
+{
+"word": "欠席",
+"reading": "けっせき",
+"meaning": "absence, non-attendance"
+},
+{
+"word": "欠点",
+"reading": "けってん",
+"meaning": "faults, defect, weakness"
+}
+],
+"codepoint": "06b20"
+},
+{
+"kanji": "毛",
+"strokes": 4,
+"grade": 2,
+"on": [
+"モウ"
+],
+"kun": [
+"け"
+],
+"meanings": [
+"fur",
+"hair",
+"feather",
+"down"
+],
+"words": [
+{
+"word": "髪の毛",
+"reading": "かみのけ",
+"meaning": "hair (head)"
+},
+{
+"word": "毛布",
+"reading": "もうふ",
+"meaning": "blanket"
+}
+],
+"codepoint": "06bdb"
+},
+{
+"kanji": "片",
+"strokes": 4,
+"grade": 6,
+"on": [
+"ヘン"
+],
+"kun": [
+"かた-",
+"かた"
+],
+"meanings": [
+"one-sided",
+"leaf",
+"sheet",
+"right-side kata radical (no. 91)"
+],
+"words": [
+{
+"word": "片付く",
+"reading": "かたづく",
+"meaning": "to put in order, to solve"
+},
+{
+"word": "片付け",
+"reading": "かたづけ",
+"meaning": "tidying up, finishing"
+}
+],
+"codepoint": "07247"
+},
+{
+"kanji": "王",
+"strokes": 4,
+"grade": 1,
+"on": [
+"オウ",
+"-ノウ"
+],
+"kun": [],
+"meanings": [
+"king",
+"rule",
+"magnate"
+],
+"words": [
+{
+"word": "女王",
+"reading": "じょおう",
+"meaning": "queen"
+},
+{
+"word": "王",
+"reading": "おう",
+"meaning": "king"
+},
+{
+"word": "王様",
+"reading": "おうさま",
+"meaning": "king"
+},
+{
+"word": "王子",
+"reading": "おうじ",
+"meaning": "prince"
+}
+],
+"codepoint": "0738b"
+},
+{
+"kanji": "他",
+"strokes": 5,
+"grade": 3,
+"on": [
+"タ"
+],
+"kun": [
+"ほか"
+],
+"meanings": [
+"other",
+"another",
+"the others"
+],
+"words": [
+{
+"word": "他",
+"reading": "た",
+"meaning": "other (esp. places and things)"
+},
+{
+"word": "他人",
+"reading": "たにん",
+"meaning": "unrelated person, stranger"
+},
+{
+"word": "他",
+"reading": "ほか",
+"meaning": "other (esp. places and things)"
+}
+],
+"codepoint": "04ed6"
+},
+{
+"kanji": "付",
+"strokes": 5,
+"grade": 4,
+"on": [
+"フ"
+],
+"kun": [
+"つ.ける",
+"-つ.ける",
+"-づ.ける",
+"つ.け",
+"つ.け-",
+"-つ.け",
+"-づ.け",
+"-づけ",
+"つ.く",
+"-づ.く",
+"つ.き",
+"-つ.き",
+"-つき",
+"-づ.き",
+"-づき"
+],
+"meanings": [
+"adhere",
+"attach",
+"refer to",
+"append"
+],
+"words": [
+{
+"word": "追い付く",
+"reading": "おいつく",
+"meaning": "to overtake, to catch up (with)"
+},
+{
+"word": "思い付く",
+"reading": "おもいつく",
+"meaning": "to think of, to hit upon"
+},
+{
+"word": "片付く",
+"reading": "かたづく",
+"meaning": "to put in order, to solve"
+},
+{
+"word": "気付く",
+"reading": "きづく",
+"meaning": "to notice, to recognize, to become aware of"
+}
+],
+"codepoint": "04ed8"
+},
+{
+"kanji": "刊",
+"strokes": 5,
+"grade": 5,
+"on": [
+"カン"
+],
+"kun": [],
+"meanings": [
+"publish",
+"carve",
+"engrave"
+],
+"words": [
+{
+"word": "刊行",
+"reading": "かんこう",
+"meaning": "publication, issue"
+},
+{
+"word": "季刊",
+"reading": "きかん",
+"meaning": "quarterly (e.g., magazine)"
+}
+],
+"codepoint": "0520a"
+},
+{
+"kanji": "加",
+"strokes": 5,
+"grade": 4,
+"on": [
+"カ"
+],
+"kun": [
+"くわ.える",
+"くわ.わる"
+],
+"meanings": [
+"add",
+"addition",
+"increase",
+"join",
+"include",
+"Canada"
+],
+"words": [
+{
+"word": "参加",
+"reading": "さんか",
+"meaning": "participation"
+},
+{
+"word": "加減",
+"reading": "かげん",
+"meaning": "adjustment; addition and subtraction"
+},
+{
+"word": "加える",
+"reading": "くわえる",
+"meaning": "to append, to sum up, to add (up)"
+},
+{
+"word": "加わる",
+"reading": "くわわる",
+"meaning": "to join in, to accede to"
+}
+],
+"codepoint": "052a0"
+},
+{
+"kanji": "包",
+"strokes": 5,
+"grade": 4,
+"on": [
+"ホウ"
+],
+"kun": [
+"つつ.む",
+"くる.む"
+],
+"meanings": [
+"wrap",
+"pack up",
+"cover",
+"conceal"
+],
+"words": [
+{
+"word": "小包",
+"reading": "こづつみ",
+"meaning": "parcel, package"
+},
+{
+"word": "包み",
+"reading": "つつみ",
+"meaning": "bundle, package"
+},
+{
+"word": "包装",
+"reading": "ほうそう",
+"meaning": "packing, wrapping"
+}
+],
+"codepoint": "05305"
+},
+{
+"kanji": "可",
+"strokes": 5,
+"grade": 5,
+"on": [
+"カ",
+"コク"
+],
+"kun": [
+"-べ.き",
+"-べ.し"
+],
+"meanings": [
+"can",
+"passable",
+"approval"
+],
+"words": [
+{
+"word": "可",
+"reading": "か",
+"meaning": "passable"
+},
+{
+"word": "可能",
+"reading": "かのう",
+"meaning": "possible, practicable, feasible"
+},
+{
+"word": "可愛そう",
+"reading": "かわいそう",
+"meaning": "poor, pitiable, pathetic"
+},
+{
+"word": "可愛らしい",
+"reading": "かわいらしい",
+"meaning": "lovely, sweet"
+}
+],
+"codepoint": "053ef"
+},
+{
+"kanji": "失",
+"strokes": 5,
+"grade": 4,
+"on": [
+"シツ"
+],
+"kun": [
+"うしな.う",
+"う.せる"
+],
+"meanings": [
+"lose",
+"error",
+"fault",
+"disadvantage",
+"loss"
+],
+"words": [
+{
+"word": "失業",
+"reading": "しつぎょう",
+"meaning": "unemployment"
+},
+{
+"word": "失望",
+"reading": "しつぼう",
+"meaning": "disappointment, despair"
+},
+{
+"word": "失う",
+"reading": "うしなう",
+"meaning": "to lose, to part with"
+}
+],
+"codepoint": "05931"
+},
+{
+"kanji": "布",
+"strokes": 5,
+"grade": 5,
+"on": [
+"フ",
+"ホ"
+],
+"kun": [
+"ぬの",
+"し.く",
+"きれ"
+],
+"meanings": [
+"linen",
+"cloth",
+"spread",
+"distribute"
+],
+"words": [
+{
+"word": "毛布",
+"reading": "もうふ",
+"meaning": "blanket"
+},
+{
+"word": "布",
+"reading": "ぬの",
+"meaning": "cloth"
+}
+],
+"codepoint": "05e03"
+},
+{
+"kanji": "平",
+"strokes": 5,
+"grade": 3,
+"on": [
+"ヘイ",
+"ビョウ",
+"ヒョウ"
+],
+"kun": [
+"たい.ら",
+"たい.らげる",
+"ひら"
+],
+"meanings": [
+"even",
+"flat",
+"peace"
+],
+"words": [
+{
+"word": "公平",
+"reading": "こうへい",
+"meaning": "fairness, impartial, justice"
+},
+{
+"word": "平ら",
+"reading": "たいら",
+"meaning": "flatness, level, smooth"
+},
+{
+"word": "地平線",
+"reading": "ちへいせん",
+"meaning": "horizon"
+},
+{
+"word": "平等",
+"reading": "びょうどう",
+"meaning": "equality, impartiality, evenness"
+}
+],
+"codepoint": "05e73"
+},
+{
+"kanji": "必",
+"strokes": 5,
+"grade": 4,
+"on": [
+"ヒツ"
+],
+"kun": [
+"かなら.ず"
+],
+"meanings": [
+"invariably",
+"certain",
+"inevitable"
+],
+"words": [
+{
+"word": "必ずしも",
+"reading": "かならずしも",
+"meaning": "(not) always, (not) necessarily"
+},
+{
+"word": "必死",
+"reading": "ひっし",
+"meaning": "desperation, frantic, inevitable result"
+}
+],
+"codepoint": "05fc5"
+},
+{
+"kanji": "払",
+"strokes": 5,
+"grade": 8,
+"on": [
+"フツ",
+"ヒツ",
+"ホツ"
+],
+"kun": [
+"はら.う",
+"-はら.い",
+"-ばら.い"
+],
+"meanings": [
+"pay",
+"clear out",
+"prune",
+"banish",
+"dispose of"
+],
+"words": [
+{
+"word": "支払",
+"reading": "しはらい",
+"meaning": "payment"
+},
+{
+"word": "支払う",
+"reading": "しはらう",
+"meaning": "to pay"
+}
+],
+"codepoint": "06255"
+},
+{
+"kanji": "末",
+"strokes": 5,
+"grade": 4,
+"on": [
+"マツ",
+"バツ"
+],
+"kun": [
+"すえ",
+"うら",
+"うれ"
+],
+"meanings": [
+"end",
+"close",
+"tip",
+"powder",
+"posterity"
+],
+"words": [
+{
+"word": "末",
+"reading": "すえ",
+"meaning": "the end of, powder"
+},
+{
+"word": "粗末",
+"reading": "そまつ",
+"meaning": "humble, miserable, crude"
+},
+{
+"word": "末",
+"reading": "まつ",
+"meaning": "the end of"
+}
+],
+"codepoint": "0672b"
+},
+{
+"kanji": "永",
+"strokes": 5,
+"grade": 5,
+"on": [
+"エイ"
+],
+"kun": [
+"なが.い"
+],
+"meanings": [
+"eternity",
+"long",
+"lengthy"
+],
+"words": [
+{
+"word": "永遠",
+"reading": "えいえん",
+"meaning": "eternity, perpetuity, immortality"
+},
+{
+"word": "永久",
+"reading": "えいきゅう",
+"meaning": "eternity, perpetuity, immortality"
+}
+],
+"codepoint": "06c38"
+},
+{
+"kanji": "犯",
+"strokes": 5,
+"grade": 5,
+"on": [
+"ハン",
+"ボン"
+],
+"kun": [
+"おか.す"
+],
+"meanings": [
+"crime",
+"sin",
+"offense"
+],
+"words": [
+{
+"word": "犯罪",
+"reading": "はんざい",
+"meaning": "crime"
+},
+{
+"word": "犯人",
+"reading": "はんにん",
+"meaning": "offender, criminal"
+}
+],
+"codepoint": "072af"
+},
+{
+"kanji": "由",
+"strokes": 5,
+"grade": 3,
+"on": [
+"ユ",
+"ユウ",
+"ユイ"
+],
+"kun": [
+"よし",
+"よ.る"
+],
+"meanings": [
+"wherefore",
+"a reason"
+],
+"words": [
+{
+"word": "経由",
+"reading": "けいゆ",
+"meaning": "go by the way, via"
+},
+{
+"word": "不自由",
+"reading": "ふじゆう",
+"meaning": "discomfort, disability, inconvenience"
+}
+],
+"codepoint": "07531"
+},
+{
+"kanji": "申",
+"strokes": 5,
+"grade": 3,
+"on": [
+"シン"
+],
+"kun": [
+"もう.す",
+"もう.し-",
+"さる"
+],
+"meanings": [
+"have the honor to",
+"sign of the monkey",
+"3-5PM",
+"ninth sign of Chinese zodiac"
+],
+"words": [
+{
+"word": "申し込む",
+"reading": "もうしこむ",
+"meaning": "to apply for, to make an application"
+},
+{
+"word": "申し訳",
+"reading": "もうしわけ",
+"meaning": "apology, excuse"
+},
+{
+"word": "申告",
+"reading": "しんこく",
+"meaning": "report, statement"
+}
+],
+"codepoint": "07533"
+},
+{
+"kanji": "石",
+"strokes": 5,
+"grade": 1,
+"on": [
+"セキ",
+"シャク",
+"コク"
+],
+"kun": [
+"いし"
+],
+"meanings": [
+"stone"
+],
+"words": [
+{
+"word": "石炭",
+"reading": "せきたん",
+"meaning": "coal"
+},
+{
+"word": "石油",
+"reading": "せきゆ",
+"meaning": "oil, petroleum, kerosene"
+},
+{
+"word": "宝石",
+"reading": "ほうせき",
+"meaning": "gem, jewel"
+}
+],
+"codepoint": "077f3"
+},
+{
+"kanji": "示",
+"strokes": 5,
+"grade": 5,
+"on": [
+"ジ",
+"シ"
+],
+"kun": [
+"しめ.す"
+],
+"meanings": [
+"show",
+"indicate",
+"point out",
+"express",
+"display"
+],
+"words": [
+{
+"word": "示す",
+"reading": "しめす",
+"meaning": "to show, to indicate"
+},
+{
+"word": "掲示",
+"reading": "けいじ",
+"meaning": "notice, bulletin"
+}
+],
+"codepoint": "0793a"
+},
+{
+"kanji": "礼",
+"strokes": 5,
+"grade": 3,
+"on": [
+"レイ",
+"ライ"
+],
+"kun": [],
+"meanings": [
+"salute",
+"bow",
+"ceremony",
+"thanks",
+"remuneration"
+],
+"words": [
+{
+"word": "礼",
+"reading": "れい",
+"meaning": "expression of gratitude; bow"
+},
+{
+"word": "礼儀",
+"reading": "れいぎ",
+"meaning": "manners, courtesy, etiquette"
+}
+],
+"codepoint": "0793c"
+},
+{
+"kanji": "込",
+"strokes": 5,
+"grade": 8,
+"on": [],
+"kun": [
+"-こ.む",
+"こ.む",
+"こ.み",
+"-こ.み",
+"こ.める"
+],
+"meanings": [
+"crowded",
+"mixture",
+"in bulk",
+"included",
+"(kokuji)"
+],
+"words": [
+{
+"word": "申し込む",
+"reading": "もうしこむ",
+"meaning": "to apply for, to make an application"
+},
+{
+"word": "人込み",
+"reading": "ひとごみ",
+"meaning": "crowd of people"
+}
+],
+"codepoint": "08fbc"
+},
+{
+"kanji": "争",
+"strokes": 6,
+"grade": 4,
+"on": [
+"ソウ"
+],
+"kun": [
+"あらそ.う",
+"いか.でか"
+],
+"meanings": [
+"contend",
+"dispute",
+"argue"
+],
+"words": [
+{
+"word": "争う",
+"reading": "あらそう",
+"meaning": "to dispute, to argue, to fight"
+},
+{
+"word": "論争",
+"reading": "ろんそう",
+"meaning": "controversy, dispute"
+}
+],
+"codepoint": "04e89"
+},
+{
+"kanji": "交",
+"strokes": 6,
+"grade": 2,
+"on": [
+"コウ"
+],
+"kun": [
+"まじ.わる",
+"まじ.える",
+"ま.じる",
+"まじ.る",
+"ま.ざる",
+"ま.ぜる",
+"-か.う",
+"か.わす",
+"かわ.す",
+"こもごも"
+],
+"meanings": [
+"mingle",
+"mixing",
+"association",
+"coming & going"
+],
+"words": [
+{
+"word": "外交",
+"reading": "がいこう",
+"meaning": "diplomacy"
+},
+{
+"word": "交換",
+"reading": "こうかん",
+"meaning": "exchange, swap"
+},
+{
+"word": "交際",
+"reading": "こうさい",
+"meaning": "friendship, association, acquaintance"
+},
+{
+"word": "交ざる",
+"reading": "まざる",
+"meaning": "to be mixed, to mingle with"
+}
+],
+"codepoint": "04ea4"
+},
+{
+"kanji": "仲",
+"strokes": 6,
+"grade": 4,
+"on": [
+"チュウ"
+],
+"kun": [
+"なか"
+],
+"meanings": [
+"go-between",
+"relationship"
+],
+"words": [
+{
+"word": "仲",
+"reading": "なか",
+"meaning": "relation, relationship"
+},
+{
+"word": "仲間",
+"reading": "なかま",
+"meaning": "company, fellow, colleague, associate"
+}
+],
+"codepoint": "04ef2"
+},
+{
+"kanji": "件",
+"strokes": 6,
+"grade": 5,
+"on": [
+"ケン"
+],
+"kun": [
+"くだん"
+],
+"meanings": [
+"affair",
+"case",
+"matter",
+"item"
+],
+"words": [
+{
+"word": "事件",
+"reading": "じけん",
+"meaning": "event, affair, incident"
+},
+{
+"word": "条件",
+"reading": "じょうけん",
+"meaning": "conditions, terms"
+},
+{
+"word": "件",
+"reading": "けん",
+"meaning": "matter, case, item"
+}
+],
+"codepoint": "04ef6"
+},
+{
+"kanji": "任",
+"strokes": 6,
+"grade": 5,
+"on": [
+"ニン"
+],
+"kun": [
+"まか.せる",
+"まか.す"
+],
+"meanings": [
+"responsibility",
+"duty",
+"term",
+"entrust to",
+"appoint"
+],
+"words": [
+{
+"word": "責任",
+"reading": "せきにん",
+"meaning": "duty, responsibility"
+},
+{
+"word": "任せる",
+"reading": "まかせる",
+"meaning": "to entrust to another, to leave to"
+}
+],
+"codepoint": "04efb"
+},
+{
+"kanji": "伝",
+"strokes": 6,
+"grade": 4,
+"on": [
+"デン",
+"テン"
+],
+"kun": [
+"つた.わる",
+"つた.える",
+"つた.う",
+"つだ.う",
+"-づた.い",
+"つて"
+],
+"meanings": [
+"transmit",
+"go along",
+"walk along",
+"follow",
+"report",
+"communicate",
+"legend",
+"tradition"
+],
+"words": [
+{
+"word": "宣伝",
+"reading": "せんでん",
+"meaning": "advertisement, publicity"
+},
+{
+"word": "伝わる",
+"reading": "つたわる",
+"meaning": "to be handed down, to be transmitted"
+},
+{
+"word": "手伝い",
+"reading": "てつだい",
+"meaning": "help, helper, assistant"
+},
+{
+"word": "伝統",
+"reading": "でんとう",
+"meaning": "tradition, convention"
+}
+],
+"codepoint": "04f1d"
+},
+{
+"kanji": "全",
+"strokes": 6,
+"grade": 3,
+"on": [
+"ゼン"
+],
+"kun": [
+"まった.く",
+"すべ.て"
+],
+"meanings": [
+"whole",
+"entire",
+"all",
+"complete",
+"fulfill"
+],
+"words": [
+{
+"word": "全て",
+"reading": "すべて",
+"meaning": "all, the whole, entirely"
+},
+{
+"word": "完全",
+"reading": "かんぜん",
+"meaning": "perfection, completeness"
+},
+{
+"word": "全",
+"reading": "ぜん",
+"meaning": "all, whole, entire"
+},
+{
+"word": "全員",
+"reading": "ぜんいん",
+"meaning": "all members"
+}
+],
+"codepoint": "05168"
+},
+{
+"kanji": "共",
+"strokes": 6,
+"grade": 4,
+"on": [
+"キョウ"
+],
+"kun": [
+"とも",
+"とも.に",
+"-ども"
+],
+"meanings": [
+"together",
+"both",
+"neither",
+"all",
+"and",
+"alike",
+"with"
+],
+"words": [
+{
+"word": "共通",
+"reading": "きょうつう",
+"meaning": "commonness, mutual"
+},
+{
+"word": "共同",
+"reading": "きょうどう",
+"meaning": "cooperation, association, collaboration"
+},
+{
+"word": "共に",
+"reading": "ともに",
+"meaning": "sharing with, participate in"
+}
+],
+"codepoint": "05171"
+},
+{
+"kanji": "列",
+"strokes": 6,
+"grade": 3,
+"on": [
+"レツ",
+"レ"
+],
+"kun": [],
+"meanings": [
+"file",
+"row",
+"rank",
+"tier",
+"column"
+],
+"words": [
+{
+"word": "列",
+"reading": "れつ",
+"meaning": "queue, line, row"
+},
+{
+"word": "列車",
+"reading": "れっしゃ",
+"meaning": "train (ordinary)"
+}
+],
+"codepoint": "05217"
+},
+{
+"kanji": "印",
+"strokes": 6,
+"grade": 4,
+"on": [
+"イン"
+],
+"kun": [
+"しるし",
+"-じるし",
+"しる.す"
+],
+"meanings": [
+"stamp",
+"seal",
+"mark",
+"imprint",
+"symbol",
+"emblem",
+"trademark",
+"evidence",
+"souvenir",
+"India"
+],
+"words": [
+{
+"word": "印",
+"reading": "しるし",
+"meaning": "mark; symbol; evidence"
+},
+{
+"word": "印刷",
+"reading": "いんさつ",
+"meaning": "printing"
+},
+{
+"word": "印象",
+"reading": "いんしょう",
+"meaning": "impression"
+}
+],
+"codepoint": "05370"
+},
+{
+"kanji": "向",
+"strokes": 6,
+"grade": 3,
+"on": [
+"コウ"
+],
+"kun": [
+"む.く",
+"む.い",
+"-む.き",
+"む.ける",
+"-む.け",
+"む.かう",
+"む.かい",
+"む.こう",
+"む.こう-",
+"むこ",
+"むか.い"
+],
+"meanings": [
+"yonder",
+"facing",
+"beyond",
+"confront",
+"defy",
+"tend toward",
+"approach"
+],
+"words": [
+{
+"word": "傾向",
+"reading": "けいこう",
+"meaning": "tendency, trend, inclination"
+},
+{
+"word": "向かい",
+"reading": "むかい",
+"meaning": "facing, opposite, across"
+},
+{
+"word": "向く",
+"reading": "むく",
+"meaning": "to face"
+},
+{
+"word": "向ける",
+"reading": "むける",
+"meaning": "to turn towards, to point"
+}
+],
+"codepoint": "05411"
+},
+{
+"kanji": "吸",
+"strokes": 6,
+"grade": 6,
+"on": [
+"キュウ"
+],
+"kun": [
+"す.う"
+],
+"meanings": [
+"suck",
+"imbibe",
+"inhale",
+"sip"
+],
+"words": [
+{
+"word": "吸収",
+"reading": "きゅうしゅう",
+"meaning": "absorption, suction"
+},
+{
+"word": "呼吸",
+"reading": "こきゅう",
+"meaning": "breath, respiration"
+}
+],
+"codepoint": "05438"
+},
+{
+"kanji": "団",
+"strokes": 6,
+"grade": 5,
+"on": [
+"ダン",
+"トン"
+],
+"kun": [
+"かたまり",
+"まる.い"
+],
+"meanings": [
+"group",
+"association"
+],
+"words": [
+{
+"word": "集団",
+"reading": "しゅうだん",
+"meaning": "group, mass"
+},
+{
+"word": "団体",
+"reading": "だんたい",
+"meaning": "organization, association"
+}
+],
+"codepoint": "056e3"
+},
+{
+"kanji": "在",
+"strokes": 6,
+"grade": 5,
+"on": [
+"ザイ"
+],
+"kun": [
+"あ.る"
+],
+"meanings": [
+"exist",
+"outskirts",
+"suburbs",
+"located in"
+],
+"words": [
+{
+"word": "在る",
+"reading": "ある",
+"meaning": "to live, to be, to exist"
+},
+{
+"word": "現在",
+"reading": "げんざい",
+"meaning": "now (same as 今 (いま)), present, current"
+},
+{
+"word": "存在",
+"reading": "そんざい",
+"meaning": "existence, being"
+},
+{
+"word": "滞在",
+"reading": "たいざい",
+"meaning": "stay, sojourn"
+}
+],
+"codepoint": "05728"
+},
+{
+"kanji": "存",
+"strokes": 6,
+"grade": 6,
+"on": [
+"ソン",
+"ゾン"
+],
+"kun": [
+"ながら.える",
+"あ.る",
+"たも.つ",
+"と.う"
+],
+"meanings": [
+"exist",
+"suppose",
+"be aware of",
+"believe",
+"feel"
+],
+"words": [
+{
+"word": "存在",
+"reading": "そんざい",
+"meaning": "existence, being"
+},
+{
+"word": "保存",
+"reading": "ほぞん",
+"meaning": "preservation, conservation"
+}
+],
+"codepoint": "05b58"
+},
+{
+"kanji": "宅",
+"strokes": 6,
+"grade": 6,
+"on": [
+"タク"
+],
+"kun": [],
+"meanings": [
+"home",
+"house",
+"residence",
+"our house",
+"my husband"
+],
+"words": [
+{
+"word": "住宅",
+"reading": "じゅうたく",
+"meaning": "resident, housing"
+},
+{
+"word": "帰宅",
+"reading": "きたく",
+"meaning": "returning home"
+},
+{
+"word": "宅",
+"reading": "たく",
+"meaning": "house, home"
+}
+],
+"codepoint": "05b85"
+},
+{
+"kanji": "当",
+"strokes": 6,
+"grade": 2,
+"on": [
+"トウ"
+],
+"kun": [
+"あ.たる",
+"あ.たり",
+"あ.てる",
+"あ.て",
+"まさ.に",
+"まさ.にべし"
+],
+"meanings": [
+"hit",
+"right",
+"appropriate",
+"himself"
+],
+"words": [
+{
+"word": "当たり前",
+"reading": "あたりまえ",
+"meaning": "usual, common, obvious"
+},
+{
+"word": "当たる",
+"reading": "あたる",
+"meaning": "to be hit, to be successful"
+},
+{
+"word": "当てる",
+"reading": "あてる",
+"meaning": "to hit; to apply to"
+},
+{
+"word": "見当",
+"reading": "けんとう",
+"meaning": "estimate, guess"
+}
+],
+"codepoint": "05f53"
+},
+{
+"kanji": "成",
+"strokes": 6,
+"grade": 4,
+"on": [
+"セイ",
+"ジョウ"
+],
+"kun": [
+"な.る",
+"な.す",
+"-な.す"
+],
+"meanings": [
+"turn into",
+"become",
+"get",
+"grow",
+"elapse",
+"reach"
+],
+"words": [
+{
+"word": "賛成",
+"reading": "さんせい",
+"meaning": "approval, agreement"
+},
+{
+"word": "成功",
+"reading": "せいこう",
+"meaning": "success, hit"
+},
+{
+"word": "成人",
+"reading": "せいじん",
+"meaning": "adult"
+},
+{
+"word": "成績",
+"reading": "せいせき",
+"meaning": "grade (i.e., on a test), academic record"
+}
+],
+"codepoint": "06210"
+},
+{
+"kanji": "次",
+"strokes": 6,
+"grade": 3,
+"on": [
+"ジ",
+"シ"
+],
+"kun": [
+"つ.ぐ",
+"つぎ"
+],
+"meanings": [
+"next",
+"order",
+"sequence"
+],
+"words": [
+{
+"word": "次第",
+"reading": "しだい",
+"meaning": "order; circumstances; immediate(ly)"
+},
+{
+"word": "次々",
+"reading": "つぎつぎ",
+"meaning": "in succession, one by one"
+},
+{
+"word": "次ぐ",
+"reading": "つぐ",
+"meaning": "to rank next to, to come after"
+}
+],
+"codepoint": "06b21"
+},
+{
+"kanji": "汚",
+"strokes": 6,
+"grade": 8,
+"on": [
+"オ"
+],
+"kun": [
+"けが.す",
+"けが.れる",
+"けが.らわしい",
+"よご.す",
+"よご.れる",
+"きたな.い"
+],
+"meanings": [
+"dirty",
+"pollute",
+"disgrace",
+"rape",
+"defile"
+],
+"words": [
+{
+"word": "汚染",
+"reading": "おせん",
+"meaning": "pollution, contamination"
+},
+{
+"word": "汚す",
+"reading": "よごす",
+"meaning": "to pollute, to make dirty"
+}
+],
+"codepoint": "06c5a"
+},
+{
+"kanji": "羽",
+"strokes": 6,
+"grade": 2,
+"on": [
+"ウ"
+],
+"kun": [
+"は",
+"わ",
+"はね"
+],
+"meanings": [
+"feathers",
+"counter for birds, rabbits"
+],
+"words": [
+{
+"word": "羽",
+"reading": "はね",
+"meaning": "wing"
+},
+{
+"word": "羽根",
+"reading": "はね",
+"meaning": "feather"
+}
+],
+"codepoint": "07fbd"
+},
+{
+"kanji": "老",
+"strokes": 6,
+"grade": 4,
+"on": [
+"ロウ"
+],
+"kun": [
+"お.いる",
+"ふ.ける"
+],
+"meanings": [
+"old man",
+"old age",
+"grow old"
+],
+"words": [
+{
+"word": "老い",
+"reading": "おい",
+"meaning": "old age, the aged"
+},
+{
+"word": "老人",
+"reading": "ろうじん",
+"meaning": "the aged, old person"
+}
+],
+"codepoint": "08001"
+},
+{
+"kanji": "血",
+"strokes": 6,
+"grade": 3,
+"on": [
+"ケツ"
+],
+"kun": [
+"ち"
+],
+"meanings": [
+"blood"
+],
+"words": [
+{
+"word": "血液",
+"reading": "けつえき",
+"meaning": "blood"
+},
+{
+"word": "血管",
+"reading": "けっかん",
+"meaning": "blood vessel"
+}
+],
+"codepoint": "08840"
+},
+{
+"kanji": "衣",
+"strokes": 6,
+"grade": 4,
+"on": [
+"イ",
+"エ"
+],
+"kun": [
+"ころも",
+"きぬ",
+"-ぎ"
+],
+"meanings": [
+"garment",
+"clothes",
+"dressing"
+],
+"words": [
+{
+"word": "衣服",
+"reading": "いふく",
+"meaning": "clothes"
+},
+{
+"word": "衣料",
+"reading": "いりょう",
+"meaning": "clothing"
+}
+],
+"codepoint": "08863"
+},
+{
+"kanji": "伸",
+"strokes": 7,
+"grade": 8,
+"on": [
+"シン"
+],
+"kun": [
+"の.びる",
+"の.ばす",
+"の.べる",
+"の.す"
+],
+"meanings": [
+"expand",
+"stretch",
+"extend",
+"lengthen",
+"increase"
+],
+"words": [
+{
+"word": "伸ばす",
+"reading": "のばす",
+"meaning": "to extend, to stretch, to reach out"
+},
+{
+"word": "伸びる",
+"reading": "のびる",
+"meaning": "to extend, to make progress, to grow"
+}
+],
+"codepoint": "04f38"
+},
+{
+"kanji": "似",
+"strokes": 7,
+"grade": 5,
+"on": [
+"ジ"
+],
+"kun": [
+"に.る",
+"ひ.る"
+],
+"meanings": [
+"becoming",
+"resemble",
+"counterfeit",
+"imitate",
+"suitable"
+],
+"words": [
+{
+"word": "似合う",
+"reading": "にあう",
+"meaning": "to suit (a person), to match (clothing), (something) becomes (someone)"
+},
+{
+"word": "真似",
+"reading": "まね",
+"meaning": "mimicry, imitation, behavior"
+}
+],
+"codepoint": "04f3c"
+},
+{
+"kanji": "位",
+"strokes": 7,
+"grade": 4,
+"on": [
+"イ"
+],
+"kun": [
+"くらい",
+"ぐらい"
+],
+"meanings": [
+"rank",
+"grade",
+"throne",
+"crown",
+"about",
+"some"
+],
+"words": [
+{
+"word": "位置",
+"reading": "いち",
+"meaning": "place, position"
+},
+{
+"word": "位",
+"reading": "くらい",
+"meaning": "grade, rank, about"
+},
+{
+"word": "単位",
+"reading": "たんい",
+"meaning": "credit (for a course in school); unit, denomination"
+},
+{
+"word": "地位",
+"reading": "ちい",
+"meaning": "(social) position, status"
+}
+],
+"codepoint": "04f4d"
+},
+{
+"kanji": "余",
+"strokes": 7,
+"grade": 5,
+"on": [
+"ヨ"
+],
+"kun": [
+"あま.る",
+"あま.り",
+"あま.す",
+"あんま.り"
+],
+"meanings": [
+"too much",
+"myself",
+"surplus",
+"other",
+"remainder"
+],
+"words": [
+{
+"word": "余分",
+"reading": "よぶん",
+"meaning": "extra, excess, surplus"
+},
+{
+"word": "余裕",
+"reading": "よゆう",
+"meaning": "excess; surplus"
+}
+],
+"codepoint": "04f59"
+},
+{
+"kanji": "冷",
+"strokes": 7,
+"grade": 4,
+"on": [
+"レイ"
+],
+"kun": [
+"つめ.たい",
+"ひ.える",
+"ひ.や",
+"ひ.ややか",
+"ひ.やす",
+"ひ.やかす",
+"さ.める",
+"さ.ます"
+],
+"meanings": [
+"cool",
+"cold (beer, person)",
+"chill"
+],
+"words": [
+{
+"word": "冷ます",
+"reading": "さます",
+"meaning": "to cool, to let cool"
+},
+{
+"word": "冷める",
+"reading": "さめる",
+"meaning": "to become cool, to wear off"
+},
+{
+"word": "冷静",
+"reading": "れいせい",
+"meaning": "calm, coolness"
+},
+{
+"word": "冷やす",
+"reading": "ひやす",
+"meaning": "to cool, to refrigerate"
+}
+],
+"codepoint": "051b7"
+},
+{
+"kanji": "判",
+"strokes": 7,
+"grade": 5,
+"on": [
+"ハン",
+"バン"
+],
+"kun": [
+"わか.る"
+],
+"meanings": [
+"judgement",
+"judgment",
+"signature",
+"stamp",
+"seal"
+],
+"words": [
+{
+"word": "審判",
+"reading": "しんぱん",
+"meaning": "umpire, referee, judgment"
+},
+{
+"word": "裁判",
+"reading": "さいばん",
+"meaning": "trial, judgment"
+},
+{
+"word": "判断",
+"reading": "はんだん",
+"meaning": "judgment, decision"
+},
+{
+"word": "批判",
+"reading": "ひはん",
+"meaning": "criticism"
+}
+],
+"codepoint": "05224"
+},
+{
+"kanji": "利",
+"strokes": 7,
+"grade": 4,
+"on": [
+"リ"
+],
+"kun": [
+"き.く"
+],
+"meanings": [
+"profit",
+"advantage",
+"benefit"
+],
+"words": [
+{
+"word": "権利",
+"reading": "けんり",
+"meaning": "right, privilege"
+},
+{
+"word": "有利",
+"reading": "ゆうり",
+"meaning": "advantageous, better"
+},
+{
+"word": "利益",
+"reading": "りえき",
+"meaning": "profits, gains"
+},
+{
+"word": "利口",
+"reading": "りこう",
+"meaning": "clever, shrewd, bright"
+}
+],
+"codepoint": "05229"
+},
+{
+"kanji": "助",
+"strokes": 7,
+"grade": 3,
+"on": [
+"ジョ"
+],
+"kun": [
+"たす.ける",
+"たす.かる",
+"す.ける",
+"すけ"
+],
+"meanings": [
+"help",
+"rescue",
+"assist"
+],
+"words": [
+{
+"word": "助手",
+"reading": "じょしゅ",
+"meaning": "helper, assistant"
+},
+{
+"word": "援助",
+"reading": "えんじょ",
+"meaning": "assistance, aid, support"
+},
+{
+"word": "救助",
+"reading": "きゅうじょ",
+"meaning": "relief, aid, rescue"
+},
+{
+"word": "助かる",
+"reading": "たすかる",
+"meaning": "to be saved; (something) helps (v.i.)"
+}
+],
+"codepoint": "052a9"
+},
+{
+"kanji": "労",
+"strokes": 7,
+"grade": 4,
+"on": [
+"ロウ"
+],
+"kun": [
+"ろう.する",
+"いたわ.る",
+"いた.ずき",
+"ねぎら",
+"つか.れる",
+"ねぎら.う"
+],
+"meanings": [
+"labor",
+"thank for",
+"reward for",
+"toil",
+"trouble"
+],
+"words": [
+{
+"word": "苦労",
+"reading": "くろう",
+"meaning": "hardship; suffering"
+},
+{
+"word": "労働",
+"reading": "ろうどう",
+"meaning": "labor, work"
+}
+],
+"codepoint": "052b4"
+},
+{
+"kanji": "否",
+"strokes": 7,
+"grade": 6,
+"on": [
+"ヒ"
+],
+"kun": [
+"いな",
+"いや"
+],
+"meanings": [
+"negate",
+"no",
+"noes",
+"refuse",
+"decline",
+"deny"
+],
+"words": [
+{
+"word": "否",
+"reading": "いや",
+"meaning": "no, the noes"
+},
+{
+"word": "否定",
+"reading": "ひてい",
+"meaning": "negation, denial"
+}
+],
+"codepoint": "05426"
+},
+{
+"kanji": "含",
+"strokes": 7,
+"grade": 8,
+"on": [
+"ガン"
+],
+"kun": [
+"ふく.む",
+"ふく.める"
+],
+"meanings": [
+"contain",
+"include",
+"hold in the mouth",
+"bear in mind",
+"understand",
+"cherish"
+],
+"words": [
+{
+"word": "含む",
+"reading": "ふくむ",
+"meaning": "to contain, to include"
+},
+{
+"word": "含める",
+"reading": "ふくめる",
+"meaning": "to include"
+}
+],
+"codepoint": "0542b"
+},
+{
+"kanji": "告",
+"strokes": 7,
+"grade": 5,
+"on": [
+"コク"
+],
+"kun": [
+"つ.げる"
+],
+"meanings": [
+"revelation",
+"tell",
+"inform",
+"announce"
+],
+"words": [
+{
+"word": "警告",
+"reading": "けいこく",
+"meaning": "warning"
+},
+{
+"word": "広告",
+"reading": "こうこく",
+"meaning": "advertisement"
+},
+{
+"word": "報告",
+"reading": "ほうこく",
+"meaning": "report, information"
+},
+{
+"word": "申告",
+"reading": "しんこく",
+"meaning": "report, statement"
+}
+],
+"codepoint": "0544a"
+},
+{
+"kanji": "囲",
+"strokes": 7,
+"grade": 5,
+"on": [
+"イ"
+],
+"kun": [
+"かこ.む",
+"かこ.う",
+"かこ.い"
+],
+"meanings": [
+"surround",
+"besiege",
+"store",
+"paling",
+"enclosure",
+"encircle",
+"preserve",
+"keep"
+],
+"words": [
+{
+"word": "周囲",
+"reading": "しゅうい",
+"meaning": "surroundings, circumference, environs"
+},
+{
+"word": "囲む",
+"reading": "かこむ",
+"meaning": "to surround, to encircle"
+},
+{
+"word": "範囲",
+"reading": "はんい",
+"meaning": "extent, scope, range"
+},
+{
+"word": "雰囲気",
+"reading": "ふんいき",
+"meaning": "atmosphere (e.g., musical), mood, ambiance"
+}
+],
+"codepoint": "056f2"
+},
+{
+"kanji": "完",
+"strokes": 7,
+"grade": 4,
+"on": [
+"カン"
+],
+"kun": [],
+"meanings": [
+"perfect",
+"completion",
+"end"
+],
+"words": [
+{
+"word": "完成",
+"reading": "かんせい",
+"meaning": "complete, completion; perfection"
+},
+{
+"word": "完全",
+"reading": "かんぜん",
+"meaning": "perfection, completeness"
+},
+{
+"word": "完了",
+"reading": "かんりょう",
+"meaning": "completion, conclusion"
+}
+],
+"codepoint": "05b8c"
+},
+{
+"kanji": "対",
+"strokes": 7,
+"grade": 3,
+"on": [
+"タイ",
+"ツイ"
+],
+"kun": [
+"あいて",
+"こた.える",
+"そろ.い",
+"つれあ.い",
+"なら.ぶ",
+"むか.う"
+],
+"meanings": [
+"vis-a-vis",
+"opposite",
+"even",
+"equal",
+"versus",
+"anti-",
+"compare"
+],
+"words": [
+{
+"word": "絶対",
+"reading": "ぜったい",
+"meaning": "definitely, without fail, absoluteness"
+},
+{
+"word": "対",
+"reading": "たい",
+"meaning": "pair, couple, set"
+},
+{
+"word": "対象",
+"reading": "たいしょう",
+"meaning": "target; object (of worship, study, etc.); subject (i.e., of taxation)"
+},
+{
+"word": "対照",
+"reading": "たいしょう",
+"meaning": "contrast, antithesis, comparison"
+}
+],
+"codepoint": "05bfe"
+},
+{
+"kanji": "局",
+"strokes": 7,
+"grade": 3,
+"on": [
+"キョク"
+],
+"kun": [
+"つぼね"
+],
+"meanings": [
+"bureau",
+"board",
+"office",
+"affair",
+"conclusion",
+"court lady",
+"lady-in-waiting",
+"her apartment"
+],
+"words": [
+{
+"word": "局",
+"reading": "きょく",
+"meaning": "office, bureau, station(TV, radio)"
+},
+{
+"word": "結局",
+"reading": "けっきょく",
+"meaning": "after all, eventually"
+}
+],
+"codepoint": "05c40"
+},
+{
+"kanji": "役",
+"strokes": 7,
+"grade": 3,
+"on": [
+"ヤク",
+"エキ"
+],
+"kun": [],
+"meanings": [
+"duty",
+"war",
+"campaign",
+"drafted labor",
+"office",
+"service",
+"role"
+],
+"words": [
+{
+"word": "役",
+"reading": "やく",
+"meaning": "role, position"
+},
+{
+"word": "役割",
+"reading": "やくわり",
+"meaning": "assigning (allotment of) parts, role, duties"
+}
+],
+"codepoint": "05f79"
+},
+{
+"kanji": "志",
+"strokes": 7,
+"grade": 5,
+"on": [
+"シ"
+],
+"kun": [
+"シリング",
+"こころざ.す",
+"こころざし"
+],
+"meanings": [
+"intention",
+"plan",
+"resolve",
+"aspire",
+"motive",
+"hopes",
+"shilling"
+],
+"words": [
+{
+"word": "意志",
+"reading": "いし",
+"meaning": "will, volition"
+},
+{
+"word": "志望",
+"reading": "しぼう",
+"meaning": "wish, desire, ambition"
+},
+{
+"word": "同志",
+"reading": "どうし",
+"meaning": "same mind, comrade, kindred soul"
+}
+],
+"codepoint": "05fd7"
+},
+{
+"kanji": "応",
+"strokes": 7,
+"grade": 5,
+"on": [
+"オウ",
+"ヨウ",
+"-ノウ"
+],
+"kun": [
+"あた.る",
+"まさに",
+"こた.える"
+],
+"meanings": [
+"apply",
+"answer",
+"yes",
+"OK",
+"reply",
+"accept"
+],
+"words": [
+{
+"word": "応援",
+"reading": "おうえん",
+"meaning": "aid, assistance, help"
+},
+{
+"word": "応じる",
+"reading": "おうじる",
+"meaning": "to adapt, to respond, to comply with"
+}
+],
+"codepoint": "05fdc"
+},
+{
+"kanji": "快",
+"strokes": 7,
+"grade": 5,
+"on": [
+"カイ"
+],
+"kun": [
+"こころよ.い"
+],
+"meanings": [
+"cheerful",
+"pleasant",
+"agreeable",
+"comfortable"
+],
+"words": [
+{
+"word": "快適",
+"reading": "かいてき",
+"meaning": "pleasant, agreeable"
+},
+{
+"word": "愉快",
+"reading": "ゆかい",
+"meaning": "pleasant, happy"
+}
+],
+"codepoint": "05feb"
+},
+{
+"kanji": "批",
+"strokes": 7,
+"grade": 6,
+"on": [
+"ヒ"
+],
+"kun": [],
+"meanings": [
+"criticism",
+"strike"
+],
+"words": [
+{
+"word": "批判",
+"reading": "ひはん",
+"meaning": "criticism"
+},
+{
+"word": "批評",
+"reading": "ひひょう",
+"meaning": "criticism, review, commentary"
+}
+],
+"codepoint": "06279"
+},
+{
+"kanji": "技",
+"strokes": 7,
+"grade": 5,
+"on": [
+"ギ"
+],
+"kun": [
+"わざ"
+],
+"meanings": [
+"skill",
+"art",
+"craft",
+"ability",
+"feat",
+"performance",
+"vocation",
+"arts"
+],
+"words": [
+{
+"word": "演技",
+"reading": "えんぎ",
+"meaning": "acting, performance"
+},
+{
+"word": "技師",
+"reading": "ぎし",
+"meaning": "engineer, technician"
+},
+{
+"word": "競技",
+"reading": "きょうぎ",
+"meaning": "game, match, contest"
+}
+],
+"codepoint": "06280"
+},
+{
+"kanji": "抜",
+"strokes": 7,
+"grade": 8,
+"on": [
+"バツ",
+"ハツ",
+"ハイ"
+],
+"kun": [
+"ぬ.く",
+"-ぬ.く",
+"ぬ.き",
+"ぬ.ける",
+"ぬ.かす",
+"ぬ.かる"
+],
+"meanings": [
+"slip out",
+"extract",
+"pull out",
+"pilfer",
+"quote",
+"remove",
+"omit"
+],
+"words": [
+{
+"word": "抜く",
+"reading": "ぬく",
+"meaning": "to extract, to omit, to unplug"
+},
+{
+"word": "抜ける",
+"reading": "ぬける",
+"meaning": "to come out, to fall out, to be omitted"
+}
+],
+"codepoint": "0629c"
+},
+{
+"kanji": "更",
+"strokes": 7,
+"grade": 8,
+"on": [
+"コウ"
+],
+"kun": [
+"さら",
+"さら.に",
+"ふ.ける",
+"ふ.かす"
+],
+"meanings": [
+"grow late",
+"night watch",
+"sit up late",
+"of course",
+"renew",
+"renovate",
+"again",
+"more and more",
+"further"
+],
+"words": [
+{
+"word": "更に",
+"reading": "さらに",
+"meaning": "furthermore, moreover"
+},
+{
+"word": "変更",
+"reading": "へんこう",
+"meaning": "change, modification, alteration"
+}
+],
+"codepoint": "066f4"
+},
+{
+"kanji": "束",
+"strokes": 7,
+"grade": 4,
+"on": [
+"ソク"
+],
+"kun": [
+"たば",
+"たば.ねる",
+"つか",
+"つか.ねる"
+],
+"meanings": [
+"bundle",
+"sheaf",
+"ream",
+"tie in bundles",
+"govern",
+"manage",
+"control"
+],
+"words": [
+{
+"word": "拘束",
+"reading": "こうそく",
+"meaning": "restriction, restraint"
+},
+{
+"word": "束",
+"reading": "たば",
+"meaning": "bunch, bundle"
+}
+],
+"codepoint": "0675f"
+},
+{
+"kanji": "求",
+"strokes": 7,
+"grade": 4,
+"on": [
+"キュウ",
+"グ"
+],
+"kun": [
+"もと.める"
+],
+"meanings": [
+"request",
+"want",
+"wish for",
+"require",
+"demand"
+],
+"words": [
+{
+"word": "請求",
+"reading": "せいきゅう",
+"meaning": "claim, demand, request"
+},
+{
+"word": "求める",
+"reading": "もとめる",
+"meaning": "to request, to ask for; to seek, to search for"
+},
+{
+"word": "要求",
+"reading": "ようきゅう",
+"meaning": "request, demand"
+}
+],
+"codepoint": "06c42"
+},
+{
+"kanji": "決",
+"strokes": 7,
+"grade": 3,
+"on": [
+"ケツ"
+],
+"kun": [
+"き.める",
+"-ぎ.め",
+"き.まる",
+"さ.く"
+],
+"meanings": [
+"decide",
+"fix",
+"agree upon",
+"appoint"
+],
+"words": [
+{
+"word": "解決",
+"reading": "かいけつ",
+"meaning": "settlement, solution, resolution"
+},
+{
+"word": "決まり",
+"reading": "きまり",
+"meaning": "settlement, conclusion, rule"
+},
+{
+"word": "決心",
+"reading": "けっしん",
+"meaning": "determination, resolution"
+},
+{
+"word": "決定",
+"reading": "けってい",
+"meaning": "decision, determination"
+}
+],
+"codepoint": "06c7a"
+},
+{
+"kanji": "状",
+"strokes": 7,
+"grade": 5,
+"on": [
+"ジョウ"
+],
+"kun": [],
+"meanings": [
+"status quo",
+"conditions",
+"circumstances",
+"form",
+"appearance"
+],
+"words": [
+{
+"word": "状況",
+"reading": "じょうきょう",
+"meaning": "state of affairs, situation"
+},
+{
+"word": "症状",
+"reading": "しょうじょう",
+"meaning": "symptoms, condition"
+},
+{
+"word": "状態",
+"reading": "じょうたい",
+"meaning": "condition, situation"
+},
+{
+"word": "現状",
+"reading": "げんじょう",
+"meaning": "present condition, status quo"
+}
+],
+"codepoint": "072b6"
+},
+{
+"kanji": "角",
+"strokes": 7,
+"grade": 2,
+"on": [
+"カク"
+],
+"kun": [
+"かど",
+"つの"
+],
+"meanings": [
+"angle",
+"corner",
+"square",
+"horn",
+"antlers"
+],
+"words": [
+{
+"word": "四角",
+"reading": "しかく",
+"meaning": "square"
+},
+{
+"word": "角",
+"reading": "すみ",
+"meaning": "corner"
+},
+{
+"word": "角",
+"reading": "かく",
+"meaning": "angle"
+}
+],
+"codepoint": "089d2"
+},
+{
+"kanji": "身",
+"strokes": 7,
+"grade": 3,
+"on": [
+"シン"
+],
+"kun": [
+"み"
+],
+"meanings": [
+"somebody",
+"person",
+"one's station in life"
+],
+"words": [
+{
+"word": "自身",
+"reading": "じしん",
+"meaning": "oneself"
+},
+{
+"word": "出身",
+"reading": "しゅっしん",
+"meaning": "come from"
+},
+{
+"word": "身体",
+"reading": "しんたい",
+"meaning": "the body"
+},
+{
+"word": "身長",
+"reading": "しんちょう",
+"meaning": "height (of body), stature"
+}
+],
+"codepoint": "08eab"
+},
+{
+"kanji": "迎",
+"strokes": 7,
+"grade": 8,
+"on": [
+"ゲイ"
+],
+"kun": [
+"むか.える"
+],
+"meanings": [
+"welcome",
+"meet",
+"greet"
+],
+"words": [
+{
+"word": "歓迎",
+"reading": "かんげい",
+"meaning": "welcome, reception"
+},
+{
+"word": "迎え",
+"reading": "むかえ",
+"meaning": "meeting, person sent to pick up an arrival"
+}
+],
+"codepoint": "08fce"
+},
+{
+"kanji": "防",
+"strokes": 7,
+"grade": 5,
+"on": [
+"ボウ"
+],
+"kun": [
+"ふせ.ぐ"
+],
+"meanings": [
+"ward off",
+"defend",
+"protect",
+"resist"
+],
+"words": [
+{
+"word": "消防",
+"reading": "しょうぼう",
+"meaning": "fire fighting, fire department"
+},
+{
+"word": "予防",
+"reading": "よぼう",
+"meaning": "prevention, protection against"
+},
+{
+"word": "防ぐ",
+"reading": "ふせぐ",
+"meaning": "to defend (against), to protect, to prevent"
+}
+],
+"codepoint": "09632"
+},
+{
+"kanji": "麦",
+"strokes": 7,
+"grade": 2,
+"on": [
+"バク"
+],
+"kun": [
+"むぎ"
+],
+"meanings": [
+"barley",
+"wheat"
+],
+"words": [
+{
+"word": "小麦",
+"reading": "こむぎ",
+"meaning": "wheat"
+},
+{
+"word": "蕎麦",
+"reading": "そば",
+"meaning": "soba (buckwheat noodles)"
+}
+],
+"codepoint": "09ea6"
+},
+{
+"kanji": "例",
+"strokes": 8,
+"grade": 4,
+"on": [
+"レイ"
+],
+"kun": [
+"たと.える"
+],
+"meanings": [
+"example",
+"custom",
+"usage",
+"precedent"
+],
+"words": [
+{
+"word": "例",
+"reading": "れい",
+"meaning": "instance, example, case"
+},
+{
+"word": "例外",
+"reading": "れいがい",
+"meaning": "exception"
+},
+{
+"word": "例え",
+"reading": "たとえ",
+"meaning": "example; even though"
+}
+],
+"codepoint": "04f8b"
+},
+{
+"kanji": "供",
+"strokes": 8,
+"grade": 6,
+"on": [
+"キョウ",
+"ク",
+"クウ",
+"グ"
+],
+"kun": [
+"そな.える",
+"とも",
+"-ども"
+],
+"meanings": [
+"submit",
+"offer",
+"present",
+"serve (meal)",
+"accompany"
+],
+"words": [
+{
+"word": "供給",
+"reading": "きょうきゅう",
+"meaning": "supply, provision"
+},
+{
+"word": "供",
+"reading": "とも",
+"meaning": "accompanying, attendant, companion, retinue"
+}
+],
+"codepoint": "04f9b"
+},
+{
+"kanji": "依",
+"strokes": 8,
+"grade": 8,
+"on": [
+"イ",
+"エ"
+],
+"kun": [
+"よ.る"
+],
+"meanings": [
+"reliant",
+"depend on",
+"consequently",
+"therefore",
+"due to"
+],
+"words": [
+{
+"word": "依頼",
+"reading": "いらい",
+"meaning": "request; dependence"
+},
+{
+"word": "依然",
+"reading": "いぜん",
+"meaning": "still, as yet"
+}
+],
+"codepoint": "04f9d"
+},
+{
+"kanji": "価",
+"strokes": 8,
+"grade": 5,
+"on": [
+"カ",
+"ケ"
+],
+"kun": [
+"あたい"
+],
+"meanings": [
+"value",
+"price"
+],
+"words": [
+{
+"word": "価格",
+"reading": "かかく",
+"meaning": "price, value"
+},
+{
+"word": "価値",
+"reading": "かち",
+"meaning": "value, worth, merit"
+},
+{
+"word": "高価",
+"reading": "こうか",
+"meaning": "high price"
+},
+{
+"word": "評価",
+"reading": "ひょうか",
+"meaning": "assessment, evaluation"
+}
+],
+"codepoint": "04fa1"
+},
+{
+"kanji": "具",
+"strokes": 8,
+"grade": 3,
+"on": [
+"グ"
+],
+"kun": [
+"そな.える",
+"つぶさ.に"
+],
+"meanings": [
+"tool",
+"utensil",
+"means",
+"possess",
+"ingredients",
+"counter for armor, suits, sets of furniture"
+],
+"words": [
+{
+"word": "家具",
+"reading": "かぐ",
+"meaning": "furniture"
+},
+{
+"word": "具体",
+"reading": "ぐたい",
+"meaning": "concrete, tangible, material"
+},
+{
+"word": "具える",
+"reading": "そなえる",
+"meaning": "to be furnished with"
+}
+],
+"codepoint": "05177"
+},
+{
+"kanji": "制",
+"strokes": 8,
+"grade": 5,
+"on": [
+"セイ"
+],
+"kun": [],
+"meanings": [
+"system",
+"law",
+"rule"
+],
+"words": [
+{
+"word": "制限",
+"reading": "せいげん",
+"meaning": "restriction, restraint, limitation"
+},
+{
+"word": "制度",
+"reading": "せいど",
+"meaning": "system, institution"
+},
+{
+"word": "規制",
+"reading": "きせい",
+"meaning": "regulation"
+}
+],
+"codepoint": "05236"
+},
+{
+"kanji": "刷",
+"strokes": 8,
+"grade": 4,
+"on": [
+"サツ"
+],
+"kun": [
+"す.る",
+"-ず.り",
+"-ずり",
+"は.く"
+],
+"meanings": [
+"printing",
+"print",
+"brush"
+],
+"words": [
+{
+"word": "刷る",
+"reading": "する",
+"meaning": "to print"
+},
+{
+"word": "印刷",
+"reading": "いんさつ",
+"meaning": "printing"
+}
+],
+"codepoint": "05237"
+},
+{
+"kanji": "刺",
+"strokes": 8,
+"grade": 8,
+"on": [
+"シ"
+],
+"kun": [
+"さ.す",
+"さ.さる",
+"さ.し",
+"さし",
+"とげ"
+],
+"meanings": [
+"thorn",
+"pierce",
+"stab",
+"prick",
+"sting",
+"calling card"
+],
+"words": [
+{
+"word": "刺激",
+"reading": "しげき",
+"meaning": "stimulus, impetus, incentive"
+},
+{
+"word": "刺さる",
+"reading": "ささる",
+"meaning": "to stick, to be stuck"
+},
+{
+"word": "刺す",
+"reading": "さす",
+"meaning": "to sting, to bite (e.g., bug), to prick, to stab"
+},
+{
+"word": "名刺",
+"reading": "めいし",
+"meaning": "(name) card; business card"
+}
+],
+"codepoint": "0523a"
+},
+{
+"kanji": "刻",
+"strokes": 8,
+"grade": 6,
+"on": [
+"コク"
+],
+"kun": [
+"きざ.む",
+"きざ.み"
+],
+"meanings": [
+"engrave",
+"cut fine",
+"chop",
+"hash",
+"mince",
+"time",
+"carving"
+],
+"words": [
+{
+"word": "時刻",
+"reading": "じこく",
+"meaning": "time, hour"
+},
+{
+"word": "深刻",
+"reading": "しんこく",
+"meaning": "serious"
+},
+{
+"word": "遅刻",
+"reading": "ちこく",
+"meaning": "lateness, late coming"
+}
+],
+"codepoint": "0523b"
+},
+{
+"kanji": "効",
+"strokes": 8,
+"grade": 5,
+"on": [
+"コウ"
+],
+"kun": [
+"き.く",
+"ききめ",
+"なら.う"
+],
+"meanings": [
+"merit",
+"efficacy",
+"efficiency",
+"benefit"
+],
+"words": [
+{
+"word": "効く",
+"reading": "きく",
+"meaning": "to be effective"
+},
+{
+"word": "効果",
+"reading": "こうか",
+"meaning": "effect, result"
+},
+{
+"word": "有効",
+"reading": "ゆうこう",
+"meaning": "valid, effectual"
+}
+],
+"codepoint": "052b9"
+},
+{
+"kanji": "協",
+"strokes": 8,
+"grade": 4,
+"on": [
+"キョウ"
+],
+"kun": [],
+"meanings": [
+"co-",
+"cooperation"
+],
+"words": [
+{
+"word": "協力",
+"reading": "きょうりょく",
+"meaning": "cooperation, collaboration"
+},
+{
+"word": "協議",
+"reading": "きょうぎ",
+"meaning": "conference, discussion, negotiation"
+},
+{
+"word": "協調",
+"reading": "きょうちょう",
+"meaning": "co-operation, conciliation, harmony"
+}
+],
+"codepoint": "05354"
+},
+{
+"kanji": "参",
+"strokes": 8,
+"grade": 4,
+"on": [
+"サン",
+"シン"
+],
+"kun": [
+"まい.る",
+"まい-",
+"まじわる",
+"みつ"
+],
+"meanings": [
+"nonplussed",
+"three (in documents)",
+"going",
+"coming",
+"visiting",
+"visit",
+"be defeated",
+"die",
+"be madly in love",
+"participate",
+"take part in"
+],
+"words": [
+{
+"word": "参加",
+"reading": "さんか",
+"meaning": "participation"
+},
+{
+"word": "参考",
+"reading": "さんこう",
+"meaning": "reference, consultation"
+}
+],
+"codepoint": "053c2"
+},
+{
+"kanji": "取",
+"strokes": 8,
+"grade": 3,
+"on": [
+"シュ"
+],
+"kun": [
+"と.る",
+"と.り",
+"と.り-",
+"とり",
+"-ど.り"
+],
+"meanings": [
+"take",
+"fetch",
+"take up"
+],
+"words": [
+{
+"word": "受け取る",
+"reading": "うけとる",
+"meaning": "to receive, to get, to accept"
+},
+{
+"word": "取り上げる",
+"reading": "とりあげる",
+"meaning": "to take up, to pick up; to confiscate"
+},
+{
+"word": "取れる",
+"reading": "とれる",
+"meaning": "to come off, to be taken off"
+}
+],
+"codepoint": "053d6"
+},
+{
+"kanji": "受",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ジュ"
+],
+"kun": [
+"う.ける",
+"-う.け",
+"う.かる"
+],
+"meanings": [
+"accept",
+"undergo",
+"answer (phone)",
+"take",
+"get",
+"catch",
+"receive"
+],
+"words": [
+{
+"word": "受け取る",
+"reading": "うけとる",
+"meaning": "to receive, to get, to accept"
+},
+{
+"word": "享受",
+"reading": "きょうじゅ",
+"meaning": "enjoyment, being given"
+}
+],
+"codepoint": "053d7"
+},
+{
+"kanji": "命",
+"strokes": 8,
+"grade": 3,
+"on": [
+"メイ",
+"ミョウ"
+],
+"kun": [
+"いのち"
+],
+"meanings": [
+"fate",
+"command",
+"decree",
+"destiny",
+"life",
+"appoint"
+],
+"words": [
+{
+"word": "生命",
+"reading": "せいめい",
+"meaning": "life"
+},
+{
+"word": "命",
+"reading": "いのち",
+"meaning": "life"
+},
+{
+"word": "命じる",
+"reading": "めいじる",
+"meaning": "to order, to command, to appoint"
+},
+{
+"word": "命令",
+"reading": "めいれい",
+"meaning": "order, command, decree"
+}
+],
+"codepoint": "0547d"
+},
+{
+"kanji": "姓",
+"strokes": 8,
+"grade": 8,
+"on": [
+"セイ",
+"ショウ"
+],
+"kun": [],
+"meanings": [
+"surname"
+],
+"words": [
+{
+"word": "姓",
+"reading": "せい",
+"meaning": "surname, family name"
+},
+{
+"word": "姓名",
+"reading": "せいめい",
+"meaning": "full name"
+}
+],
+"codepoint": "059d3"
+},
+{
+"kanji": "季",
+"strokes": 8,
+"grade": 4,
+"on": [
+"キ"
+],
+"kun": [],
+"meanings": [
+"seasons"
+],
+"words": [
+{
+"word": "四季",
+"reading": "しき",
+"meaning": "four seasons"
+},
+{
+"word": "季刊",
+"reading": "きかん",
+"meaning": "quarterly (e.g., magazine)"
+}
+],
+"codepoint": "05b63"
+},
+{
+"kanji": "官",
+"strokes": 8,
+"grade": 4,
+"on": [
+"カン"
+],
+"kun": [],
+"meanings": [
+"bureaucrat",
+"the government",
+"organ"
+],
+"words": [
+{
+"word": "官僚",
+"reading": "かんりょう",
+"meaning": "bureaucrat, bureaucracy"
+},
+{
+"word": "器官",
+"reading": "きかん",
+"meaning": "organ (of body, instrument)"
+}
+],
+"codepoint": "05b98"
+},
+{
+"kanji": "定",
+"strokes": 8,
+"grade": 3,
+"on": [
+"テイ",
+"ジョウ"
+],
+"kun": [
+"さだ.める",
+"さだ.まる",
+"さだ.か"
+],
+"meanings": [
+"determine",
+"fix",
+"establish",
+"decide"
+],
+"words": [
+{
+"word": "安定",
+"reading": "あんてい",
+"meaning": "stability, equilibrium"
+},
+{
+"word": "仮定",
+"reading": "かてい",
+"meaning": "assumption, supposition, hypothesis"
+},
+{
+"word": "勘定",
+"reading": "かんじょう",
+"meaning": "calculation, counting, consideration"
+},
+{
+"word": "決定",
+"reading": "けってい",
+"meaning": "decision, determination"
+}
+],
+"codepoint": "05b9a"
+},
+{
+"kanji": "宝",
+"strokes": 8,
+"grade": 6,
+"on": [
+"ホウ"
+],
+"kun": [
+"たから"
+],
+"meanings": [
+"treasure",
+"wealth",
+"valuables"
+],
+"words": [
+{
+"word": "宝",
+"reading": "たから",
+"meaning": "treasure"
+},
+{
+"word": "宝石",
+"reading": "ほうせき",
+"meaning": "gem, jewel"
+}
+],
+"codepoint": "05b9d"
+},
+{
+"kanji": "実",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ジツ",
+"シツ"
+],
+"kun": [
+"み",
+"みの.る",
+"まこと",
+"みの",
+"みち.る"
+],
+"meanings": [
+"reality",
+"truth",
+"seed",
+"fruit",
+"nut"
+],
+"words": [
+{
+"word": "事実",
+"reading": "じじつ",
+"meaning": "fact, truth, reality"
+},
+{
+"word": "実験",
+"reading": "じっけん",
+"meaning": "lab work; experiment"
+},
+{
+"word": "実現",
+"reading": "じつげん",
+"meaning": "implementation, materialization, realization"
+},
+{
+"word": "実行",
+"reading": "じっこう",
+"meaning": "practice, execution (e.g., program), realization"
+}
+],
+"codepoint": "05b9f"
+},
+{
+"kanji": "居",
+"strokes": 8,
+"grade": 5,
+"on": [
+"キョ",
+"コ"
+],
+"kun": [
+"い.る",
+"-い",
+"お.る"
+],
+"meanings": [
+"reside",
+"to be",
+"exist",
+"live with"
+],
+"words": [
+{
+"word": "芝居",
+"reading": "しばい",
+"meaning": "play, drama"
+},
+{
+"word": "居眠り",
+"reading": "いねむり",
+"meaning": "dozing, nodding off"
+},
+{
+"word": "居間",
+"reading": "いま",
+"meaning": "living room"
+}
+],
+"codepoint": "05c45"
+},
+{
+"kanji": "幸",
+"strokes": 8,
+"grade": 3,
+"on": [
+"コウ"
+],
+"kun": [
+"さいわ.い",
+"さち",
+"しあわ.せ"
+],
+"meanings": [
+"happiness",
+"blessing",
+"fortune"
+],
+"words": [
+{
+"word": "幸せ",
+"reading": "しあわせ",
+"meaning": "happiness, blessing"
+},
+{
+"word": "幸運",
+"reading": "こううん",
+"meaning": "good luck, fortune"
+},
+{
+"word": "幸福",
+"reading": "こうふく",
+"meaning": "happiness, blessedness"
+},
+{
+"word": "幸い",
+"reading": "さいわい",
+"meaning": "fortunately; luckily"
+}
+],
+"codepoint": "05e78"
+},
+{
+"kanji": "底",
+"strokes": 8,
+"grade": 4,
+"on": [
+"テイ"
+],
+"kun": [
+"そこ"
+],
+"meanings": [
+"bottom",
+"sole",
+"depth",
+"bottom price",
+"base",
+"kind",
+"sort"
+],
+"words": [
+{
+"word": "底",
+"reading": "そこ",
+"meaning": "bottom, sole"
+},
+{
+"word": "徹底",
+"reading": "てってい",
+"meaning": "thoroughness, completeness"
+}
+],
+"codepoint": "05e95"
+},
+{
+"kanji": "延",
+"strokes": 8,
+"grade": 6,
+"on": [
+"エン"
+],
+"kun": [
+"の.びる",
+"の.べる",
+"の.べ",
+"の.ばす"
+],
+"meanings": [
+"prolong",
+"stretching"
+],
+"words": [
+{
+"word": "延期",
+"reading": "えんき",
+"meaning": "postponement, adjournment"
+},
+{
+"word": "延ばす",
+"reading": "のばす",
+"meaning": "to extend, to stretch, to reach out"
+},
+{
+"word": "延びる",
+"reading": "のびる",
+"meaning": "to be prolonged"
+}
+],
+"codepoint": "05ef6"
+},
+{
+"kanji": "性",
+"strokes": 8,
+"grade": 5,
+"on": [
+"セイ",
+"ショウ"
+],
+"kun": [
+"さが"
+],
+"meanings": [
+"sex",
+"gender",
+"nature"
+],
+"words": [
+{
+"word": "酸性",
+"reading": "さんせい",
+"meaning": "acidity"
+},
+{
+"word": "性",
+"reading": "せい",
+"meaning": "sex, gender"
+},
+{
+"word": "性格",
+"reading": "せいかく",
+"meaning": "character, personality"
+},
+{
+"word": "性質",
+"reading": "せいしつ",
+"meaning": "nature, property, disposition"
+}
+],
+"codepoint": "06027"
+},
+{
+"kanji": "抱",
+"strokes": 8,
+"grade": 8,
+"on": [
+"ホウ"
+],
+"kun": [
+"だ.く",
+"いだ.く",
+"かか.える"
+],
+"meanings": [
+"embrace",
+"hug",
+"hold in arms"
+],
+"words": [
+{
+"word": "抱く",
+"reading": "いだく",
+"meaning": "to hold (v.t.) (written expression), to embrace, to harbor"
+},
+{
+"word": "抱える",
+"reading": "かかえる",
+"meaning": "to hold or carry under or in the arms"
+},
+{
+"word": "抱く",
+"reading": "だく",
+"meaning": "to embrace, to hug"
+}
+],
+"codepoint": "062b1"
+},
+{
+"kanji": "放",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ホウ"
+],
+"kun": [
+"はな.す",
+"-っぱな.し",
+"はな.つ",
+"はな.れる",
+"こ.く",
+"ほう.る"
+],
+"meanings": [
+"set free",
+"release",
+"fire",
+"shoot",
+"emit",
+"banish",
+"liberate"
+],
+"words": [
+{
+"word": "放す",
+"reading": "はなす",
+"meaning": "to separate, to set free"
+},
+{
+"word": "放れる",
+"reading": "はなれる",
+"meaning": "to leave, to get free, to cut oneself off"
+}
+],
+"codepoint": "0653e"
+},
+{
+"kanji": "板",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ハン",
+"バン"
+],
+"kun": [
+"いた"
+],
+"meanings": [
+"plank",
+"board",
+"plate",
+"stage"
+],
+"words": [
+{
+"word": "板",
+"reading": "いた",
+"meaning": "board, plank"
+},
+{
+"word": "黒板",
+"reading": "こくばん",
+"meaning": "blackboard"
+}
+],
+"codepoint": "0677f"
+},
+{
+"kanji": "果",
+"strokes": 8,
+"grade": 4,
+"on": [
+"カ"
+],
+"kun": [
+"は.たす",
+"はた.す",
+"-は.たす",
+"は.てる",
+"-は.てる",
+"は.て"
+],
+"meanings": [
+"fruit",
+"reward",
+"carry out",
+"achieve",
+"complete",
+"end",
+"finish",
+"succeed"
+],
+"words": [
+{
+"word": "結果",
+"reading": "けっか",
+"meaning": "result, consequence"
+},
+{
+"word": "効果",
+"reading": "こうか",
+"meaning": "effect, result"
+}
+],
+"codepoint": "0679c"
+},
+{
+"kanji": "毒",
+"strokes": 8,
+"grade": 5,
+"on": [
+"ドク"
+],
+"kun": [],
+"meanings": [
+"poison",
+"virus",
+"venom",
+"germ",
+"harm",
+"injury",
+"spite"
+],
+"words": [
+{
+"word": "気の毒",
+"reading": "きのどく",
+"meaning": "pitiful, a pity"
+},
+{
+"word": "毒",
+"reading": "どく",
+"meaning": "poison, toxicant"
+}
+],
+"codepoint": "06bd2"
+},
+{
+"kanji": "油",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ユ",
+"ユウ"
+],
+"kun": [
+"あぶら"
+],
+"meanings": [
+"oil",
+"fat"
+],
+"words": [
+{
+"word": "石油",
+"reading": "せきゆ",
+"meaning": "oil, petroleum, kerosene"
+},
+{
+"word": "油",
+"reading": "あぶら",
+"meaning": "oil"
+}
+],
+"codepoint": "06cb9"
+},
+{
+"kanji": "治",
+"strokes": 8,
+"grade": 4,
+"on": [
+"ジ",
+"チ"
+],
+"kun": [
+"おさ.める",
+"おさ.まる",
+"なお.る",
+"なお.す"
+],
+"meanings": [
+"reign",
+"be at peace",
+"calm down",
+"subdue",
+"quell",
+"govt",
+"cure",
+"heal",
+"rule",
+"conserve"
+],
+"words": [
+{
+"word": "治める",
+"reading": "おさめる",
+"meaning": "to govern, to manage; to subdue"
+},
+{
+"word": "治療",
+"reading": "ちりょう",
+"meaning": "medical treatment"
+}
+],
+"codepoint": "06cbb"
+},
+{
+"kanji": "泊",
+"strokes": 8,
+"grade": 8,
+"on": [
+"ハク"
+],
+"kun": [
+"と.まる",
+"と.める"
+],
+"meanings": [
+"overnight stay",
+"put up at",
+"ride at anchor"
+],
+"words": [
+{
+"word": "宿泊",
+"reading": "しゅくはく",
+"meaning": "lodging"
+},
+{
+"word": "泊める",
+"reading": "とめる",
+"meaning": "to have someone stay (over night) (v.t.)"
+}
+],
+"codepoint": "06cca"
+},
+{
+"kanji": "法",
+"strokes": 8,
+"grade": 4,
+"on": [
+"ホウ",
+"ハッ",
+"ホッ",
+"フラン"
+],
+"kun": [
+"のり"
+],
+"meanings": [
+"method",
+"law",
+"rule",
+"principle",
+"model",
+"system"
+],
+"words": [
+{
+"word": "作法",
+"reading": "さほう",
+"meaning": "manners, etiquette, propriety"
+},
+{
+"word": "憲法",
+"reading": "けんぽう",
+"meaning": "constitution"
+},
+{
+"word": "法",
+"reading": "ほう",
+"meaning": "Act (law: the X Act)"
+},
+{
+"word": "方法",
+"reading": "ほうほう",
+"meaning": "method, means, technique"
+}
+],
+"codepoint": "06cd5"
+},
+{
+"kanji": "版",
+"strokes": 8,
+"grade": 5,
+"on": [
+"ハン"
+],
+"kun": [],
+"meanings": [
+"printing block",
+"printing plate",
+"edition",
+"impression",
+"label"
+],
+"words": [
+{
+"word": "出版",
+"reading": "しゅっぱん",
+"meaning": "publication"
+},
+{
+"word": "版",
+"reading": "はん",
+"meaning": "edition"
+}
+],
+"codepoint": "07248"
+},
+{
+"kanji": "的",
+"strokes": 8,
+"grade": 4,
+"on": [
+"テキ"
+],
+"kun": [
+"まと"
+],
+"meanings": [
+"bull's eye",
+"mark",
+"target",
+"object",
+"adjective ending"
+],
+"words": [
+{
+"word": "積極的",
+"reading": "せっきょくてき",
+"meaning": "positive, active, proactive"
+},
+{
+"word": "目的",
+"reading": "もくてき",
+"meaning": "purpose, goal, aim"
+}
+],
+"codepoint": "07684"
+},
+{
+"kanji": "直",
+"strokes": 8,
+"grade": 2,
+"on": [
+"チョク",
+"ジキ",
+"ジカ"
+],
+"kun": [
+"ただ.ちに",
+"なお.す",
+"-なお.す",
+"なお.る",
+"なお.き",
+"す.ぐ"
+],
+"meanings": [
+"straightaway",
+"honesty",
+"frankness",
+"fix",
+"repair"
+],
+"words": [
+{
+"word": "直に",
+"reading": "じかに",
+"meaning": "immediately, readily, directly"
+},
+{
+"word": "直",
+"reading": "じき",
+"meaning": "immediately, soon, shortly"
+},
+{
+"word": "正直",
+"reading": "しょうじき",
+"meaning": "honesty, integrity, frankness"
+},
+{
+"word": "直ちに",
+"reading": "ただちに",
+"meaning": "at once, immediately"
+}
+],
+"codepoint": "076f4"
+},
+{
+"kanji": "突",
+"strokes": 8,
+"grade": 8,
+"on": [
+"トツ",
+"カ"
+],
+"kun": [
+"つ.く"
+],
+"meanings": [
+"stab",
+"protruding",
+"thrust",
+"pierce",
+"prick",
+"collision",
+"sudden"
+],
+"words": [
+{
+"word": "衝突",
+"reading": "しょうとつ",
+"meaning": "collision, conflict"
+},
+{
+"word": "突く",
+"reading": "つく",
+"meaning": "to thrust, to strike; to poke"
+},
+{
+"word": "突然",
+"reading": "とつぜん",
+"meaning": "abruptly, suddenly, unexpectedly"
+}
+],
+"codepoint": "07a81"
+},
+{
+"kanji": "育",
+"strokes": 8,
+"grade": 3,
+"on": [
+"イク"
+],
+"kun": [
+"そだ.つ",
+"そだ.ち",
+"そだ.てる",
+"はぐく.む"
+],
+"meanings": [
+"bring up",
+"grow up",
+"raise",
+"rear"
+],
+"words": [
+{
+"word": "育つ",
+"reading": "そだつ",
+"meaning": "to be brought up, to grow (up)"
+},
+{
+"word": "体育",
+"reading": "たいいく",
+"meaning": "physical education, gymnastics, athletics"
+}
+],
+"codepoint": "080b2"
+},
+{
+"kanji": "苦",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ク"
+],
+"kun": [
+"くる.しい",
+"-ぐる.しい",
+"くる.しむ",
+"くる.しめる",
+"にが.い",
+"にが.る"
+],
+"meanings": [
+"suffering",
+"trial",
+"worry",
+"hardship",
+"feel bitter",
+"scowl"
+],
+"words": [
+{
+"word": "苦痛",
+"reading": "くつう",
+"meaning": "pain, agony"
+},
+{
+"word": "苦しい",
+"reading": "くるしい",
+"meaning": "tough; physically strenuous"
+},
+{
+"word": "苦しむ",
+"reading": "くるしむ",
+"meaning": "to suffer, to groan, to be worried"
+},
+{
+"word": "苦労",
+"reading": "くろう",
+"meaning": "hardship; suffering"
+}
+],
+"codepoint": "082e6"
+},
+{
+"kanji": "表",
+"strokes": 8,
+"grade": 3,
+"on": [
+"ヒョウ"
+],
+"kun": [
+"おもて",
+"-おもて",
+"あらわ.す",
+"あらわ.れる",
+"あら.わす"
+],
+"meanings": [
+"surface",
+"table",
+"chart",
+"diagram"
+],
+"words": [
+{
+"word": "表す",
+"reading": "あらわす",
+"meaning": "to express, to show"
+},
+{
+"word": "代表",
+"reading": "だいひょう",
+"meaning": "representative, delegation"
+},
+{
+"word": "発表",
+"reading": "はっぴょう",
+"meaning": "announcement; publication; presentation"
+},
+{
+"word": "表",
+"reading": "ひょう",
+"meaning": "table (e.g., Tab 1), chart, list"
+}
+],
+"codepoint": "08868"
+},
+{
+"kanji": "非",
+"strokes": 8,
+"grade": 5,
+"on": [
+"ヒ"
+],
+"kun": [
+"あら.ず"
+],
+"meanings": [
+"un-",
+"mistake",
+"negative",
+"injustice",
+"non-"
+],
+"words": [
+{
+"word": "非常",
+"reading": "ひじょう",
+"meaning": "emergency, extraordinary, unusual"
+},
+{
+"word": "非行",
+"reading": "ひこう",
+"meaning": "delinquency, misconduct"
+}
+],
+"codepoint": "0975e"
+},
+{
+"kanji": "保",
+"strokes": 9,
+"grade": 5,
+"on": [
+"ホ",
+"ホウ"
+],
+"kun": [
+"たも.つ"
+],
+"meanings": [
+"protect",
+"guarantee",
+"keep",
+"preserve",
+"sustain",
+"support"
+],
+"words": [
+{
+"word": "保証",
+"reading": "ほしょう",
+"meaning": "guarantee, assurance, warranty"
+},
+{
+"word": "保存",
+"reading": "ほぞん",
+"meaning": "preservation, conservation"
+},
+{
+"word": "保護",
+"reading": "ほご",
+"meaning": "care, protection, shelter"
+},
+{
+"word": "保障",
+"reading": "ほしょう",
+"meaning": "guarantee, security, warranty"
+}
+],
+"codepoint": "04fdd"
+},
+{
+"kanji": "信",
+"strokes": 9,
+"grade": 4,
+"on": [
+"シン"
+],
+"kun": [],
+"meanings": [
+"faith",
+"truth",
+"fidelity",
+"trust"
+],
+"words": [
+{
+"word": "信仰",
+"reading": "しんこう",
+"meaning": "(religious) faith, belief"
+},
+{
+"word": "信号",
+"reading": "しんごう",
+"meaning": "traffic lights, signal, semaphore"
+},
+{
+"word": "信じる",
+"reading": "しんじる",
+"meaning": "to believe"
+},
+{
+"word": "信用",
+"reading": "しんよう",
+"meaning": "confidence, dependence"
+}
+],
+"codepoint": "04fe1"
+},
+{
+"kanji": "単",
+"strokes": 9,
+"grade": 4,
+"on": [
+"タン"
+],
+"kun": [
+"ひとえ"
+],
+"meanings": [
+"simple",
+"one",
+"single",
+"merely"
+],
+"words": [
+{
+"word": "単位",
+"reading": "たんい",
+"meaning": "credit (for a course in school); unit, denomination"
+},
+{
+"word": "単語",
+"reading": "たんご",
+"meaning": "word; vocabulary"
+},
+{
+"word": "単純",
+"reading": "たんじゅん",
+"meaning": "simplicity"
+},
+{
+"word": "単なる",
+"reading": "たんなる",
+"meaning": "mere, simple, sheer"
+}
+],
+"codepoint": "05358"
+},
+{
+"kanji": "型",
+"strokes": 9,
+"grade": 5,
+"on": [
+"ケイ"
+],
+"kun": [
+"かた",
+"-がた"
+],
+"meanings": [
+"mould",
+"type",
+"model"
+],
+"words": [
+{
+"word": "型",
+"reading": "かた",
+"meaning": "mold, model, style"
+},
+{
+"word": "典型",
+"reading": "てんけい",
+"meaning": "type, pattern, archetypal"
+}
+],
+"codepoint": "0578b"
+},
+{
+"kanji": "変",
+"strokes": 9,
+"grade": 4,
+"on": [
+"ヘン"
+],
+"kun": [
+"か.わる",
+"か.わり",
+"か.える"
+],
+"meanings": [
+"unusual",
+"change",
+"strange"
+],
+"words": [
+{
+"word": "相変わらず",
+"reading": "あいかわらず",
+"meaning": "as ever, as usual"
+},
+{
+"word": "変化",
+"reading": "へんか",
+"meaning": "change, variation, shift"
+},
+{
+"word": "変更",
+"reading": "へんこう",
+"meaning": "change, modification, alteration"
+}
+],
+"codepoint": "05909"
+},
+{
+"kanji": "客",
+"strokes": 9,
+"grade": 3,
+"on": [
+"キャク",
+"カク"
+],
+"kun": [],
+"meanings": [
+"guest",
+"visitor",
+"customer",
+"client"
+],
+"words": [
+{
+"word": "乗客",
+"reading": "じょうきゃく",
+"meaning": "passenger"
+},
+{
+"word": "観客",
+"reading": "かんきゃく",
+"meaning": "audience, spectator(s)"
+}
+],
+"codepoint": "05ba2"
+},
+{
+"kanji": "指",
+"strokes": 9,
+"grade": 3,
+"on": [
+"シ"
+],
+"kun": [
+"ゆび",
+"さ.す",
+"-さ.し"
+],
+"meanings": [
+"finger",
+"point to",
+"indicate",
+"put into",
+"play (chess)",
+"measure (ruler)"
+],
+"words": [
+{
+"word": "指導",
+"reading": "しどう",
+"meaning": "leadership, guidance, coaching"
+},
+{
+"word": "指す",
+"reading": "さす",
+"meaning": "to point,"
+},
+{
+"word": "指揮",
+"reading": "しき",
+"meaning": "command, direction"
+}
+],
+"codepoint": "06307"
+},
+{
+"kanji": "故",
+"strokes": 9,
+"grade": 5,
+"on": [
+"コ"
+],
+"kun": [
+"ゆえ",
+"ふる.い",
+"もと"
+],
+"meanings": [
+"happenstance",
+"especially",
+"intentionally",
+"reason",
+"cause",
+"circumstances",
+"the late",
+"therefore",
+"consequently"
+],
+"words": [
+{
+"word": "故郷",
+"reading": "こきょう",
+"meaning": "hometown"
+},
+{
+"word": "故人",
+"reading": "こじん",
+"meaning": "the deceased"
+}
+],
+"codepoint": "06545"
+},
+{
+"kanji": "査",
+"strokes": 9,
+"grade": 5,
+"on": [
+"サ"
+],
+"kun": [],
+"meanings": [
+"investigate"
+],
+"words": [
+{
+"word": "検査",
+"reading": "けんさ",
+"meaning": "inspection, examination"
+},
+{
+"word": "調査",
+"reading": "ちょうさ",
+"meaning": "survey; investigation"
+},
+{
+"word": "捜査",
+"reading": "そうさ",
+"meaning": "search (esp. in criminal investigations, investigation)"
+}
+],
+"codepoint": "067fb"
+},
+{
+"kanji": "段",
+"strokes": 9,
+"grade": 6,
+"on": [
+"ダン",
+"タン"
+],
+"kun": [],
+"meanings": [
+"grade",
+"steps",
+"stairs"
+],
+"words": [
+{
+"word": "手段",
+"reading": "しゅだん",
+"meaning": "means, way, measure"
+},
+{
+"word": "段",
+"reading": "だん",
+"meaning": "step, stair, grade"
+},
+{
+"word": "普段",
+"reading": "ふだん",
+"meaning": "in everyday situations, usually, ordinarily"
+}
+],
+"codepoint": "06bb5"
+},
+{
+"kanji": "活",
+"strokes": 9,
+"grade": 2,
+"on": [
+"カツ"
+],
+"kun": [
+"い.きる",
+"い.かす",
+"い.ける"
+],
+"meanings": [
+"lively",
+"resuscitation",
+"being helped",
+"living"
+],
+"words": [
+{
+"word": "活気",
+"reading": "かっき",
+"meaning": "vigor; liveliness; vitality; energy"
+},
+{
+"word": "活動",
+"reading": "かつどう",
+"meaning": "action, activity"
+},
+{
+"word": "活躍",
+"reading": "かつやく",
+"meaning": "activity"
+},
+{
+"word": "活用",
+"reading": "かつよう",
+"meaning": "conjugation; practical use"
+}
+],
+"codepoint": "06d3b"
+},
+{
+"kanji": "点",
+"strokes": 9,
+"grade": 2,
+"on": [
+"テン"
+],
+"kun": [
+"つ.ける",
+"つ.く",
+"た.てる",
+"さ.す",
+"とぼ.す",
+"とも.す",
+"ぼち"
+],
+"meanings": [
+"spot",
+"point",
+"mark",
+"speck",
+"decimal point"
+],
+"words": [
+{
+"word": "欠点",
+"reading": "けってん",
+"meaning": "faults, defect, weakness"
+},
+{
+"word": "要点",
+"reading": "ようてん",
+"meaning": "gist, main point"
+},
+{
+"word": "視点",
+"reading": "してん",
+"meaning": "opinion, point of view, visual point"
+}
+],
+"codepoint": "070b9"
+},
+{
+"kanji": "独",
+"strokes": 9,
+"grade": 5,
+"on": [
+"ドク",
+"トク"
+],
+"kun": [
+"ひと.り"
+],
+"meanings": [
+"single",
+"alone",
+"spontaneously",
+"Germany"
+],
+"words": [
+{
+"word": "独身",
+"reading": "どくしん",
+"meaning": "single, unmarried"
+},
+{
+"word": "独特",
+"reading": "どくとく",
+"meaning": "peculiarity, uniqueness, characteristic"
+},
+{
+"word": "独立",
+"reading": "どくりつ",
+"meaning": "independence (e.g., Ind. Day), self-support"
+},
+{
+"word": "独り",
+"reading": "ひとり",
+"meaning": "alone, unmarried"
+}
+],
+"codepoint": "072ec"
+},
+{
+"kanji": "相",
+"strokes": 9,
+"grade": 3,
+"on": [
+"ソウ",
+"ショウ"
+],
+"kun": [
+"あい-"
+],
+"meanings": [
+"inter-",
+"mutual",
+"together",
+"each other",
+"minister of state",
+"councillor",
+"aspect",
+"phase",
+"physiognomy"
+],
+"words": [
+{
+"word": "首相",
+"reading": "しゅしょう",
+"meaning": "Prime Minister"
+},
+{
+"word": "相変わらず",
+"reading": "あいかわらず",
+"meaning": "as ever, as usual"
+},
+{
+"word": "相手",
+"reading": "あいて",
+"meaning": "partner; addressee; the person you are talking to"
+},
+{
+"word": "相続",
+"reading": "そうぞく",
+"meaning": "succession, inheritance"
+}
+],
+"codepoint": "076f8"
+},
+{
+"kanji": "省",
+"strokes": 9,
+"grade": 4,
+"on": [
+"セイ",
+"ショウ"
+],
+"kun": [
+"かえり.みる",
+"はぶ.く"
+],
+"meanings": [
+"government ministry",
+"conserve",
+"omit"
+],
+"words": [
+{
+"word": "省略",
+"reading": "しょうりゃく",
+"meaning": "omission, abbreviation, abridgment"
+},
+{
+"word": "省く",
+"reading": "はぶく",
+"meaning": "to omit, to eliminate"
+},
+{
+"word": "反省",
+"reading": "はんせい",
+"meaning": "reflection, reconsideration, regret"
+}
+],
+"codepoint": "07701"
+},
+{
+"kanji": "祝",
+"strokes": 9,
+"grade": 4,
+"on": [
+"シュク",
+"シュウ"
+],
+"kun": [
+"いわ.う"
+],
+"meanings": [
+"celebrate",
+"congratulate"
+],
+"words": [
+{
+"word": "祝い",
+"reading": "いわい",
+"meaning": "celebration, festival"
+},
+{
+"word": "祝う",
+"reading": "いわう",
+"meaning": "to congratulate, to celebrate"
+}
+],
+"codepoint": "0795d"
+},
+{
+"kanji": "神",
+"strokes": 9,
+"grade": 3,
+"on": [
+"シン",
+"ジン"
+],
+"kun": [
+"かみ",
+"かん-",
+"こう-"
+],
+"meanings": [
+"gods",
+"mind",
+"soul"
+],
+"words": [
+{
+"word": "神経",
+"reading": "しんけい",
+"meaning": "nerve, sensitivity"
+},
+{
+"word": "精神",
+"reading": "せいしん",
+"meaning": "mind, soul, spirit"
+},
+{
+"word": "神",
+"reading": "かみ",
+"meaning": "god"
+}
+],
+"codepoint": "0795e"
+},
+{
+"kanji": "科",
+"strokes": 9,
+"grade": 2,
+"on": [
+"カ"
+],
+"kun": [],
+"meanings": [
+"department",
+"course",
+"section"
+],
+"words": [
+{
+"word": "科目",
+"reading": "かもく",
+"meaning": "(school) subject, curriculum, course"
+},
+{
+"word": "教科書",
+"reading": "きょうかしょ",
+"meaning": "textbook"
+}
+],
+"codepoint": "079d1"
+},
+{
+"kanji": "約",
+"strokes": 9,
+"grade": 4,
+"on": [
+"ヤク"
+],
+"kun": [
+"つづ.まる",
+"つづ.める",
+"つづま.やか"
+],
+"meanings": [
+"promise",
+"approximately",
+"shrink"
+],
+"words": [
+{
+"word": "契約",
+"reading": "けいやく",
+"meaning": "contract, compact, agreement"
+},
+{
+"word": "婚約",
+"reading": "こんやく",
+"meaning": "engagement, betrothal"
+},
+{
+"word": "約",
+"reading": "やく",
+"meaning": "approximately, about, some"
+},
+{
+"word": "節約",
+"reading": "せつやく",
+"meaning": "economizing, saving"
+}
+],
+"codepoint": "07d04"
+},
+{
+"kanji": "要",
+"strokes": 9,
+"grade": 4,
+"on": [
+"ヨウ"
+],
+"kun": [
+"い.る",
+"かなめ"
+],
+"meanings": [
+"need",
+"main point",
+"essence",
+"pivot",
+"key to"
+],
+"words": [
+{
+"word": "重要",
+"reading": "じゅうよう",
+"meaning": "important, essential"
+},
+{
+"word": "主要",
+"reading": "しゅよう",
+"meaning": "chief, main"
+},
+{
+"word": "需要",
+"reading": "じゅよう",
+"meaning": "demand"
+},
+{
+"word": "要求",
+"reading": "ようきゅう",
+"meaning": "request, demand"
+}
+],
+"codepoint": "08981"
+},
+{
+"kanji": "負",
+"strokes": 9,
+"grade": 3,
+"on": [
+"フ"
+],
+"kun": [
+"ま.ける",
+"ま.かす",
+"お.う"
+],
+"meanings": [
+"defeat",
+"negative",
+"-",
+"minus",
+"bear",
+"owe",
+"assume a responsibility"
+],
+"words": [
+{
+"word": "負う",
+"reading": "おう",
+"meaning": "to bear, to owe"
+},
+{
+"word": "負け",
+"reading": "まけ",
+"meaning": "defeat, loss"
+}
+],
+"codepoint": "08ca0"
+},
+{
+"kanji": "軍",
+"strokes": 9,
+"grade": 4,
+"on": [
+"グン"
+],
+"kun": [
+"いくさ"
+],
+"meanings": [
+"army",
+"force",
+"troops",
+"war",
+"battle"
+],
+"words": [
+{
+"word": "軍",
+"reading": "ぐん",
+"meaning": "army, force, troops"
+},
+{
+"word": "軍隊",
+"reading": "ぐんたい",
+"meaning": "army, troops"
+}
+],
+"codepoint": "08ecd"
+},
+{
+"kanji": "迷",
+"strokes": 9,
+"grade": 5,
+"on": [
+"メイ"
+],
+"kun": [
+"まよ.う"
+],
+"meanings": [
+"astray",
+"be perplexed",
+"in doubt",
+"lost",
+"err",
+"illusion"
+],
+"words": [
+{
+"word": "迷う",
+"reading": "まよう",
+"meaning": "to be puzzled, to be perplexed, to lose one's way"
+},
+{
+"word": "迷惑",
+"reading": "めいわく",
+"meaning": "trouble, bother, annoyance"
+},
+{
+"word": "迷子",
+"reading": "まいご",
+"meaning": "lost (stray) child"
+}
+],
+"codepoint": "08ff7"
+},
+{
+"kanji": "追",
+"strokes": 9,
+"grade": 3,
+"on": [
+"ツイ"
+],
+"kun": [
+"お.う"
+],
+"meanings": [
+"chase",
+"drive away",
+"follow",
+"pursue",
+"meanwhile"
+],
+"words": [
+{
+"word": "追い付く",
+"reading": "おいつく",
+"meaning": "to overtake, to catch up (with)"
+},
+{
+"word": "追う",
+"reading": "おう",
+"meaning": "to chase, to run after"
+}
+],
+"codepoint": "08ffd"
+},
+{
+"kanji": "退",
+"strokes": 9,
+"grade": 6,
+"on": [
+"タイ"
+],
+"kun": [
+"しりぞ.く",
+"しりぞ.ける",
+"ひ.く",
+"の.く",
+"の.ける",
+"ど.く"
+],
+"meanings": [
+"retreat",
+"withdraw",
+"retire",
+"resign",
+"repel",
+"expel",
+"reject"
+],
+"words": [
+{
+"word": "引退",
+"reading": "いんたい",
+"meaning": "retirement"
+},
+{
+"word": "退屈",
+"reading": "たいくつ",
+"meaning": "tedium, boring"
+},
+{
+"word": "退く",
+"reading": "どく",
+"meaning": "to retreat, to recede, to withdraw"
+},
+{
+"word": "辞退",
+"reading": "じたい",
+"meaning": "refusal"
+}
+],
+"codepoint": "09000"
+},
+{
+"kanji": "逆",
+"strokes": 9,
+"grade": 5,
+"on": [
+"ギャク",
+"ゲキ"
+],
+"kun": [
+"さか",
+"さか.さ",
+"さか.らう"
+],
+"meanings": [
+"inverted",
+"reverse",
+"opposite",
+"wicked"
+],
+"words": [
+{
+"word": "逆",
+"reading": "ぎゃく",
+"meaning": "reverse, opposite"
+},
+{
+"word": "逆らう",
+"reading": "さからう",
+"meaning": "to go against, to oppose, to disobey"
+}
+],
+"codepoint": "09006"
+},
+{
+"kanji": "限",
+"strokes": 9,
+"grade": 5,
+"on": [
+"ゲン"
+],
+"kun": [
+"かぎ.る",
+"かぎ.り",
+"-かぎ.り"
+],
+"meanings": [
+"limit",
+"restrict",
+"to best of ability"
+],
+"words": [
+{
+"word": "制限",
+"reading": "せいげん",
+"meaning": "restriction, restraint, limitation"
+},
+{
+"word": "限る",
+"reading": "かぎる",
+"meaning": "to restrict, to limit, to confine"
+},
+{
+"word": "期限",
+"reading": "きげん",
+"meaning": "deadline, term"
+},
+{
+"word": "限界",
+"reading": "げんかい",
+"meaning": "limit, bound"
+}
+],
+"codepoint": "09650"
+},
+{
+"kanji": "面",
+"strokes": 9,
+"grade": 3,
+"on": [
+"メン",
+"ベン"
+],
+"kun": [
+"おも",
+"おもて",
+"つら"
+],
+"meanings": [
+"mask",
+"face",
+"features",
+"surface"
+],
+"words": [
+{
+"word": "面",
+"reading": "めん",
+"meaning": "face, mug, surface, side or facet, corner, page"
+},
+{
+"word": "面接",
+"reading": "めんせつ",
+"meaning": "interview"
+},
+{
+"word": "面倒",
+"reading": "めんどう",
+"meaning": "trouble, attention"
+},
+{
+"word": "場面",
+"reading": "ばめん",
+"meaning": "scene, setting (e.g., of novel)"
+}
+],
+"codepoint": "09762"
+},
+{
+"kanji": "飛",
+"strokes": 9,
+"grade": 4,
+"on": [
+"ヒ"
+],
+"kun": [
+"と.ぶ",
+"と.ばす",
+"-と.ばす"
+],
+"meanings": [
+"fly",
+"skip (pages)",
+"scatter"
+],
+"words": [
+{
+"word": "飛ばす",
+"reading": "とばす",
+"meaning": "to skip over, to omit"
+},
+{
+"word": "飛び出す",
+"reading": "とびだす",
+"meaning": "to jump out, to rush out, to fly out"
+},
+{
+"word": "飛行",
+"reading": "ひこう",
+"meaning": "aviation, flight"
+}
+],
+"codepoint": "098db"
+},
+{
+"kanji": "修",
+"strokes": 10,
+"grade": 5,
+"on": [
+"シュウ",
+"シュ"
+],
+"kun": [
+"おさ.める",
+"おさ.まる"
+],
+"meanings": [
+"discipline",
+"conduct oneself well",
+"study",
+"master"
+],
+"words": [
+{
+"word": "修正",
+"reading": "しゅうせい",
+"meaning": "amendment, correction"
+},
+{
+"word": "修理",
+"reading": "しゅうり",
+"meaning": "repairing, mending"
+},
+{
+"word": "修飾",
+"reading": "しゅうしょく",
+"meaning": "ornamentation; modification (gram)"
+}
+],
+"codepoint": "04fee"
+},
+{
+"kanji": "個",
+"strokes": 10,
+"grade": 5,
+"on": [
+"コ",
+"カ"
+],
+"kun": [],
+"meanings": [
+"individual",
+"counter for articles"
+],
+"words": [
+{
+"word": "個人",
+"reading": "こじん",
+"meaning": "individual, private person"
+},
+{
+"word": "個々",
+"reading": "ここ",
+"meaning": "individual, one by one"
+}
+],
+"codepoint": "0500b"
+},
+{
+"kanji": "倒",
+"strokes": 10,
+"grade": 8,
+"on": [
+"トウ"
+],
+"kun": [
+"たお.れる",
+"-だお.れ",
+"たお.す",
+"さかさま",
+"さかさ",
+"さかしま"
+],
+"meanings": [
+"overthrow",
+"fall",
+"collapse",
+"drop",
+"break down"
+],
+"words": [
+{
+"word": "面倒",
+"reading": "めんどう",
+"meaning": "trouble, attention"
+},
+{
+"word": "倒す",
+"reading": "たおす",
+"meaning": "to throw down, to beat"
+},
+{
+"word": "倒産",
+"reading": "とうさん",
+"meaning": "(corporate) bankruptcy, insolvency"
+}
+],
+"codepoint": "05012"
+},
+{
+"kanji": "候",
+"strokes": 10,
+"grade": 4,
+"on": [
+"コウ"
+],
+"kun": [
+"そうろう"
+],
+"meanings": [
+"climate",
+"season",
+"weather",
+"wait for",
+"expect"
+],
+"words": [
+{
+"word": "気候",
+"reading": "きこう",
+"meaning": "climate"
+},
+{
+"word": "候補",
+"reading": "こうほ",
+"meaning": "candidacy"
+},
+{
+"word": "天候",
+"reading": "てんこう",
+"meaning": "weather"
+}
+],
+"codepoint": "05019"
+},
+{
+"kanji": "値",
+"strokes": 10,
+"grade": 6,
+"on": [
+"チ"
+],
+"kun": [
+"ね",
+"あたい"
+],
+"meanings": [
+"price",
+"cost",
+"value"
+],
+"words": [
+{
+"word": "価値",
+"reading": "かち",
+"meaning": "value, worth, merit"
+},
+{
+"word": "値",
+"reading": "ね",
+"meaning": "value, price, cost"
+}
+],
+"codepoint": "05024"
+},
+{
+"kanji": "党",
+"strokes": 10,
+"grade": 6,
+"on": [
+"トウ"
+],
+"kun": [
+"なかま",
+"むら"
+],
+"meanings": [
+"party",
+"faction",
+"clique"
+],
+"words": [
+{
+"word": "党",
+"reading": "とう",
+"meaning": "party (political)"
+},
+{
+"word": "野党",
+"reading": "やとう",
+"meaning": "opposition party"
+}
+],
+"codepoint": "0515a"
+},
+{
+"kanji": "埋",
+"strokes": 10,
+"grade": 8,
+"on": [
+"マイ"
+],
+"kun": [
+"う.める",
+"う.まる",
+"う.もれる",
+"うず.める",
+"うず.まる",
+"い.ける"
+],
+"meanings": [
+"bury",
+"be filled up",
+"embedded"
+],
+"words": [
+{
+"word": "埋める",
+"reading": "うめる",
+"meaning": "to bury, to fill up, to fill (a seat, a vacant position)"
+},
+{
+"word": "埋まる",
+"reading": "うまる",
+"meaning": "to be buried, to be filled"
+}
+],
+"codepoint": "057cb"
+},
+{
+"kanji": "害",
+"strokes": 10,
+"grade": 4,
+"on": [
+"ガイ"
+],
+"kun": [],
+"meanings": [
+"harm",
+"injury"
+],
+"words": [
+{
+"word": "障害",
+"reading": "しょうがい",
+"meaning": "obstacle, impediment"
+},
+{
+"word": "害",
+"reading": "がい",
+"meaning": "harm, damage"
+},
+{
+"word": "損害",
+"reading": "そんがい",
+"meaning": "damage, loss"
+},
+{
+"word": "被害",
+"reading": "ひがい",
+"meaning": "damage"
+}
+],
+"codepoint": "05bb3"
+},
+{
+"kanji": "容",
+"strokes": 10,
+"grade": 5,
+"on": [
+"ヨウ"
+],
+"kun": [
+"い.れる"
+],
+"meanings": [
+"contain",
+"form",
+"looks"
+],
+"words": [
+{
+"word": "容易",
+"reading": "ようい",
+"meaning": "easy, simple, plain"
+},
+{
+"word": "容器",
+"reading": "ようき",
+"meaning": "container, vessel"
+},
+{
+"word": "内容",
+"reading": "ないよう",
+"meaning": "subject, contents, detail"
+}
+],
+"codepoint": "05bb9"
+},
+{
+"kanji": "差",
+"strokes": 10,
+"grade": 4,
+"on": [
+"サ"
+],
+"kun": [
+"さ.す",
+"さ.し"
+],
+"meanings": [
+"distinction",
+"difference",
+"variation",
+"discrepancy",
+"margin",
+"balance"
+],
+"words": [
+{
+"word": "差",
+"reading": "さ",
+"meaning": "difference, variation"
+},
+{
+"word": "差別",
+"reading": "さべつ",
+"meaning": "discrimination, differentiation"
+}
+],
+"codepoint": "05dee"
+},
+{
+"kanji": "師",
+"strokes": 10,
+"grade": 5,
+"on": [
+"シ"
+],
+"kun": [
+"いくさ"
+],
+"meanings": [
+"expert",
+"teacher",
+"master",
+"model",
+"exemplar",
+"army (incl. counter)",
+"war"
+],
+"words": [
+{
+"word": "医師",
+"reading": "いし",
+"meaning": "doctor, physician"
+},
+{
+"word": "技師",
+"reading": "ぎし",
+"meaning": "engineer, technician"
+}
+],
+"codepoint": "05e2b"
+},
+{
+"kanji": "席",
+"strokes": 10,
+"grade": 4,
+"on": [
+"セキ"
+],
+"kun": [
+"むしろ"
+],
+"meanings": [
+"seat",
+"mat",
+"occasion",
+"place"
+],
+"words": [
+{
+"word": "欠席",
+"reading": "けっせき",
+"meaning": "absence, non-attendance"
+},
+{
+"word": "座席",
+"reading": "ざせき",
+"meaning": "seat"
+}
+],
+"codepoint": "05e2d"
+},
+{
+"kanji": "帯",
+"strokes": 10,
+"grade": 4,
+"on": [
+"タイ"
+],
+"kun": [
+"お.びる",
+"おび"
+],
+"meanings": [
+"sash",
+"belt",
+"obi",
+"zone",
+"region"
+],
+"words": [
+{
+"word": "帯",
+"reading": "おび",
+"meaning": "band, sash"
+},
+{
+"word": "一帯",
+"reading": "いったい",
+"meaning": "a region, the whole place"
+},
+{
+"word": "携帯",
+"reading": "けいたい",
+"meaning": "carrying something; mobile telephone"
+},
+{
+"word": "熱帯",
+"reading": "ねったい",
+"meaning": "tropics"
+}
+],
+"codepoint": "05e2f"
+},
+{
+"kanji": "恋",
+"strokes": 10,
+"grade": 8,
+"on": [
+"レン"
+],
+"kun": [
+"こ.う",
+"こい",
+"こい.しい"
+],
+"meanings": [
+"romance",
+"in love",
+"yearn for",
+"miss",
+"darling"
+],
+"words": [
+{
+"word": "恋",
+"reading": "こい",
+"meaning": "love, tender passion"
+},
+{
+"word": "恋人",
+"reading": "こいびと",
+"meaning": "lover; sweetheart; girlfriend"
+}
+],
+"codepoint": "0604b"
+},
+{
+"kanji": "恐",
+"strokes": 10,
+"grade": 8,
+"on": [
+"キョウ"
+],
+"kun": [
+"おそ.れる",
+"おそ.る",
+"おそ.ろしい",
+"こわ.い",
+"こわ.がる"
+],
+"meanings": [
+"fear",
+"dread",
+"awe"
+],
+"words": [
+{
+"word": "恐らく",
+"reading": "おそらく",
+"meaning": "perhaps"
+},
+{
+"word": "恐れる",
+"reading": "おそれる",
+"meaning": "to fear, to be afraid of"
+},
+{
+"word": "恐ろしい",
+"reading": "おそろしい",
+"meaning": "terrible, dreadful"
+},
+{
+"word": "恐怖",
+"reading": "きょうふ",
+"meaning": "fear, terror"
+}
+],
+"codepoint": "06050"
+},
+{
+"kanji": "息",
+"strokes": 10,
+"grade": 3,
+"on": [
+"ソク"
+],
+"kun": [
+"いき"
+],
+"meanings": [
+"breath",
+"respiration",
+"son",
+"interest (on money)",
+"rest",
+"coming to an end"
+],
+"words": [
+{
+"word": "息",
+"reading": "いき",
+"meaning": "breath"
+},
+{
+"word": "休息",
+"reading": "きゅうそく",
+"meaning": "rest, relief, relaxation"
+}
+],
+"codepoint": "0606f"
+},
+{
+"kanji": "捕",
+"strokes": 10,
+"grade": 8,
+"on": [
+"ホ"
+],
+"kun": [
+"と.らえる",
+"と.らわれる",
+"と.る",
+"とら.える",
+"とら.われる",
+"つか.まえる",
+"つか.まる"
+],
+"meanings": [
+"catch",
+"capture"
+],
+"words": [
+{
+"word": "逮捕",
+"reading": "たいほ",
+"meaning": "arrest, apprehension, capture"
+},
+{
+"word": "捕まる",
+"reading": "つかまる",
+"meaning": "to be arrested; to be caught"
+}
+],
+"codepoint": "06355"
+},
+{
+"kanji": "根",
+"strokes": 10,
+"grade": 3,
+"on": [
+"コン"
+],
+"kun": [
+"ね",
+"-ね"
+],
+"meanings": [
+"root",
+"radical",
+"head (pimple)"
+],
+"words": [
+{
+"word": "屋根",
+"reading": "やね",
+"meaning": "roof"
+},
+{
+"word": "根",
+"reading": "ね",
+"meaning": "root"
+},
+{
+"word": "羽根",
+"reading": "はね",
+"meaning": "feather"
+}
+],
+"codepoint": "06839"
+},
+{
+"kanji": "格",
+"strokes": 10,
+"grade": 5,
+"on": [
+"カク",
+"コウ",
+"キャク",
+"ゴウ"
+],
+"kun": [],
+"meanings": [
+"status",
+"rank",
+"capacity",
+"character",
+"case (law, grammar)"
+],
+"words": [
+{
+"word": "性格",
+"reading": "せいかく",
+"meaning": "character, personality"
+},
+{
+"word": "価格",
+"reading": "かかく",
+"meaning": "price, value"
+},
+{
+"word": "合格",
+"reading": "ごうかく",
+"meaning": "success, passing (e.g., exam)"
+},
+{
+"word": "格",
+"reading": "かく",
+"meaning": "status, character, case"
+}
+],
+"codepoint": "0683c"
+},
+{
+"kanji": "案",
+"strokes": 10,
+"grade": 4,
+"on": [
+"アン"
+],
+"kun": [
+"つくえ"
+],
+"meanings": [
+"plan",
+"suggestion",
+"draft",
+"ponder",
+"fear",
+"proposition",
+"idea",
+"expectation",
+"worry",
+"table",
+"bench"
+],
+"words": [
+{
+"word": "案",
+"reading": "あん",
+"meaning": "plan, scheme, proposal"
+},
+{
+"word": "案外",
+"reading": "あんがい",
+"meaning": "unexpectedly"
+},
+{
+"word": "提案",
+"reading": "ていあん",
+"meaning": "proposal, proposition, suggestion"
+},
+{
+"word": "答案",
+"reading": "とうあん",
+"meaning": "examination paper, examination script"
+}
+],
+"codepoint": "06848"
+},
+{
+"kanji": "残",
+"strokes": 10,
+"grade": 4,
+"on": [
+"ザン",
+"サン"
+],
+"kun": [
+"のこ.る",
+"のこ.す",
+"そこな.う",
+"のこ.り"
+],
+"meanings": [
+"remainder",
+"leftover",
+"balance"
+],
+"words": [
+{
+"word": "残す",
+"reading": "のこす",
+"meaning": "to leave (behind, over), to save, to reserve"
+},
+{
+"word": "残り",
+"reading": "のこり",
+"meaning": "remaining, left-over"
+}
+],
+"codepoint": "06b8b"
+},
+{
+"kanji": "殺",
+"strokes": 10,
+"grade": 5,
+"on": [
+"サツ",
+"サイ",
+"セツ"
+],
+"kun": [
+"ころ.す",
+"-ごろ.し",
+"そ.ぐ",
+"あや.める"
+],
+"meanings": [
+"kill",
+"murder",
+"butcher",
+"slice off",
+"split",
+"diminish",
+"reduce",
+"spoil"
+],
+"words": [
+{
+"word": "自殺",
+"reading": "じさつ",
+"meaning": "suicide"
+},
+{
+"word": "殺す",
+"reading": "ころす",
+"meaning": "to kill"
+}
+],
+"codepoint": "06bba"
+},
+{
+"kanji": "流",
+"strokes": 10,
+"grade": 3,
+"on": [
+"リュウ",
+"ル"
+],
+"kun": [
+"なが.れる",
+"なが.れ",
+"なが.す",
+"-なが.す"
+],
+"meanings": [
+"current",
+"a sink",
+"flow",
+"forfeit"
+],
+"words": [
+{
+"word": "流行",
+"reading": "りゅうこう",
+"meaning": "fashionable, fad, prevailing"
+},
+{
+"word": "流す",
+"reading": "ながす",
+"meaning": "to drain, to float, to shed (e.g., blood, tears)"
+},
+{
+"word": "流れ",
+"reading": "ながれ",
+"meaning": "stream, current"
+},
+{
+"word": "流れる",
+"reading": "ながれる",
+"meaning": "to flow, to be washed away"
+}
+],
+"codepoint": "06d41"
+},
+{
+"kanji": "消",
+"strokes": 10,
+"grade": 3,
+"on": [
+"ショウ"
+],
+"kun": [
+"き.える",
+"け.す"
+],
+"meanings": [
+"extinguish",
+"blow out",
+"turn off",
+"neutralize",
+"cancel"
+],
+"words": [
+{
+"word": "消費",
+"reading": "しょうひ",
+"meaning": "consumption, expenditure"
+},
+{
+"word": "消防",
+"reading": "しょうぼう",
+"meaning": "fire fighting, fire department"
+}
+],
+"codepoint": "06d88"
+},
+{
+"kanji": "留",
+"strokes": 10,
+"grade": 5,
+"on": [
+"リュウ",
+"ル"
+],
+"kun": [
+"と.める",
+"と.まる",
+"とど.める",
+"とど.まる",
+"るうぶる"
+],
+"meanings": [
+"detain",
+"fasten",
+"halt",
+"stop"
+],
+"words": [
+{
+"word": "留学",
+"reading": "りゅうがく",
+"meaning": "studying abroad"
+},
+{
+"word": "停留所",
+"reading": "ていりゅうじょ",
+"meaning": "bus or tram stop"
+},
+{
+"word": "留める",
+"reading": "とめる",
+"meaning": "to fasten, to turn off, to detain"
+}
+],
+"codepoint": "07559"
+},
+{
+"kanji": "眠",
+"strokes": 10,
+"grade": 8,
+"on": [
+"ミン"
+],
+"kun": [
+"ねむ.る",
+"ねむ.い"
+],
+"meanings": [
+"sleep",
+"die",
+"sleepy"
+],
+"words": [
+{
+"word": "睡眠",
+"reading": "すいみん",
+"meaning": "sleep"
+},
+{
+"word": "居眠り",
+"reading": "いねむり",
+"meaning": "dozing, nodding off"
+}
+],
+"codepoint": "07720"
+},
+{
+"kanji": "破",
+"strokes": 10,
+"grade": 5,
+"on": [
+"ハ"
+],
+"kun": [
+"やぶ.る",
+"やぶ.れる",
+"わ.れる"
+],
+"meanings": [
+"rend",
+"rip",
+"tear",
+"break",
+"destroy",
+"defeat",
+"frustrate"
+],
+"words": [
+{
+"word": "破る",
+"reading": "やぶる",
+"meaning": "to tear; to violate; to defeat"
+},
+{
+"word": "破れる",
+"reading": "やぶれる",
+"meaning": "to get torn, to wear out"
+},
+{
+"word": "破産",
+"reading": "はさん",
+"meaning": "(personal) bankruptcy"
+}
+],
+"codepoint": "07834"
+},
+{
+"kanji": "笑",
+"strokes": 10,
+"grade": 4,
+"on": [
+"ショウ"
+],
+"kun": [
+"わら.う",
+"え.む"
+],
+"meanings": [
+"laugh"
+],
+"words": [
+{
+"word": "笑顔",
+"reading": "えがお",
+"meaning": "smile (on one's face)"
+},
+{
+"word": "笑い",
+"reading": "わらい",
+"meaning": "laugh, laughter, smile"
+},
+{
+"word": "微笑む",
+"reading": "ほほえむ",
+"meaning": "to smile"
+}
+],
+"codepoint": "07b11"
+},
+{
+"kanji": "能",
+"strokes": 10,
+"grade": 5,
+"on": [
+"ノウ"
+],
+"kun": [
+"よ.く",
+"あた.う"
+],
+"meanings": [
+"ability",
+"talent",
+"skill",
+"capacity"
+],
+"words": [
+{
+"word": "可能",
+"reading": "かのう",
+"meaning": "possible, practicable, feasible"
+},
+{
+"word": "機能",
+"reading": "きのう",
+"meaning": "function, faculty"
+},
+{
+"word": "才能",
+"reading": "さいのう",
+"meaning": "talent, ability"
+},
+{
+"word": "有能",
+"reading": "ゆうのう",
+"meaning": "able, capable, efficient"
+}
+],
+"codepoint": "080fd"
+},
+{
+"kanji": "脂",
+"strokes": 10,
+"grade": 8,
+"on": [
+"シ"
+],
+"kun": [
+"あぶら"
+],
+"meanings": [
+"fat",
+"grease",
+"tallow",
+"lard",
+"rosin",
+"gum",
+"tar"
+],
+"words": [
+{
+"word": "脂",
+"reading": "あぶら",
+"meaning": "fat"
+},
+{
+"word": "脂肪",
+"reading": "しぼう",
+"meaning": "fat, grease"
+}
+],
+"codepoint": "08102"
+},
+{
+"kanji": "航",
+"strokes": 10,
+"grade": 5,
+"on": [
+"コウ"
+],
+"kun": [],
+"meanings": [
+"navigate",
+"sail",
+"cruise",
+"fly"
+],
+"words": [
+{
+"word": "航空",
+"reading": "こうくう",
+"meaning": "aviation, flying"
+},
+{
+"word": "航海",
+"reading": "こうかい",
+"meaning": "sail, voyage"
+}
+],
+"codepoint": "0822a"
+},
+{
+"kanji": "被",
+"strokes": 10,
+"grade": 8,
+"on": [
+"ヒ"
+],
+"kun": [
+"こうむ.る",
+"おお.う",
+"かぶ.る",
+"かぶ.せる"
+],
+"meanings": [
+"incur",
+"cover",
+"veil",
+"brood over",
+"shelter",
+"wear",
+"put on",
+"be exposed (film)",
+"receiving"
+],
+"words": [
+{
+"word": "被る",
+"reading": "かぶる",
+"meaning": "to wear; to be covered with"
+},
+{
+"word": "被害",
+"reading": "ひがい",
+"meaning": "damage"
+}
+],
+"codepoint": "088ab"
+},
+{
+"kanji": "訓",
+"strokes": 10,
+"grade": 4,
+"on": [
+"クン",
+"キン"
+],
+"kun": [
+"おし.える",
+"よ.む",
+"くん.ずる"
+],
+"meanings": [
+"instruction",
+"Japanese character reading",
+"explanation",
+"read"
+],
+"words": [
+{
+"word": "訓",
+"reading": "くん",
+"meaning": "native Japanese reading of a Chinese character"
+},
+{
+"word": "訓練",
+"reading": "くんれん",
+"meaning": "practice, training"
+}
+],
+"codepoint": "08a13"
+},
+{
+"kanji": "記",
+"strokes": 10,
+"grade": 2,
+"on": [
+"キ"
+],
+"kun": [
+"しる.す"
+],
+"meanings": [
+"scribe",
+"account",
+"narrative"
+],
+"words": [
+{
+"word": "暗記",
+"reading": "あんき",
+"meaning": "memorization, learning by heart"
+},
+{
+"word": "記憶",
+"reading": "きおく",
+"meaning": "memory, recollection, remembrance"
+},
+{
+"word": "記事",
+"reading": "きじ",
+"meaning": "article, news story"
+},
+{
+"word": "記者",
+"reading": "きしゃ",
+"meaning": "reporter"
+}
+],
+"codepoint": "08a18"
+},
+{
+"kanji": "速",
+"strokes": 10,
+"grade": 3,
+"on": [
+"ソク"
+],
+"kun": [
+"はや.い",
+"はや-",
+"はや.める",
+"すみ.やか"
+],
+"meanings": [
+"quick",
+"fast"
+],
+"words": [
+{
+"word": "急速",
+"reading": "きゅうそく",
+"meaning": "rapid (e.g., progress)"
+},
+{
+"word": "高速",
+"reading": "こうそく",
+"meaning": "high speed, high gear"
+},
+{
+"word": "速度",
+"reading": "そくど",
+"meaning": "speed, velocity, rate"
+}
+],
+"codepoint": "0901f"
+},
+{
+"kanji": "造",
+"strokes": 10,
+"grade": 5,
+"on": [
+"ゾウ"
+],
+"kun": [
+"つく.る",
+"つく.り",
+"-づく.り"
+],
+"meanings": [
+"create",
+"make",
+"structure",
+"physique"
+],
+"words": [
+{
+"word": "製造",
+"reading": "せいぞう",
+"meaning": "manufacture, production"
+},
+{
+"word": "創造",
+"reading": "そうぞう",
+"meaning": "creation"
+}
+],
+"codepoint": "09020"
+},
+{
+"kanji": "連",
+"strokes": 10,
+"grade": 4,
+"on": [
+"レン"
+],
+"kun": [
+"つら.なる",
+"つら.ねる",
+"つ.れる",
+"-づ.れ"
+],
+"meanings": [
+"take along",
+"lead",
+"join",
+"connect",
+"party",
+"gang",
+"clique"
+],
+"words": [
+{
+"word": "関連",
+"reading": "かんれん",
+"meaning": "relation, connection, relevance"
+},
+{
+"word": "連想",
+"reading": "れんそう",
+"meaning": "association (of ideas), suggestion"
+},
+{
+"word": "連続",
+"reading": "れんぞく",
+"meaning": "consecutive, continuity, continuing"
+},
+{
+"word": "連れ",
+"reading": "つれ",
+"meaning": "companion, company"
+}
+],
+"codepoint": "09023"
+},
+{
+"kanji": "配",
+"strokes": 10,
+"grade": 3,
+"on": [
+"ハイ"
+],
+"kun": [
+"くば.る"
+],
+"meanings": [
+"distribute",
+"spouse",
+"exile",
+"rationing"
+],
+"words": [
+{
+"word": "支配",
+"reading": "しはい",
+"meaning": "rule, control, direction"
+},
+{
+"word": "配達",
+"reading": "はいたつ",
+"meaning": "delivery, distribution"
+}
+],
+"codepoint": "0914d"
+},
+{
+"kanji": "降",
+"strokes": 10,
+"grade": 6,
+"on": [
+"コウ",
+"ゴ"
+],
+"kun": [
+"お.りる",
+"お.ろす",
+"ふ.る",
+"ふ.り",
+"くだ.る",
+"くだ.す"
+],
+"meanings": [
+"descend",
+"precipitate",
+"fall",
+"surrender"
+],
+"words": [
+{
+"word": "降ろす",
+"reading": "おろす",
+"meaning": "to take down, to launch, to drop"
+},
+{
+"word": "降伏",
+"reading": "こうふく",
+"meaning": "capitulation, surrender, submission"
+}
+],
+"codepoint": "0964d"
+},
+{
+"kanji": "馬",
+"strokes": 10,
+"grade": 2,
+"on": [
+"バ",
+"メ",
+"マ",
+"ボ",
+"モ"
+],
+"kun": [
+"うま",
+"ま"
+],
+"meanings": [
+"horse"
+],
+"words": [
+{
+"word": "馬",
+"reading": "うま",
+"meaning": "horse; promoted bishop (in Japanese chess known as shogi)"
+},
+{
+"word": "馬鹿",
+"reading": "ばか",
+"meaning": "fool, idiot"
+}
+],
+"codepoint": "099ac"
+},
+{
+"kanji": "骨",
+"strokes": 10,
+"grade": 6,
+"on": [
+"コツ"
+],
+"kun": [
+"ほね"
+],
+"meanings": [
+"skeleton",
+"bone",
+"remains",
+"frame"
+],
+"words": [
+{
+"word": "骨折",
+"reading": "こっせつ",
+"meaning": "bone fracture"
+},
+{
+"word": "骨",
+"reading": "ほね",
+"meaning": "bone"
+}
+],
+"codepoint": "09aa8"
+},
+{
+"kanji": "乾",
+"strokes": 11,
+"grade": 8,
+"on": [
+"カン",
+"ケン"
+],
+"kun": [
+"かわ.く",
+"かわ.かす",
+"ほ.す",
+"ひ.る",
+"いぬい"
+],
+"meanings": [
+"drought",
+"dry",
+"desiccate",
+"drink up",
+"heaven",
+"emperor"
+],
+"words": [
+{
+"word": "乾かす",
+"reading": "かわかす",
+"meaning": "to dry"
+},
+{
+"word": "乾燥",
+"reading": "かんそう",
+"meaning": "dry, arid, dehydrated"
+}
+],
+"codepoint": "04e7e"
+},
+{
+"kanji": "停",
+"strokes": 11,
+"grade": 5,
+"on": [
+"テイ"
+],
+"kun": [
+"と.める",
+"と.まる"
+],
+"meanings": [
+"halt",
+"stopping"
+],
+"words": [
+{
+"word": "停電",
+"reading": "ていでん",
+"meaning": "failure of electricity"
+},
+{
+"word": "停留所",
+"reading": "ていりゅうじょ",
+"meaning": "bus or tram stop"
+}
+],
+"codepoint": "0505c"
+},
+{
+"kanji": "偶",
+"strokes": 11,
+"grade": 8,
+"on": [
+"グウ"
+],
+"kun": [
+"たま"
+],
+"meanings": [
+"accidentally",
+"even number",
+"couple",
+"man & wife",
+"same kind"
+],
+"words": [
+{
+"word": "偶然",
+"reading": "ぐうぜん",
+"meaning": "(by) chance, unexpectedly"
+},
+{
+"word": "偶",
+"reading": "たま",
+"meaning": "even number, couple, friend"
+},
+{
+"word": "偶々",
+"reading": "たまたま",
+"meaning": "unexpectedly, accidentally, by chance"
+}
+],
+"codepoint": "05076"
+},
+{
+"kanji": "務",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ム"
+],
+"kun": [
+"つと.める"
+],
+"meanings": [
+"task",
+"duties"
+],
+"words": [
+{
+"word": "義務",
+"reading": "ぎむ",
+"meaning": "duty, obligation, responsibility"
+},
+{
+"word": "務め",
+"reading": "つとめ",
+"meaning": "duty"
+}
+],
+"codepoint": "052d9"
+},
+{
+"kanji": "商",
+"strokes": 11,
+"grade": 3,
+"on": [
+"ショウ"
+],
+"kun": [
+"あきな.う"
+],
+"meanings": [
+"make a deal",
+"selling",
+"dealing in",
+"merchant"
+],
+"words": [
+{
+"word": "商人",
+"reading": "しょうにん",
+"meaning": "trader, shopkeeper, merchant"
+},
+{
+"word": "商売",
+"reading": "しょうばい",
+"meaning": "trade, business, commerce"
+},
+{
+"word": "商品",
+"reading": "しょうひん",
+"meaning": "commodity, merchandise"
+}
+],
+"codepoint": "05546"
+},
+{
+"kanji": "基",
+"strokes": 11,
+"grade": 5,
+"on": [
+"キ"
+],
+"kun": [
+"もと",
+"もとい"
+],
+"meanings": [
+"fundamentals",
+"radical (chem)",
+"counter for machines",
+"foundation"
+],
+"words": [
+{
+"word": "基本",
+"reading": "きほん",
+"meaning": "basic, basis"
+},
+{
+"word": "基",
+"reading": "もと",
+"meaning": "basis"
+},
+{
+"word": "基づく",
+"reading": "もとづく",
+"meaning": "to be grounded on, to be based on"
+}
+],
+"codepoint": "057fa"
+},
+{
+"kanji": "婚",
+"strokes": 11,
+"grade": 8,
+"on": [
+"コン"
+],
+"kun": [],
+"meanings": [
+"marriage"
+],
+"words": [
+{
+"word": "婚約",
+"reading": "こんやく",
+"meaning": "engagement, betrothal"
+},
+{
+"word": "離婚",
+"reading": "りこん",
+"meaning": "divorce"
+}
+],
+"codepoint": "05a5a"
+},
+{
+"kanji": "婦",
+"strokes": 11,
+"grade": 5,
+"on": [
+"フ"
+],
+"kun": [
+"よめ"
+],
+"meanings": [
+"lady",
+"woman",
+"wife",
+"bride"
+],
+"words": [
+{
+"word": "主婦",
+"reading": "しゅふ",
+"meaning": "housewife"
+},
+{
+"word": "夫婦",
+"reading": "ふうふ",
+"meaning": "married couple, husband and wife"
+},
+{
+"word": "婦人",
+"reading": "ふじん",
+"meaning": "woman (same as 女性 (じょせい)、女の人 (おんなのひと))"
+}
+],
+"codepoint": "05a66"
+},
+{
+"kanji": "宿",
+"strokes": 11,
+"grade": 3,
+"on": [
+"シュク"
+],
+"kun": [
+"やど",
+"やど.る",
+"やど.す"
+],
+"meanings": [
+"inn",
+"lodging",
+"relay station",
+"dwell",
+"lodge",
+"be pregnant",
+"home",
+"dwelling"
+],
+"words": [
+{
+"word": "宿泊",
+"reading": "しゅくはく",
+"meaning": "lodging"
+},
+{
+"word": "宿",
+"reading": "やど",
+"meaning": "inn, lodging"
+}
+],
+"codepoint": "05bbf"
+},
+{
+"kanji": "寄",
+"strokes": 11,
+"grade": 5,
+"on": [
+"キ"
+],
+"kun": [
+"よ.る",
+"-よ.り",
+"よ.せる"
+],
+"meanings": [
+"draw near",
+"stop in",
+"bring near",
+"gather",
+"collect",
+"send",
+"forward"
+],
+"words": [
+{
+"word": "寄付",
+"reading": "きふ",
+"meaning": "contribution, donation"
+},
+{
+"word": "寄せる",
+"reading": "よせる",
+"meaning": "to collect, to gather, to put aside"
+},
+{
+"word": "年寄",
+"reading": "としより",
+"meaning": "old people, the aged"
+}
+],
+"codepoint": "05bc4"
+},
+{
+"kanji": "常",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ジョウ"
+],
+"kun": [
+"つね",
+"とこ-"
+],
+"meanings": [
+"usual",
+"ordinary",
+"normal",
+"common",
+"regular",
+"continually",
+"always",
+"long-lasting"
+],
+"words": [
+{
+"word": "常識",
+"reading": "じょうしき",
+"meaning": "common sense"
+},
+{
+"word": "異常",
+"reading": "いじょう",
+"meaning": "strangeness, abnormality, disorder"
+},
+{
+"word": "常に",
+"reading": "つねに",
+"meaning": "always (same as いつも) (written expression)"
+},
+{
+"word": "日常",
+"reading": "にちじょう",
+"meaning": "ordinary, regular, everyday"
+}
+],
+"codepoint": "05e38"
+},
+{
+"kanji": "張",
+"strokes": 11,
+"grade": 5,
+"on": [
+"チョウ"
+],
+"kun": [
+"は.る",
+"-は.り",
+"-ば.り"
+],
+"meanings": [
+"counter for bows & stringed instruments",
+"stretch",
+"spread",
+"put up (tent)"
+],
+"words": [
+{
+"word": "主張",
+"reading": "しゅちょう",
+"meaning": "claim, insistence, assertion"
+},
+{
+"word": "緊張",
+"reading": "きんちょう",
+"meaning": "tension, mental strain, nervousness"
+},
+{
+"word": "引っ張る",
+"reading": "ひっぱる",
+"meaning": "to pull, to stretch, to drag"
+}
+],
+"codepoint": "05f35"
+},
+{
+"kanji": "得",
+"strokes": 11,
+"grade": 5,
+"on": [
+"トク"
+],
+"kun": [
+"え.る",
+"う.る"
+],
+"meanings": [
+"gain",
+"get",
+"find",
+"earn",
+"acquire",
+"can",
+"may",
+"able to",
+"profit",
+"advantage",
+"benefit"
+],
+"words": [
+{
+"word": "得る",
+"reading": "える",
+"meaning": "to get, to gain, to win, to learn"
+},
+{
+"word": "得る",
+"reading": "うる",
+"meaning": "to get, to gain, to win"
+},
+{
+"word": "得意",
+"reading": "とくい",
+"meaning": "pride, triumph, prosperity"
+},
+{
+"word": "納得",
+"reading": "なっとく",
+"meaning": "consent, assent, understanding"
+}
+],
+"codepoint": "05f97"
+},
+{
+"kanji": "情",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ジョウ",
+"セイ"
+],
+"kun": [
+"なさ.け"
+],
+"meanings": [
+"feelings",
+"emotion",
+"passion",
+"sympathy",
+"circumstances",
+"facts"
+],
+"words": [
+{
+"word": "事情",
+"reading": "じじょう",
+"meaning": "circumstances, situation, reasons"
+},
+{
+"word": "情報",
+"reading": "じょうほう",
+"meaning": "information, (military) intelligence"
+},
+{
+"word": "愛情",
+"reading": "あいじょう",
+"meaning": "love, affection"
+},
+{
+"word": "感情",
+"reading": "かんじょう",
+"meaning": "emotion(s), feeling(s), sentiment"
+}
+],
+"codepoint": "060c5"
+},
+{
+"kanji": "接",
+"strokes": 11,
+"grade": 5,
+"on": [
+"セツ",
+"ショウ"
+],
+"kun": [
+"つ.ぐ"
+],
+"meanings": [
+"touch",
+"contact",
+"adjoin",
+"piece together"
+],
+"words": [
+{
+"word": "面接",
+"reading": "めんせつ",
+"meaning": "interview"
+},
+{
+"word": "直接",
+"reading": "ちょくせつ",
+"meaning": "direct, immediate, firsthand"
+},
+{
+"word": "接ぐ",
+"reading": "つぐ",
+"meaning": "to join; to piece together; to set (bones); to graft (trees)"
+}
+],
+"codepoint": "063a5"
+},
+{
+"kanji": "救",
+"strokes": 11,
+"grade": 5,
+"on": [
+"キュウ"
+],
+"kun": [
+"すく.う"
+],
+"meanings": [
+"salvation",
+"save",
+"help",
+"rescue",
+"reclaim"
+],
+"words": [
+{
+"word": "救う",
+"reading": "すくう",
+"meaning": "to rescue from, to help out of"
+},
+{
+"word": "救助",
+"reading": "きゅうじょ",
+"meaning": "relief, aid, rescue"
+}
+],
+"codepoint": "06551"
+},
+{
+"kanji": "断",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ダン"
+],
+"kun": [
+"た.つ",
+"ことわ.る",
+"さだ.める"
+],
+"meanings": [
+"severance",
+"decline",
+"refuse",
+"apologize",
+"warn",
+"dismiss",
+"prohibit",
+"decision",
+"judgement",
+"cutting"
+],
+"words": [
+{
+"word": "横断",
+"reading": "おうだん",
+"meaning": "crossing"
+},
+{
+"word": "断る",
+"reading": "ことわる",
+"meaning": "to refuse, to decline, to dismiss"
+},
+{
+"word": "判断",
+"reading": "はんだん",
+"meaning": "judgment, decision"
+},
+{
+"word": "断つ",
+"reading": "たつ",
+"meaning": "to sever, to cut off"
+}
+],
+"codepoint": "065ad"
+},
+{
+"kanji": "望",
+"strokes": 11,
+"grade": 4,
+"on": [
+"ボウ",
+"モウ"
+],
+"kun": [
+"のぞ.む",
+"もち"
+],
+"meanings": [
+"ambition",
+"full moon",
+"hope",
+"desire",
+"aspire to",
+"expect"
+],
+"words": [
+{
+"word": "失望",
+"reading": "しつぼう",
+"meaning": "disappointment, despair"
+},
+{
+"word": "希望",
+"reading": "きぼう",
+"meaning": "hope, wish, aspiration"
+},
+{
+"word": "望み",
+"reading": "のぞみ",
+"meaning": "wish, desire, (a) hope"
+},
+{
+"word": "望む",
+"reading": "のぞむ",
+"meaning": "to desire, to wish for; to view"
+}
+],
+"codepoint": "0671b"
+},
+{
+"kanji": "械",
+"strokes": 11,
+"grade": 4,
+"on": [
+"カイ"
+],
+"kun": [
+"かせ"
+],
+"meanings": [
+"contraption",
+"fetter",
+"machine",
+"instrument"
+],
+"words": [
+{
+"word": "機械",
+"reading": "きかい",
+"meaning": "machine, machinery"
+},
+{
+"word": "器械",
+"reading": "きかい",
+"meaning": "instrument"
+}
+],
+"codepoint": "068b0"
+},
+{
+"kanji": "深",
+"strokes": 11,
+"grade": 3,
+"on": [
+"シン"
+],
+"kun": [
+"ふか.い",
+"-ぶか.い",
+"ふか.まる",
+"ふか.める",
+"み-"
+],
+"meanings": [
+"deep",
+"heighten",
+"intensify",
+"strengthen"
+],
+"words": [
+{
+"word": "深刻",
+"reading": "しんこく",
+"meaning": "serious"
+},
+{
+"word": "深まる",
+"reading": "ふかまる",
+"meaning": "to deepen"
+},
+{
+"word": "深める",
+"reading": "ふかめる",
+"meaning": "to deepen, to heighten, to intensify"
+}
+],
+"codepoint": "06df1"
+},
+{
+"kanji": "混",
+"strokes": 11,
+"grade": 5,
+"on": [
+"コン"
+],
+"kun": [
+"ま.じる",
+"-ま.じり",
+"ま.ざる",
+"ま.ぜる",
+"こ.む"
+],
+"meanings": [
+"mix",
+"blend",
+"confuse"
+],
+"words": [
+{
+"word": "混雑",
+"reading": "こんざつ",
+"meaning": "confusion, congestion"
+},
+{
+"word": "混乱",
+"reading": "こんらん",
+"meaning": "chaos, confusion, mayhem"
+},
+{
+"word": "混ざる",
+"reading": "まざる",
+"meaning": "to be mixed, to mingle with"
+},
+{
+"word": "混じる",
+"reading": "まじる",
+"meaning": "to be mixed, to mingle with"
+}
+],
+"codepoint": "06df7"
+},
+{
+"kanji": "清",
+"strokes": 11,
+"grade": 4,
+"on": [
+"セイ",
+"ショウ",
+"シン"
+],
+"kun": [
+"きよ.い",
+"きよ.まる",
+"きよ.める"
+],
+"meanings": [
+"pure",
+"purify",
+"cleanse",
+"exorcise",
+"Manchu dynasty"
+],
+"words": [
+{
+"word": "清む",
+"reading": "すむ",
+"meaning": "to clear (e.g., weather), to become transparent"
+},
+{
+"word": "清潔",
+"reading": "せいけつ",
+"meaning": "clean"
+}
+],
+"codepoint": "06e05"
+},
+{
+"kanji": "現",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ゲン"
+],
+"kun": [
+"あらわ.れる",
+"あらわ.す",
+"うつつ",
+"うつ.つ"
+],
+"meanings": [
+"present",
+"existing",
+"actual"
+],
+"words": [
+{
+"word": "実現",
+"reading": "じつげん",
+"meaning": "implementation, materialization, realization"
+},
+{
+"word": "現す",
+"reading": "あらわす",
+"meaning": "to show, to appear, to reveal"
+},
+{
+"word": "現れ",
+"reading": "あらわれ",
+"meaning": "expression, indication, sign"
+},
+{
+"word": "現れる",
+"reading": "あらわれる",
+"meaning": "to appear (v.i.), to become visible; to express"
+}
+],
+"codepoint": "073fe"
+},
+{
+"kanji": "球",
+"strokes": 11,
+"grade": 3,
+"on": [
+"キュウ"
+],
+"kun": [
+"たま"
+],
+"meanings": [
+"ball",
+"sphere"
+],
+"words": [
+{
+"word": "球",
+"reading": "きゅう",
+"meaning": "globe, sphere, ball"
+},
+{
+"word": "球",
+"reading": "たま",
+"meaning": "globe, sphere, ball"
+},
+{
+"word": "地球",
+"reading": "ちきゅう",
+"meaning": "the earth"
+}
+],
+"codepoint": "07403"
+},
+{
+"kanji": "異",
+"strokes": 11,
+"grade": 6,
+"on": [
+"イ"
+],
+"kun": [
+"こと",
+"こと.なる",
+"け"
+],
+"meanings": [
+"uncommon",
+"different",
+"queerness",
+"strangeness",
+"wonderful",
+"curious",
+"unusual"
+],
+"words": [
+{
+"word": "異常",
+"reading": "いじょう",
+"meaning": "strangeness, abnormality, disorder"
+},
+{
+"word": "異なる",
+"reading": "ことなる",
+"meaning": "to differ, to vary"
+},
+{
+"word": "異",
+"reading": "い",
+"meaning": "objection"
+},
+{
+"word": "異動",
+"reading": "いどう",
+"meaning": "a change, transfer"
+}
+],
+"codepoint": "07570"
+},
+{
+"kanji": "組",
+"strokes": 11,
+"grade": 2,
+"on": [
+"ソ"
+],
+"kun": [
+"く.む",
+"くみ",
+"-ぐみ"
+],
+"meanings": [
+"association",
+"braid",
+"plait",
+"construct",
+"assemble",
+"unite",
+"cooperate",
+"grapple"
+],
+"words": [
+{
+"word": "組",
+"reading": "くみ",
+"meaning": "class, team, set"
+},
+{
+"word": "組合",
+"reading": "くみあい",
+"meaning": "association, union"
+},
+{
+"word": "組む",
+"reading": "くむ",
+"meaning": "to put together"
+},
+{
+"word": "組織",
+"reading": "そしき",
+"meaning": "organization; structure; tissue"
+}
+],
+"codepoint": "07d44"
+},
+{
+"kanji": "経",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ケイ",
+"キョウ",
+"キン"
+],
+"kun": [
+"へ.る",
+"た.つ",
+"たていと",
+"はか.る",
+"のり"
+],
+"meanings": [
+"sutra",
+"longitude",
+"pass thru",
+"expire",
+"warp"
+],
+"words": [
+{
+"word": "神経",
+"reading": "しんけい",
+"meaning": "nerve, sensitivity"
+},
+{
+"word": "経営",
+"reading": "けいえい",
+"meaning": "management, administration"
+},
+{
+"word": "経由",
+"reading": "けいゆ",
+"meaning": "go by the way, via"
+},
+{
+"word": "経緯",
+"reading": "けいい",
+"meaning": "sequence of events, course"
+}
+],
+"codepoint": "07d4c"
+},
+{
+"kanji": "著",
+"strokes": 11,
+"grade": 6,
+"on": [
+"チョ",
+"チャク"
+],
+"kun": [
+"あらわ.す",
+"いちじる.しい"
+],
+"meanings": [
+"renowned",
+"publish",
+"write",
+"remarkable",
+"phenomenal",
+"put on",
+"don",
+"wear",
+"arrival",
+"finish (race)",
+"counter for suits of clothing",
+"literary work"
+],
+"words": [
+{
+"word": "著す",
+"reading": "あらわす",
+"meaning": "to write, to publish"
+},
+{
+"word": "著者",
+"reading": "ちょしゃ",
+"meaning": "author, writer"
+}
+],
+"codepoint": "08457"
+},
+{
+"kanji": "術",
+"strokes": 11,
+"grade": 5,
+"on": [
+"ジュツ"
+],
+"kun": [
+"すべ"
+],
+"meanings": [
+"art",
+"technique",
+"skill",
+"means",
+"trick",
+"resources",
+"magic"
+],
+"words": [
+{
+"word": "手術",
+"reading": "しゅじゅつ",
+"meaning": "surgical operation"
+},
+{
+"word": "芸術",
+"reading": "げいじゅつ",
+"meaning": "(fine) art, the arts"
+}
+],
+"codepoint": "08853"
+},
+{
+"kanji": "袋",
+"strokes": 11,
+"grade": 8,
+"on": [
+"タイ",
+"ダイ"
+],
+"kun": [
+"ふくろ"
+],
+"meanings": [
+"sack",
+"bag",
+"pouch"
+],
+"words": [
+{
+"word": "足袋",
+"reading": "たび",
+"meaning": "Japanese socks (with split toe)"
+},
+{
+"word": "袋",
+"reading": "ふくろ",
+"meaning": "bag, sack"
+}
+],
+"codepoint": "0888b"
+},
+{
+"kanji": "規",
+"strokes": 11,
+"grade": 5,
+"on": [
+"キ"
+],
+"kun": [],
+"meanings": [
+"standard",
+"measure"
+],
+"words": [
+{
+"word": "規制",
+"reading": "きせい",
+"meaning": "regulation"
+},
+{
+"word": "正規",
+"reading": "せいき",
+"meaning": "regular, legitimate"
+}
+],
+"codepoint": "0898f"
+},
+{
+"kanji": "設",
+"strokes": 11,
+"grade": 5,
+"on": [
+"セツ"
+],
+"kun": [
+"もう.ける"
+],
+"meanings": [
+"establishment",
+"provision",
+"prepare"
+],
+"words": [
+{
+"word": "設計",
+"reading": "せっけい",
+"meaning": "plan, design"
+},
+{
+"word": "建設",
+"reading": "けんせつ",
+"meaning": "construction, foundation"
+},
+{
+"word": "設備",
+"reading": "せつび",
+"meaning": "equipment, device, facilities"
+}
+],
+"codepoint": "08a2d"
+},
+{
+"kanji": "許",
+"strokes": 11,
+"grade": 5,
+"on": [
+"キョ"
+],
+"kun": [
+"ゆる.す",
+"もと"
+],
+"meanings": [
+"permit",
+"approve"
+],
+"words": [
+{
+"word": "許可",
+"reading": "きょか",
+"meaning": "permission, approval"
+},
+{
+"word": "免許",
+"reading": "めんきょ",
+"meaning": "license, permit, certificate"
+},
+{
+"word": "許す",
+"reading": "ゆるす",
+"meaning": "to permit, to allow, to approve"
+}
+],
+"codepoint": "08a31"
+},
+{
+"kanji": "貨",
+"strokes": 11,
+"grade": 4,
+"on": [
+"カ"
+],
+"kun": [
+"たから"
+],
+"meanings": [
+"freight",
+"goods",
+"property"
+],
+"words": [
+{
+"word": "硬貨",
+"reading": "こうか",
+"meaning": "coin"
+},
+{
+"word": "通貨",
+"reading": "つうか",
+"meaning": "currency"
+},
+{
+"word": "銅貨",
+"reading": "どうか",
+"meaning": "copper coin"
+}
+],
+"codepoint": "08ca8"
+},
+{
+"kanji": "責",
+"strokes": 11,
+"grade": 5,
+"on": [
+"セキ"
+],
+"kun": [
+"せ.める"
+],
+"meanings": [
+"blame",
+"condemn",
+"censure"
+],
+"words": [
+{
+"word": "責任",
+"reading": "せきにん",
+"meaning": "duty, responsibility"
+},
+{
+"word": "責める",
+"reading": "せめる",
+"meaning": "to condemn, to blame, to criticize"
+}
+],
+"codepoint": "08cac"
+},
+{
+"kanji": "部",
+"strokes": 11,
+"grade": 3,
+"on": [
+"ブ"
+],
+"kun": [
+"-べ"
+],
+"meanings": [
+"section",
+"bureau",
+"dept",
+"class",
+"copy",
+"part",
+"portion",
+"counter for copies of a newspaper or magazine"
+],
+"words": [
+{
+"word": "大部分",
+"reading": "だいぶぶん",
+"meaning": "most part, majority"
+},
+{
+"word": "部分",
+"reading": "ぶぶん",
+"meaning": "portion, section, part"
+}
+],
+"codepoint": "090e8"
+},
+{
+"kanji": "陸",
+"strokes": 11,
+"grade": 4,
+"on": [
+"リク",
+"ロク"
+],
+"kun": [
+"おか"
+],
+"meanings": [
+"land",
+"six"
+],
+"words": [
+{
+"word": "陸",
+"reading": "りく",
+"meaning": "land, shore"
+},
+{
+"word": "大陸",
+"reading": "たいりく",
+"meaning": "continent"
+}
+],
+"codepoint": "09678"
+},
+{
+"kanji": "備",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ビ"
+],
+"kun": [
+"そな.える",
+"そな.わる",
+"つぶさ.に"
+],
+"meanings": [
+"equip",
+"provision",
+"preparation"
+],
+"words": [
+{
+"word": "設備",
+"reading": "せつび",
+"meaning": "equipment, device, facilities"
+},
+{
+"word": "備える",
+"reading": "そなえる",
+"meaning": "to prepare, to furnish, to store"
+}
+],
+"codepoint": "05099"
+},
+{
+"kanji": "割",
+"strokes": 12,
+"grade": 6,
+"on": [
+"カツ"
+],
+"kun": [
+"わ.る",
+"わり",
+"わ.り",
+"わ.れる",
+"さ.く"
+],
+"meanings": [
+"proportion",
+"comparatively",
+"divide",
+"cut",
+"separate",
+"split"
+],
+"words": [
+{
+"word": "役割",
+"reading": "やくわり",
+"meaning": "assigning (allotment of) parts, role, duties"
+},
+{
+"word": "割る",
+"reading": "わる",
+"meaning": "to divide, to break"
+}
+],
+"codepoint": "05272"
+},
+{
+"kanji": "勝",
+"strokes": 12,
+"grade": 3,
+"on": [
+"ショウ"
+],
+"kun": [
+"か.つ",
+"-が.ち",
+"まさ.る",
+"すぐ.れる",
+"かつ"
+],
+"meanings": [
+"victory",
+"win",
+"prevail",
+"excel"
+],
+"words": [
+{
+"word": "勝ち",
+"reading": "かち",
+"meaning": "win, victory"
+},
+{
+"word": "優勝",
+"reading": "ゆうしょう",
+"meaning": "overall victory, championship"
+}
+],
+"codepoint": "052dd"
+},
+{
+"kanji": "勤",
+"strokes": 12,
+"grade": 6,
+"on": [
+"キン",
+"ゴン"
+],
+"kun": [
+"つと.める",
+"-づと.め",
+"つと.まる",
+"いそ.しむ"
+],
+"meanings": [
+"diligence",
+"become employed",
+"serve"
+],
+"words": [
+{
+"word": "通勤",
+"reading": "つうきん",
+"meaning": "commuting to work"
+},
+{
+"word": "勤め",
+"reading": "つとめ",
+"meaning": "work, employment"
+}
+],
+"codepoint": "052e4"
+},
+{
+"kanji": "善",
+"strokes": 12,
+"grade": 6,
+"on": [
+"ゼン"
+],
+"kun": [
+"よ.い",
+"い.い",
+"よ.く",
+"よし.とする"
+],
+"meanings": [
+"virtuous",
+"good",
+"goodness"
+],
+"words": [
+{
+"word": "改善",
+"reading": "かいぜん",
+"meaning": "betterment, improvement"
+},
+{
+"word": "善",
+"reading": "ぜん",
+"meaning": "good, virtue"
+}
+],
+"codepoint": "05584"
+},
+{
+"kanji": "営",
+"strokes": 12,
+"grade": 5,
+"on": [
+"エイ"
+],
+"kun": [
+"いとな.む",
+"いとな.み"
+],
+"meanings": [
+"camp",
+"perform",
+"build",
+"conduct (business)"
+],
+"words": [
+{
+"word": "営業",
+"reading": "えいぎょう",
+"meaning": "business, trade, management"
+},
+{
+"word": "経営",
+"reading": "けいえい",
+"meaning": "management, administration"
+}
+],
+"codepoint": "055b6"
+},
+{
+"kanji": "報",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ホウ"
+],
+"kun": [
+"むく.いる"
+],
+"meanings": [
+"report",
+"news",
+"reward",
+"retribution"
+],
+"words": [
+{
+"word": "情報",
+"reading": "じょうほう",
+"meaning": "information, (military) intelligence"
+},
+{
+"word": "予報",
+"reading": "よほう",
+"meaning": "forecast, prediction"
+},
+{
+"word": "報告",
+"reading": "ほうこく",
+"meaning": "report, information"
+}
+],
+"codepoint": "05831"
+},
+{
+"kanji": "尊",
+"strokes": 12,
+"grade": 6,
+"on": [
+"ソン"
+],
+"kun": [
+"たっと.い",
+"とうと.い",
+"たっと.ぶ",
+"とうと.ぶ"
+],
+"meanings": [
+"revered",
+"valuable",
+"precious",
+"noble",
+"exalted"
+],
+"words": [
+{
+"word": "尊敬",
+"reading": "そんけい",
+"meaning": "respect, reverence, honor"
+},
+{
+"word": "尊重",
+"reading": "そんちょう",
+"meaning": "respect, esteem, regard"
+}
+],
+"codepoint": "05c0a"
+},
+{
+"kanji": "悲",
+"strokes": 12,
+"grade": 3,
+"on": [
+"ヒ"
+],
+"kun": [
+"かな.しい",
+"かな.しむ"
+],
+"meanings": [
+"grieve",
+"sad",
+"deplore",
+"regret"
+],
+"words": [
+{
+"word": "悲しむ",
+"reading": "かなしむ",
+"meaning": "to be sad, to mourn for, to regret"
+},
+{
+"word": "悲劇",
+"reading": "ひげき",
+"meaning": "tragedy"
+}
+],
+"codepoint": "060b2"
+},
+{
+"kanji": "換",
+"strokes": 12,
+"grade": 8,
+"on": [
+"カン"
+],
+"kun": [
+"か.える",
+"-か.える",
+"か.わる"
+],
+"meanings": [
+"interchange",
+"period",
+"change",
+"convert",
+"replace",
+"renew"
+],
+"words": [
+{
+"word": "換える",
+"reading": "かえる",
+"meaning": "to exchange, to interchange, to substitute"
+},
+{
+"word": "交換",
+"reading": "こうかん",
+"meaning": "exchange, swap"
+}
+],
+"codepoint": "063db"
+},
+{
+"kanji": "散",
+"strokes": 12,
+"grade": 4,
+"on": [
+"サン"
+],
+"kun": [
+"ち.る",
+"ち.らす",
+"-ち.らす",
+"ち.らかす",
+"ち.らかる",
+"ち.らばる",
+"ばら",
+"ばら.ける"
+],
+"meanings": [
+"scatter",
+"disperse",
+"spend",
+"squander"
+],
+"words": [
+{
+"word": "散らす",
+"reading": "ちらす",
+"meaning": "to scatter, to disperse, to distribute"
+},
+{
+"word": "散る",
+"reading": "ちる",
+"meaning": "to fall, to scatter (e.g., blossoms)"
+}
+],
+"codepoint": "06563"
+},
+{
+"kanji": "敬",
+"strokes": 12,
+"grade": 6,
+"on": [
+"ケイ",
+"キョウ"
+],
+"kun": [
+"うやま.う"
+],
+"meanings": [
+"awe",
+"respect",
+"honor",
+"revere"
+],
+"words": [
+{
+"word": "敬意",
+"reading": "けいい",
+"meaning": "respect, honor"
+},
+{
+"word": "尊敬",
+"reading": "そんけい",
+"meaning": "respect, reverence, honor"
+}
+],
+"codepoint": "0656c"
+},
+{
+"kanji": "景",
+"strokes": 12,
+"grade": 4,
+"on": [
+"ケイ"
+],
+"kun": [],
+"meanings": [
+"scenery",
+"view"
+],
+"words": [
+{
+"word": "景気",
+"reading": "けいき",
+"meaning": "condition, state, business (condition)"
+},
+{
+"word": "光景",
+"reading": "こうけい",
+"meaning": "scene, spectacle"
+},
+{
+"word": "風景",
+"reading": "ふうけい",
+"meaning": "scenery"
+}
+],
+"codepoint": "0666f"
+},
+{
+"kanji": "替",
+"strokes": 12,
+"grade": 8,
+"on": [
+"タイ"
+],
+"kun": [
+"か.える",
+"か.え-",
+"か.わる"
+],
+"meanings": [
+"exchange",
+"spare",
+"substitute",
+"per-"
+],
+"words": [
+{
+"word": "替える",
+"reading": "かえる",
+"meaning": "to exchange, to interchange, to substitute"
+},
+{
+"word": "両替",
+"reading": "りょうがえ",
+"meaning": "change, money exchange"
+}
+],
+"codepoint": "066ff"
+},
+{
+"kanji": "最",
+"strokes": 12,
+"grade": 4,
+"on": [
+"サイ",
+"シュ"
+],
+"kun": [
+"もっと.も",
+"つま"
+],
+"meanings": [
+"utmost",
+"most",
+"extreme"
+],
+"words": [
+{
+"word": "最高",
+"reading": "さいこう",
+"meaning": "highest, supreme, the most"
+},
+{
+"word": "最終",
+"reading": "さいしゅう",
+"meaning": "last, closing"
+},
+{
+"word": "最中",
+"reading": "さいちゅう",
+"meaning": "in the middle of"
+},
+{
+"word": "最低",
+"reading": "さいてい",
+"meaning": "least, lowest, worst"
+}
+],
+"codepoint": "06700"
+},
+{
+"kanji": "期",
+"strokes": 12,
+"grade": 3,
+"on": [
+"キ",
+"ゴ"
+],
+"kun": [],
+"meanings": [
+"period",
+"time",
+"date",
+"term"
+],
+"words": [
+{
+"word": "時期",
+"reading": "じき",
+"meaning": "time, season, period"
+},
+{
+"word": "延期",
+"reading": "えんき",
+"meaning": "postponement, adjournment"
+},
+{
+"word": "学期",
+"reading": "がっき",
+"meaning": "term (school)"
+},
+{
+"word": "期間",
+"reading": "きかん",
+"meaning": "period, term"
+}
+],
+"codepoint": "0671f"
+},
+{
+"kanji": "検",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ケン"
+],
+"kun": [
+"しら.べる"
+],
+"meanings": [
+"examination",
+"investigate"
+],
+"words": [
+{
+"word": "検査",
+"reading": "けんさ",
+"meaning": "inspection, examination"
+},
+{
+"word": "検討",
+"reading": "けんとう",
+"meaning": "consideration, examination, investigation"
+}
+],
+"codepoint": "0691c"
+},
+{
+"kanji": "極",
+"strokes": 12,
+"grade": 4,
+"on": [
+"キョク",
+"ゴク"
+],
+"kun": [
+"きわ.める",
+"きわ.まる",
+"きわ.まり",
+"きわ.み",
+"き.める",
+"-ぎ.め",
+"き.まる"
+],
+"meanings": [
+"extreme",
+"pole",
+"extremely",
+"very",
+"highly",
+"most",
+"end",
+"settlement",
+"conclusion",
+"highest rank"
+],
+"words": [
+{
+"word": "積極的",
+"reading": "せっきょくてき",
+"meaning": "positive, active, proactive"
+},
+{
+"word": "極",
+"reading": "ごく",
+"meaning": "quite, very"
+}
+],
+"codepoint": "06975"
+},
+{
+"kanji": "減",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ゲン"
+],
+"kun": [
+"へ.る",
+"へ.らす"
+],
+"meanings": [
+"dwindle",
+"decrease",
+"reduce",
+"decline",
+"curtail",
+"get hungry"
+],
+"words": [
+{
+"word": "加減",
+"reading": "かげん",
+"meaning": "adjustment; addition and subtraction"
+},
+{
+"word": "減少",
+"reading": "げんしょう",
+"meaning": "decrease, reduction, decline"
+},
+{
+"word": "減らす",
+"reading": "へらす",
+"meaning": "to decrease, to diminish"
+},
+{
+"word": "減る",
+"reading": "へる",
+"meaning": "to decrease (in size or number), to diminish"
+}
+],
+"codepoint": "06e1b"
+},
+{
+"kanji": "温",
+"strokes": 12,
+"grade": 3,
+"on": [
+"オン"
+],
+"kun": [
+"あたた.か",
+"あたた.かい",
+"あたた.まる",
+"あたた.める",
+"ぬく"
+],
+"meanings": [
+"warm"
+],
+"words": [
+{
+"word": "温かい",
+"reading": "あたたかい",
+"meaning": "warm"
+},
+{
+"word": "温まる",
+"reading": "あたたまる",
+"meaning": "to warm oneself, to get warm"
+},
+{
+"word": "温める",
+"reading": "あたためる",
+"meaning": "to warm, to heat"
+},
+{
+"word": "温暖",
+"reading": "おんだん",
+"meaning": "warmth"
+}
+],
+"codepoint": "06e29"
+},
+{
+"kanji": "測",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ソク"
+],
+"kun": [
+"はか.る"
+],
+"meanings": [
+"fathom",
+"plan",
+"scheme",
+"measure"
+],
+"words": [
+{
+"word": "予測",
+"reading": "よそく",
+"meaning": "prediction, estimation"
+},
+{
+"word": "測る",
+"reading": "はかる",
+"meaning": "to measure, to weigh, to survey"
+}
+],
+"codepoint": "06e2c"
+},
+{
+"kanji": "湿",
+"strokes": 12,
+"grade": 8,
+"on": [
+"シツ",
+"シュウ"
+],
+"kun": [
+"しめ.る",
+"しめ.す",
+"うるお.う",
+"うるお.す"
+],
+"meanings": [
+"damp",
+"wet",
+"moist"
+],
+"words": [
+{
+"word": "湿気",
+"reading": "しっけ",
+"meaning": "moisture, humidity, dampness"
+},
+{
+"word": "湿度",
+"reading": "しつど",
+"meaning": "humidity"
+},
+{
+"word": "湿る",
+"reading": "しめる",
+"meaning": "to be wet, to be damp"
+}
+],
+"codepoint": "06e7f"
+},
+{
+"kanji": "満",
+"strokes": 12,
+"grade": 4,
+"on": [
+"マン",
+"バン"
+],
+"kun": [
+"み.ちる",
+"み.つ",
+"み.たす"
+],
+"meanings": [
+"full",
+"fullness",
+"enough",
+"satisfy"
+],
+"words": [
+{
+"word": "満足",
+"reading": "まんぞく",
+"meaning": "satisfaction"
+},
+{
+"word": "満ちる",
+"reading": "みちる",
+"meaning": "to be full, to mature"
+},
+{
+"word": "不満",
+"reading": "ふまん",
+"meaning": "dissatisfaction, discontent, complaints"
+}
+],
+"codepoint": "06e80"
+},
+{
+"kanji": "無",
+"strokes": 12,
+"grade": 4,
+"on": [
+"ム",
+"ブ"
+],
+"kun": [
+"な.い"
+],
+"meanings": [
+"nothingness",
+"none",
+"ain't",
+"nothing",
+"nil",
+"not"
+],
+"words": [
+{
+"word": "有無",
+"reading": "うむ",
+"meaning": "yes or no, presence or absence"
+},
+{
+"word": "無",
+"reading": "む",
+"meaning": "nothing, naught, zero"
+},
+{
+"word": "無視",
+"reading": "むし",
+"meaning": "disregard, ignore"
+},
+{
+"word": "無駄",
+"reading": "むだ",
+"meaning": "futility, uselessness"
+}
+],
+"codepoint": "07121"
+},
+{
+"kanji": "然",
+"strokes": 12,
+"grade": 4,
+"on": [
+"ゼン",
+"ネン"
+],
+"kun": [
+"しか",
+"しか.り",
+"しか.し",
+"さ"
+],
+"meanings": [
+"sort of thing",
+"so",
+"if so",
+"in that case",
+"well"
+],
+"words": [
+{
+"word": "自然",
+"reading": "しぜん",
+"meaning": "nature, spontaneous"
+},
+{
+"word": "偶然",
+"reading": "ぐうぜん",
+"meaning": "(by) chance, unexpectedly"
+},
+{
+"word": "依然",
+"reading": "いぜん",
+"meaning": "still, as yet"
+},
+{
+"word": "天然",
+"reading": "てんねん",
+"meaning": "nature, spontaneity"
+}
+],
+"codepoint": "07136"
+},
+{
+"kanji": "痛",
+"strokes": 12,
+"grade": 6,
+"on": [
+"ツウ"
+],
+"kun": [
+"いた.い",
+"いた.む",
+"いた.ましい",
+"いた.める"
+],
+"meanings": [
+"pain",
+"hurt",
+"damage",
+"bruise"
+],
+"words": [
+{
+"word": "頭痛",
+"reading": "ずつう",
+"meaning": "headache"
+},
+{
+"word": "痛み",
+"reading": "いたみ",
+"meaning": "pain, ache, sore"
+},
+{
+"word": "苦痛",
+"reading": "くつう",
+"meaning": "pain, agony"
+}
+],
+"codepoint": "075db"
+},
+{
+"kanji": "硬",
+"strokes": 12,
+"grade": 8,
+"on": [
+"コウ"
+],
+"kun": [
+"かた.い"
+],
+"meanings": [
+"stiff",
+"hard"
+],
+"words": [
+{
+"word": "硬い",
+"reading": "かたい",
+"meaning": "hard, firm, solid"
+},
+{
+"word": "硬貨",
+"reading": "こうか",
+"meaning": "coin"
+}
+],
+"codepoint": "0786c"
+},
+{
+"kanji": "程",
+"strokes": 12,
+"grade": 5,
+"on": [
+"テイ"
+],
+"kun": [
+"ほど",
+"-ほど"
+],
+"meanings": [
+"extent",
+"degree",
+"law",
+"formula",
+"distance",
+"limits",
+"amount"
+],
+"words": [
+{
+"word": "過程",
+"reading": "かてい",
+"meaning": "process"
+},
+{
+"word": "課程",
+"reading": "かてい",
+"meaning": "course, curriculum"
+},
+{
+"word": "程度",
+"reading": "ていど",
+"meaning": "degree, amount, level"
+}
+],
+"codepoint": "07a0b"
+},
+{
+"kanji": "税",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ゼイ"
+],
+"kun": [],
+"meanings": [
+"tax",
+"duty"
+],
+"words": [
+{
+"word": "税",
+"reading": "ぜい",
+"meaning": "tax"
+},
+{
+"word": "税金",
+"reading": "ぜいきん",
+"meaning": "tax, duty"
+}
+],
+"codepoint": "07a0e"
+},
+{
+"kanji": "童",
+"strokes": 12,
+"grade": 3,
+"on": [
+"ドウ"
+],
+"kun": [
+"わらべ"
+],
+"meanings": [
+"juvenile",
+"child"
+],
+"words": [
+{
+"word": "児童",
+"reading": "じどう",
+"meaning": "children, juvenile"
+},
+{
+"word": "童謡",
+"reading": "どうよう",
+"meaning": "children's song, nursery rhyme"
+}
+],
+"codepoint": "07ae5"
+},
+{
+"kanji": "等",
+"strokes": 12,
+"grade": 3,
+"on": [
+"トウ"
+],
+"kun": [
+"ひと.しい",
+"など",
+"-ら"
+],
+"meanings": [
+"etc.",
+"and so forth",
+"class (first)",
+"quality",
+"equal",
+"similar"
+],
+"words": [
+{
+"word": "上等",
+"reading": "じょうとう",
+"meaning": "first class, very good"
+},
+{
+"word": "等しい",
+"reading": "ひとしい",
+"meaning": "equal"
+},
+{
+"word": "平等",
+"reading": "びょうどう",
+"meaning": "equality, impartiality, evenness"
+}
+],
+"codepoint": "07b49"
+},
+{
+"kanji": "結",
+"strokes": 12,
+"grade": 4,
+"on": [
+"ケツ",
+"ケチ"
+],
+"kun": [
+"むす.ぶ",
+"ゆ.う",
+"ゆ.わえる"
+],
+"meanings": [
+"tie",
+"bind",
+"contract",
+"join",
+"organize",
+"do up hair",
+"fasten"
+],
+"words": [
+{
+"word": "結果",
+"reading": "けっか",
+"meaning": "result, consequence"
+},
+{
+"word": "結局",
+"reading": "けっきょく",
+"meaning": "after all, eventually"
+},
+{
+"word": "結論",
+"reading": "けつろん",
+"meaning": "conclusion"
+},
+{
+"word": "結ぶ",
+"reading": "むすぶ",
+"meaning": "to tie, to bind, to link"
+}
+],
+"codepoint": "07d50"
+},
+{
+"kanji": "給",
+"strokes": 12,
+"grade": 4,
+"on": [
+"キュウ"
+],
+"kun": [
+"たま.う",
+"たも.う",
+"-たま.え"
+],
+"meanings": [
+"salary",
+"wage",
+"gift",
+"allow",
+"grant",
+"bestow on"
+],
+"words": [
+{
+"word": "支給",
+"reading": "しきゅう",
+"meaning": "payment, allowance"
+},
+{
+"word": "給料",
+"reading": "きゅうりょう",
+"meaning": "salary, wages"
+},
+{
+"word": "供給",
+"reading": "きょうきゅう",
+"meaning": "supply, provision"
+}
+],
+"codepoint": "07d66"
+},
+{
+"kanji": "絶",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ゼツ"
+],
+"kun": [
+"た.える",
+"た.やす",
+"た.つ"
+],
+"meanings": [
+"discontinue",
+"sever",
+"cut off",
+"abstain",
+"interrupt",
+"suppress",
+"be beyond",
+"without match",
+"peerless",
+"unparalleled"
+],
+"words": [
+{
+"word": "絶対",
+"reading": "ぜったい",
+"meaning": "definitely, without fail, absoluteness"
+},
+{
+"word": "絶滅",
+"reading": "ぜつめつ",
+"meaning": "destruction, extinction"
+}
+],
+"codepoint": "07d76"
+},
+{
+"kanji": "装",
+"strokes": 12,
+"grade": 6,
+"on": [
+"ソウ",
+"ショウ"
+],
+"kun": [
+"よそお.う",
+"よそお.い"
+],
+"meanings": [
+"attire",
+"dress",
+"pretend",
+"disguise",
+"profess"
+],
+"words": [
+{
+"word": "装置",
+"reading": "そうち",
+"meaning": "equipment, installation, apparatus"
+},
+{
+"word": "服装",
+"reading": "ふくそう",
+"meaning": "clothes, attire"
+},
+{
+"word": "包装",
+"reading": "ほうそう",
+"meaning": "packing, wrapping"
+}
+],
+"codepoint": "088c5"
+},
+{
+"kanji": "補",
+"strokes": 12,
+"grade": 6,
+"on": [
+"ホ"
+],
+"kun": [
+"おぎな.う"
+],
+"meanings": [
+"supplement",
+"supply",
+"make good",
+"offset",
+"compensate",
+"assistant",
+"learner"
+],
+"words": [
+{
+"word": "候補",
+"reading": "こうほ",
+"meaning": "candidacy"
+},
+{
+"word": "補償",
+"reading": "ほしょう",
+"meaning": "compensation, reparation"
+}
+],
+"codepoint": "088dc"
+},
+{
+"kanji": "覚",
+"strokes": 12,
+"grade": 4,
+"on": [
+"カク"
+],
+"kun": [
+"おぼ.える",
+"さ.ます",
+"さ.める",
+"さと.る"
+],
+"meanings": [
+"memorize",
+"learn",
+"remember",
+"awake",
+"sober up"
+],
+"words": [
+{
+"word": "覚ます",
+"reading": "さます",
+"meaning": "to awaken"
+},
+{
+"word": "覚める",
+"reading": "さめる",
+"meaning": "to wake, to wake up"
+},
+{
+"word": "覚悟",
+"reading": "かくご",
+"meaning": "resolution, resignation, readiness"
+},
+{
+"word": "感覚",
+"reading": "かんかく",
+"meaning": "sense, sensation"
+}
+],
+"codepoint": "0899a"
+},
+{
+"kanji": "評",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ヒョウ"
+],
+"kun": [],
+"meanings": [
+"evaluate",
+"criticism",
+"comment"
+],
+"words": [
+{
+"word": "批評",
+"reading": "ひひょう",
+"meaning": "criticism, review, commentary"
+},
+{
+"word": "評価",
+"reading": "ひょうか",
+"meaning": "assessment, evaluation"
+},
+{
+"word": "評判",
+"reading": "ひょうばん",
+"meaning": "fame, reputation"
+}
+],
+"codepoint": "08a55"
+},
+{
+"kanji": "詞",
+"strokes": 12,
+"grade": 6,
+"on": [
+"シ"
+],
+"kun": [
+"ことば"
+],
+"meanings": [
+"part of speech",
+"words",
+"poetry"
+],
+"words": [
+{
+"word": "名詞",
+"reading": "めいし",
+"meaning": "noun"
+},
+{
+"word": "動詞",
+"reading": "どうし",
+"meaning": "verb"
+},
+{
+"word": "助詞",
+"reading": "じょし",
+"meaning": "(gram) particle(s), postposition"
+}
+],
+"codepoint": "08a5e"
+},
+{
+"kanji": "象",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ショウ",
+"ゾウ"
+],
+"kun": [
+"かたど.る"
+],
+"meanings": [
+"elephant",
+"pattern after",
+"imitate",
+"image",
+"shape",
+"sign (of the times)"
+],
+"words": [
+{
+"word": "印象",
+"reading": "いんしょう",
+"meaning": "impression"
+},
+{
+"word": "現象",
+"reading": "げんしょう",
+"meaning": "phenomenon"
+},
+{
+"word": "象",
+"reading": "ぞう",
+"meaning": "elephant"
+},
+{
+"word": "対象",
+"reading": "たいしょう",
+"meaning": "target; object (of worship, study, etc.); subject (i.e., of taxation)"
+}
+],
+"codepoint": "08c61"
+},
+{
+"kanji": "費",
+"strokes": 12,
+"grade": 5,
+"on": [
+"ヒ"
+],
+"kun": [
+"つい.やす",
+"つい.える"
+],
+"meanings": [
+"expense",
+"cost",
+"spend",
+"consume",
+"waste"
+],
+"words": [
+{
+"word": "消費",
+"reading": "しょうひ",
+"meaning": "consumption, expenditure"
+},
+{
+"word": "費用",
+"reading": "ひよう",
+"meaning": "cost, expense"
+}
+],
+"codepoint": "08cbb"
+},
+{
+"kanji": "超",
+"strokes": 12,
+"grade": 8,
+"on": [
+"チョウ"
+],
+"kun": [
+"こ.える",
+"こ.す"
+],
+"meanings": [
+"transcend",
+"super-",
+"ultra-"
+],
+"words": [
+{
+"word": "超える",
+"reading": "こえる",
+"meaning": "to exceed, to cross over, to cross"
+},
+{
+"word": "超す",
+"reading": "こす",
+"meaning": "to cross, to pass, to tide over"
+}
+],
+"codepoint": "08d85"
+},
+{
+"kanji": "越",
+"strokes": 12,
+"grade": 8,
+"on": [
+"エツ",
+"オツ"
+],
+"kun": [
+"こ.す",
+"-こ.す",
+"-ご.し",
+"こ.える",
+"-ご.え"
+],
+"meanings": [
+"surpass",
+"cross over",
+"move to",
+"exceed",
+"Vietnam"
+],
+"words": [
+{
+"word": "越える",
+"reading": "こえる",
+"meaning": "to exceed, to cross over, to cross"
+},
+{
+"word": "越す",
+"reading": "こす",
+"meaning": "to go over (e.g., with audience)"
+},
+{
+"word": "引越し",
+"reading": "ひっこし",
+"meaning": "moving, changing residence"
+}
+],
+"codepoint": "08d8a"
+},
+{
+"kanji": "遅",
+"strokes": 12,
+"grade": 8,
+"on": [
+"チ"
+],
+"kun": [
+"おく.れる",
+"おく.らす",
+"おそ.い"
+],
+"meanings": [
+"slow",
+"late",
+"back",
+"later"
+],
+"words": [
+{
+"word": "遅れ",
+"reading": "おくれ",
+"meaning": "delay, lag"
+},
+{
+"word": "遅刻",
+"reading": "ちこく",
+"meaning": "lateness, late coming"
+}
+],
+"codepoint": "09045"
+},
+{
+"kanji": "過",
+"strokes": 12,
+"grade": 5,
+"on": [
+"カ"
+],
+"kun": [
+"す.ぎる",
+"す.ごす",
+"あやま.ち",
+"あやま.つ",
+"よぎ.る",
+"よ.ぎる"
+],
+"meanings": [
+"overdo",
+"exceed",
+"go beyond",
+"error"
+],
+"words": [
+{
+"word": "過ごす",
+"reading": "すごす",
+"meaning": "to pass, to spend (time)"
+},
+{
+"word": "過去",
+"reading": "かこ",
+"meaning": "past"
+},
+{
+"word": "過程",
+"reading": "かてい",
+"meaning": "process"
+},
+{
+"word": "通過",
+"reading": "つうか",
+"meaning": "passage through, passing"
+}
+],
+"codepoint": "0904e"
+},
+{
+"kanji": "達",
+"strokes": 12,
+"grade": 4,
+"on": [
+"タツ",
+"ダ"
+],
+"kun": [
+"-たち"
+],
+"meanings": [
+"accomplished",
+"reach",
+"arrive",
+"attain"
+],
+"words": [
+{
+"word": "上達",
+"reading": "じょうたつ",
+"meaning": "improvement, advance"
+},
+{
+"word": "達する",
+"reading": "たっする",
+"meaning": "to reach, to get to"
+},
+{
+"word": "配達",
+"reading": "はいたつ",
+"meaning": "delivery, distribution"
+},
+{
+"word": "発達",
+"reading": "はったつ",
+"meaning": "development, growth"
+}
+],
+"codepoint": "09054"
+},
+{
+"kanji": "量",
+"strokes": 12,
+"grade": 4,
+"on": [
+"リョウ"
+],
+"kun": [
+"はか.る"
+],
+"meanings": [
+"quantity",
+"measure",
+"weight",
+"amount",
+"consider",
+"estimate",
+"surmise"
+],
+"words": [
+{
+"word": "量",
+"reading": "りょう",
+"meaning": "quantity, amount"
+},
+{
+"word": "量る",
+"reading": "はかる",
+"meaning": "to measure, to weigh, to survey"
+}
+],
+"codepoint": "091cf"
+},
+{
+"kanji": "陽",
+"strokes": 12,
+"grade": 3,
+"on": [
+"ヨウ"
+],
+"kun": [
+"ひ"
+],
+"meanings": [
+"sunshine",
+"yang principle",
+"positive",
+"male",
+"heaven",
+"daytime"
+],
+"words": [
+{
+"word": "陽気",
+"reading": "ようき",
+"meaning": "season, weather, cheerfulness"
+},
+{
+"word": "太陽",
+"reading": "たいよう",
+"meaning": "sun"
+}
+],
+"codepoint": "0967d"
+},
+{
+"kanji": "順",
+"strokes": 12,
+"grade": 4,
+"on": [
+"ジュン"
+],
+"kun": [],
+"meanings": [
+"obey",
+"order",
+"turn",
+"right",
+"docility",
+"occasion"
+],
+"words": [
+{
+"word": "順",
+"reading": "じゅん",
+"meaning": "order, turn"
+},
+{
+"word": "順調",
+"reading": "じゅんちょう",
+"meaning": "doing well"
+},
+{
+"word": "順番",
+"reading": "じゅんばん",
+"meaning": "turn (in line), order of things"
+}
+],
+"codepoint": "09806"
+},
+{
+"kanji": "想",
+"strokes": 13,
+"grade": 3,
+"on": [
+"ソウ",
+"ソ"
+],
+"kun": [
+"おも.う"
+],
+"meanings": [
+"idea",
+"thought",
+"conception",
+"think"
+],
+"words": [
+{
+"word": "思想",
+"reading": "しそう",
+"meaning": "thought, idea"
+},
+{
+"word": "感想",
+"reading": "かんそう",
+"meaning": "(one's) impressions, (one's) thoughts"
+},
+{
+"word": "理想",
+"reading": "りそう",
+"meaning": "ideal"
+},
+{
+"word": "連想",
+"reading": "れんそう",
+"meaning": "association (of ideas), suggestion"
+}
+],
+"codepoint": "060f3"
+},
+{
+"kanji": "愛",
+"strokes": 13,
+"grade": 4,
+"on": [
+"アイ"
+],
+"kun": [
+"いと.しい",
+"かな.しい",
+"め.でる",
+"お.しむ",
+"まな"
+],
+"meanings": [
+"love",
+"affection",
+"favourite"
+],
+"words": [
+{
+"word": "愛",
+"reading": "あい",
+"meaning": "love"
+},
+{
+"word": "愛情",
+"reading": "あいじょう",
+"meaning": "love, affection"
+},
+{
+"word": "愛する",
+"reading": "あいする",
+"meaning": "to love"
+},
+{
+"word": "可愛そう",
+"reading": "かわいそう",
+"meaning": "poor, pitiable, pathetic"
+}
+],
+"codepoint": "0611b"
+},
+{
+"kanji": "感",
+"strokes": 13,
+"grade": 3,
+"on": [
+"カン"
+],
+"kun": [],
+"meanings": [
+"emotion",
+"feeling",
+"sensation"
+],
+"words": [
+{
+"word": "感覚",
+"reading": "かんかく",
+"meaning": "sense, sensation"
+},
+{
+"word": "感じ",
+"reading": "かんじ",
+"meaning": "feeling, sense, impression"
+},
+{
+"word": "感謝",
+"reading": "かんしゃ",
+"meaning": "thanks, gratitude"
+},
+{
+"word": "感情",
+"reading": "かんじょう",
+"meaning": "emotion(s), feeling(s), sentiment"
+}
+],
+"codepoint": "0611f"
+},
+{
+"kanji": "戦",
+"strokes": 13,
+"grade": 4,
+"on": [
+"セン"
+],
+"kun": [
+"いくさ",
+"たたか.う",
+"おのの.く",
+"そよ.ぐ",
+"わなな.く"
+],
+"meanings": [
+"war",
+"battle",
+"match"
+],
+"words": [
+{
+"word": "大戦",
+"reading": "たいせん",
+"meaning": "great war, great battle"
+},
+{
+"word": "戦い",
+"reading": "たたかい",
+"meaning": "battle, fight"
+},
+{
+"word": "戦う",
+"reading": "たたかう",
+"meaning": "to fight, to compete, to battle"
+},
+{
+"word": "挑戦",
+"reading": "ちょうせん",
+"meaning": "challenge, defiance"
+}
+],
+"codepoint": "06226"
+},
+{
+"kanji": "損",
+"strokes": 13,
+"grade": 5,
+"on": [
+"ソン"
+],
+"kun": [
+"そこ.なう",
+"そこな.う",
+"-そこ.なう",
+"そこ.ねる",
+"-そこ.ねる"
+],
+"meanings": [
+"damage",
+"loss",
+"disadvantage",
+"hurt",
+"injure"
+],
+"words": [
+{
+"word": "損",
+"reading": "そん",
+"meaning": "loss, disadvantage"
+},
+{
+"word": "損害",
+"reading": "そんがい",
+"meaning": "damage, loss"
+}
+],
+"codepoint": "0640d"
+},
+{
+"kanji": "数",
+"strokes": 13,
+"grade": 2,
+"on": [
+"スウ",
+"ス",
+"サク",
+"ソク",
+"シュ"
+],
+"kun": [
+"かず",
+"かぞ.える",
+"しばしば",
+"せ.める",
+"わずらわ.しい"
+],
+"meanings": [
+"number",
+"strength",
+"fate",
+"law",
+"figures"
+],
+"words": [
+{
+"word": "数",
+"reading": "すう",
+"meaning": "number, figure"
+},
+{
+"word": "数字",
+"reading": "すうじ",
+"meaning": "numeral, figure"
+},
+{
+"word": "数",
+"reading": "かず",
+"meaning": "number, figure, amount"
+},
+{
+"word": "数える",
+"reading": "かぞえる",
+"meaning": "to count"
+}
+],
+"codepoint": "06570"
+},
+{
+"kanji": "暖",
+"strokes": 13,
+"grade": 6,
+"on": [
+"ダン",
+"ノン"
+],
+"kun": [
+"あたた.か",
+"あたた.かい",
+"あたた.まる",
+"あたた.める"
+],
+"meanings": [
+"warmth"
+],
+"words": [
+{
+"word": "暖まる",
+"reading": "あたたまる",
+"meaning": "to warm up"
+},
+{
+"word": "暖める",
+"reading": "あたためる",
+"meaning": "to warm (up to someone/something), to heat (up to someone/something)"
+},
+{
+"word": "温暖",
+"reading": "おんだん",
+"meaning": "warmth"
+}
+],
+"codepoint": "06696"
+},
+{
+"kanji": "溶",
+"strokes": 13,
+"grade": 8,
+"on": [
+"ヨウ"
+],
+"kun": [
+"と.ける",
+"と.かす",
+"と.く"
+],
+"meanings": [
+"melt",
+"dissolve",
+"thaw"
+],
+"words": [
+{
+"word": "溶く",
+"reading": "とく",
+"meaning": "to dissolve (paint)"
+},
+{
+"word": "溶ける",
+"reading": "とける",
+"meaning": "to melt, to thaw, to dissolve"
+}
+],
+"codepoint": "06eb6"
+},
+{
+"kanji": "煙",
+"strokes": 13,
+"grade": 8,
+"on": [
+"エン"
+],
+"kun": [
+"けむ.る",
+"けむり",
+"けむ.い"
+],
+"meanings": [
+"smoke"
+],
+"words": [
+{
+"word": "禁煙",
+"reading": "きんえん",
+"meaning": "No Smoking"
+},
+{
+"word": "煙",
+"reading": "けむり",
+"meaning": "smoke, fumes"
+}
+],
+"codepoint": "07159"
+},
+{
+"kanji": "照",
+"strokes": 13,
+"grade": 4,
+"on": [
+"ショウ"
+],
+"kun": [
+"て.る",
+"て.らす",
+"て.れる"
+],
+"meanings": [
+"illuminate",
+"shine",
+"compare",
+"bashful"
+],
+"words": [
+{
+"word": "対照",
+"reading": "たいしょう",
+"meaning": "contrast, antithesis, comparison"
+},
+{
+"word": "照明",
+"reading": "しょうめい",
+"meaning": "illumination"
+}
+],
+"codepoint": "07167"
+},
+{
+"kanji": "禁",
+"strokes": 13,
+"grade": 5,
+"on": [
+"キン"
+],
+"kun": [],
+"meanings": [
+"prohibition",
+"ban",
+"forbid"
+],
+"words": [
+{
+"word": "禁煙",
+"reading": "きんえん",
+"meaning": "No Smoking"
+},
+{
+"word": "禁止",
+"reading": "きんし",
+"meaning": "prohibition, ban"
+}
+],
+"codepoint": "07981"
+},
+{
+"kanji": "福",
+"strokes": 13,
+"grade": 3,
+"on": [
+"フク"
+],
+"kun": [],
+"meanings": [
+"blessing",
+"fortune",
+"luck",
+"wealth"
+],
+"words": [
+{
+"word": "幸福",
+"reading": "こうふく",
+"meaning": "happiness, blessedness"
+},
+{
+"word": "福",
+"reading": "ふく",
+"meaning": "good fortune"
+}
+],
+"codepoint": "0798f"
+},
+{
+"kanji": "節",
+"strokes": 13,
+"grade": 4,
+"on": [
+"セツ",
+"セチ"
+],
+"kun": [
+"ふし",
+"-ぶし",
+"のっと"
+],
+"meanings": [
+"node",
+"season",
+"period",
+"occasion",
+"verse",
+"clause",
+"stanza",
+"honor",
+"joint",
+"knuckle",
+"knob",
+"knot",
+"tune",
+"melody"
+],
+"words": [
+{
+"word": "節約",
+"reading": "せつやく",
+"meaning": "economizing, saving"
+},
+{
+"word": "節",
+"reading": "ふし",
+"meaning": "tune, tone, knob"
+},
+{
+"word": "節",
+"reading": "せつ",
+"meaning": "when, if; section; clause"
+}
+],
+"codepoint": "07bc0"
+},
+{
+"kanji": "続",
+"strokes": 13,
+"grade": 4,
+"on": [
+"ゾク",
+"ショク",
+"コウ",
+"キョウ"
+],
+"kun": [
+"つづ.く",
+"つづ.ける",
+"つぐ.ない"
+],
+"meanings": [
+"continue",
+"series",
+"sequel"
+],
+"words": [
+{
+"word": "連続",
+"reading": "れんぞく",
+"meaning": "consecutive, continuity, continuing"
+},
+{
+"word": "相続",
+"reading": "そうぞく",
+"meaning": "succession, inheritance"
+},
+{
+"word": "続き",
+"reading": "つづき",
+"meaning": "sequel, continuation"
+}
+],
+"codepoint": "07d9a"
+},
+{
+"kanji": "罪",
+"strokes": 13,
+"grade": 5,
+"on": [
+"ザイ"
+],
+"kun": [
+"つみ"
+],
+"meanings": [
+"guilt",
+"sin",
+"crime",
+"fault",
+"blame",
+"offense"
+],
+"words": [
+{
+"word": "罪",
+"reading": "つみ",
+"meaning": "crime, fault, indiscretion"
+},
+{
+"word": "犯罪",
+"reading": "はんざい",
+"meaning": "crime"
+}
+],
+"codepoint": "07f6a"
+},
+{
+"kanji": "置",
+"strokes": 13,
+"grade": 4,
+"on": [
+"チ"
+],
+"kun": [
+"お.く",
+"-お.き"
+],
+"meanings": [
+"placement",
+"put",
+"set",
+"deposit",
+"leave behind",
+"keep",
+"employ",
+"pawn"
+],
+"words": [
+{
+"word": "位置",
+"reading": "いち",
+"meaning": "place, position"
+},
+{
+"word": "装置",
+"reading": "そうち",
+"meaning": "equipment, installation, apparatus"
+}
+],
+"codepoint": "07f6e"
+},
+{
+"kanji": "蒸",
+"strokes": 13,
+"grade": 6,
+"on": [
+"ジョウ",
+"セイ"
+],
+"kun": [
+"む.す",
+"む.れる",
+"む.らす"
+],
+"meanings": [
+"steam",
+"heat",
+"sultry",
+"foment",
+"get musty"
+],
+"words": [
+{
+"word": "蒸し暑い",
+"reading": "むしあつい",
+"meaning": "humid, sultry"
+},
+{
+"word": "蒸す",
+"reading": "むす",
+"meaning": "to steam, to poultice, to be sultry"
+}
+],
+"codepoint": "084b8"
+},
+{
+"kanji": "解",
+"strokes": 13,
+"grade": 5,
+"on": [
+"カイ",
+"ゲ"
+],
+"kun": [
+"と.く",
+"と.かす",
+"と.ける",
+"ほど.く",
+"ほぐ.す",
+"わか.る",
+"さと.る"
+],
+"meanings": [
+"unravel",
+"notes",
+"key",
+"explanation",
+"understanding",
+"untie",
+"undo",
+"solve",
+"answer",
+"cancel",
+"absolve",
+"explain",
+"minute"
+],
+"words": [
+{
+"word": "解決",
+"reading": "かいけつ",
+"meaning": "settlement, solution, resolution"
+},
+{
+"word": "解釈",
+"reading": "かいしゃく",
+"meaning": "explanation, interpretation"
+},
+{
+"word": "見解",
+"reading": "けんかい",
+"meaning": "opinion, point of view"
+},
+{
+"word": "誤解",
+"reading": "ごかい",
+"meaning": "misunderstanding"
+}
+],
+"codepoint": "089e3"
+},
+{
+"kanji": "豊",
+"strokes": 13,
+"grade": 5,
+"on": [
+"ホウ",
+"ブ"
+],
+"kun": [
+"ゆた.か",
+"とよ"
+],
+"meanings": [
+"bountiful",
+"excellent",
+"rich"
+],
+"words": [
+{
+"word": "豊か",
+"reading": "ゆたか",
+"meaning": "abundant, wealthy, plentiful, rich"
+},
+{
+"word": "豊富",
+"reading": "ほうふ",
+"meaning": "abundance, plenty"
+}
+],
+"codepoint": "08c4a"
+},
+{
+"kanji": "資",
+"strokes": 13,
+"grade": 5,
+"on": [
+"シ"
+],
+"kun": [],
+"meanings": [
+"assets",
+"resources",
+"capital",
+"funds",
+"data",
+"be conducive to",
+"contribute to"
+],
+"words": [
+{
+"word": "資源",
+"reading": "しげん",
+"meaning": "resources"
+},
+{
+"word": "資本",
+"reading": "しほん",
+"meaning": "funds, capital"
+},
+{
+"word": "資格",
+"reading": "しかく",
+"meaning": "qualifications, requirements, capabilities"
+}
+],
+"codepoint": "08cc7"
+},
+{
+"kanji": "辞",
+"strokes": 13,
+"grade": 4,
+"on": [
+"ジ"
+],
+"kun": [
+"や.める",
+"いな.む"
+],
+"meanings": [
+"resign",
+"word",
+"term",
+"expression"
+],
+"words": [
+{
+"word": "お辞儀",
+"reading": "おじぎ",
+"meaning": "bow"
+},
+{
+"word": "辞める",
+"reading": "やめる",
+"meaning": "to retire"
+},
+{
+"word": "辞退",
+"reading": "じたい",
+"meaning": "refusal"
+}
+],
+"codepoint": "08f9e"
+},
+{
+"kanji": "農",
+"strokes": 13,
+"grade": 3,
+"on": [
+"ノウ"
+],
+"kun": [],
+"meanings": [
+"agriculture",
+"farmers"
+],
+"words": [
+{
+"word": "農家",
+"reading": "のうか",
+"meaning": "farmer, farm family"
+},
+{
+"word": "農業",
+"reading": "のうぎょう",
+"meaning": "agriculture"
+},
+{
+"word": "農民",
+"reading": "のうみん",
+"meaning": "farmers, peasants"
+}
+],
+"codepoint": "08fb2"
+},
+{
+"kanji": "違",
+"strokes": 13,
+"grade": 8,
+"on": [
+"イ"
+],
+"kun": [
+"ちが.う",
+"ちが.い",
+"ちが.える",
+"-ちが.える",
+"たが.う",
+"たが.える"
+],
+"meanings": [
+"difference",
+"differ"
+],
+"words": [
+{
+"word": "すれ違う",
+"reading": "すれちがう",
+"meaning": "to pass by one another"
+},
+{
+"word": "違反",
+"reading": "いはん",
+"meaning": "violation (of law), infringement"
+},
+{
+"word": "違い",
+"reading": "ちがい",
+"meaning": "difference, discrepancy"
+},
+{
+"word": "違いない",
+"reading": "ちがいない",
+"meaning": "(phrase) sure, no mistaking it, for certain"
+}
+],
+"codepoint": "09055"
+},
+{
+"kanji": "鉄",
+"strokes": 13,
+"grade": 3,
+"on": [
+"テツ"
+],
+"kun": [
+"くろがね"
+],
+"meanings": [
+"iron"
+],
+"words": [
+{
+"word": "鉄",
+"reading": "てつ",
+"meaning": "iron"
+},
+{
+"word": "鉄道",
+"reading": "てつどう",
+"meaning": "railway; railroad"
+}
+],
+"codepoint": "09244"
+},
+{
+"kanji": "預",
+"strokes": 13,
+"grade": 6,
+"on": [
+"ヨ"
+],
+"kun": [
+"あず.ける",
+"あず.かる"
+],
+"meanings": [
+"deposit",
+"custody",
+"leave with",
+"entrust to"
+],
+"words": [
+{
+"word": "預かる",
+"reading": "あずかる",
+"meaning": "to keep (something) for (someone)"
+},
+{
+"word": "預ける",
+"reading": "あずける",
+"meaning": "to give into custody, to deposit"
+}
+],
+"codepoint": "09810"
+},
+{
+"kanji": "像",
+"strokes": 14,
+"grade": 5,
+"on": [
+"ゾウ"
+],
+"kun": [],
+"meanings": [
+"statue",
+"picture",
+"image",
+"figure",
+"portrait"
+],
+"words": [
+{
+"word": "想像",
+"reading": "そうぞう",
+"meaning": "imagination, guess"
+},
+{
+"word": "像",
+"reading": "ぞう",
+"meaning": "statue, image"
+}
+],
+"codepoint": "050cf"
+},
+{
+"kanji": "境",
+"strokes": 14,
+"grade": 5,
+"on": [
+"キョウ",
+"ケイ"
+],
+"kun": [
+"さかい"
+],
+"meanings": [
+"boundary",
+"border",
+"region"
+],
+"words": [
+{
+"word": "環境",
+"reading": "かんきょう",
+"meaning": "environment, circumstance"
+},
+{
+"word": "国境",
+"reading": "こっきょう",
+"meaning": "national or state border"
+},
+{
+"word": "境",
+"reading": "さかい",
+"meaning": "border, boundary, mental state"
+}
+],
+"codepoint": "05883"
+},
+{
+"kanji": "増",
+"strokes": 14,
+"grade": 5,
+"on": [
+"ゾウ"
+],
+"kun": [
+"ま.す",
+"ま.し",
+"ふ.える",
+"ふ.やす"
+],
+"meanings": [
+"increase",
+"add",
+"augment",
+"gain",
+"promote"
+],
+"words": [
+{
+"word": "増加",
+"reading": "ぞうか",
+"meaning": "increase, addition"
+},
+{
+"word": "増やす",
+"reading": "ふやす",
+"meaning": "to increase (v.t.), to add to"
+},
+{
+"word": "増す",
+"reading": "ます",
+"meaning": "to increase, to gain"
+}
+],
+"codepoint": "05897"
+},
+{
+"kanji": "察",
+"strokes": 14,
+"grade": 4,
+"on": [
+"サツ"
+],
+"kun": [],
+"meanings": [
+"guess",
+"presume",
+"surmise",
+"judge",
+"understand"
+],
+"words": [
+{
+"word": "診察",
+"reading": "しんさつ",
+"meaning": "medical examination (of a patient)"
+},
+{
+"word": "観察",
+"reading": "かんさつ",
+"meaning": "observation, survey"
+}
+],
+"codepoint": "05bdf"
+},
+{
+"kanji": "慣",
+"strokes": 14,
+"grade": 5,
+"on": [
+"カン"
+],
+"kun": [
+"な.れる",
+"な.らす"
+],
+"meanings": [
+"accustomed",
+"get used to",
+"become experienced"
+],
+"words": [
+{
+"word": "慣行",
+"reading": "かんこう",
+"meaning": "customary practice, habit, traditional event"
+},
+{
+"word": "慣らす",
+"reading": "ならす",
+"meaning": "to accustom"
+}
+],
+"codepoint": "06163"
+},
+{
+"kanji": "暮",
+"strokes": 14,
+"grade": 6,
+"on": [
+"ボ"
+],
+"kun": [
+"く.れる",
+"く.らす"
+],
+"meanings": [
+"evening",
+"twilight",
+"season's end",
+"livelihood",
+"make a living",
+"spend time"
+],
+"words": [
+{
+"word": "暮らし",
+"reading": "くらし",
+"meaning": "living; life style"
+},
+{
+"word": "暮らす",
+"reading": "くらす",
+"meaning": "to live, to get along"
+},
+{
+"word": "暮れ",
+"reading": "くれ",
+"meaning": "year end,"
+}
+],
+"codepoint": "066ae"
+},
+{
+"kanji": "構",
+"strokes": 14,
+"grade": 5,
+"on": [
+"コウ"
+],
+"kun": [
+"かま.える",
+"かま.う"
+],
+"meanings": [
+"posture",
+"stance",
+"appearance",
+"build",
+"set up"
+],
+"words": [
+{
+"word": "構成",
+"reading": "こうせい",
+"meaning": "organization, composition"
+},
+{
+"word": "機構",
+"reading": "きこう",
+"meaning": "mechanism, organization"
+}
+],
+"codepoint": "069cb"
+},
+{
+"kanji": "様",
+"strokes": 14,
+"grade": 3,
+"on": [
+"ヨウ",
+"ショウ"
+],
+"kun": [
+"さま",
+"さん"
+],
+"meanings": [
+"Esq.",
+"way",
+"manner",
+"situation",
+"polite suffix"
+],
+"words": [
+{
+"word": "様々",
+"reading": "さまざま",
+"meaning": "varied, various"
+},
+{
+"word": "王様",
+"reading": "おうさま",
+"meaning": "king"
+},
+{
+"word": "模様",
+"reading": "もよう",
+"meaning": "pattern, figure, design"
+},
+{
+"word": "様子",
+"reading": "ようす",
+"meaning": "aspect, state, appearance"
+}
+],
+"codepoint": "069d8"
+},
+{
+"kanji": "演",
+"strokes": 14,
+"grade": 5,
+"on": [
+"エン"
+],
+"kun": [],
+"meanings": [
+"performance",
+"act",
+"play",
+"render",
+"stage"
+],
+"words": [
+{
+"word": "演技",
+"reading": "えんぎ",
+"meaning": "acting, performance"
+},
+{
+"word": "演説",
+"reading": "えんぜつ",
+"meaning": "speech, address"
+},
+{
+"word": "演奏",
+"reading": "えんそう",
+"meaning": "musical performance"
+},
+{
+"word": "講演",
+"reading": "こうえん",
+"meaning": "lecture, talk"
+}
+],
+"codepoint": "06f14"
+},
+{
+"kanji": "疑",
+"strokes": 14,
+"grade": 6,
+"on": [
+"ギ"
+],
+"kun": [
+"うたが.う"
+],
+"meanings": [
+"doubt",
+"distrust",
+"be suspicious",
+"question"
+],
+"words": [
+{
+"word": "疑う",
+"reading": "うたがう",
+"meaning": "to doubt, to distrust"
+},
+{
+"word": "疑問",
+"reading": "ぎもん",
+"meaning": "question, problem, doubt"
+}
+],
+"codepoint": "07591"
+},
+{
+"kanji": "種",
+"strokes": 14,
+"grade": 4,
+"on": [
+"シュ"
+],
+"kun": [
+"たね",
+"-ぐさ"
+],
+"meanings": [
+"species",
+"kind",
+"class",
+"variety",
+"seed"
+],
+"words": [
+{
+"word": "種類",
+"reading": "しゅるい",
+"meaning": "variety, kind"
+},
+{
+"word": "人種",
+"reading": "じんしゅ",
+"meaning": "race (of people)"
+},
+{
+"word": "一種",
+"reading": "いっしゅ",
+"meaning": "a species, a kind, a variety"
+},
+{
+"word": "種",
+"reading": "たね",
+"meaning": "seed; material; cause"
+}
+],
+"codepoint": "07a2e"
+},
+{
+"kanji": "算",
+"strokes": 14,
+"grade": 2,
+"on": [
+"サン"
+],
+"kun": [
+"そろ"
+],
+"meanings": [
+"calculate",
+"divining",
+"number",
+"abacus",
+"probability"
+],
+"words": [
+{
+"word": "計算",
+"reading": "けいさん",
+"meaning": "calculation, reckoning"
+},
+{
+"word": "予算",
+"reading": "よさん",
+"meaning": "estimate, budget"
+},
+{
+"word": "精算",
+"reading": "せいさん",
+"meaning": "exact calculation, adjustment"
+}
+],
+"codepoint": "07b97"
+},
+{
+"kanji": "管",
+"strokes": 14,
+"grade": 4,
+"on": [
+"カン"
+],
+"kun": [
+"くだ"
+],
+"meanings": [
+"pipe",
+"tube",
+"wind instrument",
+"drunken talk",
+"control",
+"jurisdiction"
+],
+"words": [
+{
+"word": "管理",
+"reading": "かんり",
+"meaning": "control, management (e.g., of a business)"
+},
+{
+"word": "管",
+"reading": "くだ",
+"meaning": "pipe, tube"
+},
+{
+"word": "管",
+"reading": "かん",
+"meaning": "pipe, tube"
+},
+{
+"word": "血管",
+"reading": "けっかん",
+"meaning": "blood vessel"
+}
+],
+"codepoint": "07ba1"
+},
+{
+"kanji": "精",
+"strokes": 14,
+"grade": 5,
+"on": [
+"セイ",
+"ショウ"
+],
+"kun": [
+"しら.げる",
+"くわ.しい"
+],
+"meanings": [
+"refined",
+"ghost",
+"fairy",
+"energy",
+"vitality",
+"semen",
+"excellence",
+"purity",
+"skill"
+],
+"words": [
+{
+"word": "精神",
+"reading": "せいしん",
+"meaning": "mind, soul, spirit"
+},
+{
+"word": "精々",
+"reading": "せいぜい",
+"meaning": "at the most, at best"
+},
+{
+"word": "精巧",
+"reading": "せいこう",
+"meaning": "elaborate, delicate, exquisite"
+},
+{
+"word": "精算",
+"reading": "せいさん",
+"meaning": "exact calculation, adjustment"
+}
+],
+"codepoint": "07cbe"
+},
+{
+"kanji": "綿",
+"strokes": 14,
+"grade": 5,
+"on": [
+"メン"
+],
+"kun": [
+"わた"
+],
+"meanings": [
+"cotton"
+],
+"words": [
+{
+"word": "綿",
+"reading": "めん",
+"meaning": "cotton"
+},
+{
+"word": "綿",
+"reading": "わた",
+"meaning": "cotton"
+}
+],
+"codepoint": "07dbf"
+},
+{
+"kanji": "製",
+"strokes": 14,
+"grade": 5,
+"on": [
+"セイ"
+],
+"kun": [],
+"meanings": [
+"made in...",
+"manufacture"
+],
+"words": [
+{
+"word": "製造",
+"reading": "せいぞう",
+"meaning": "manufacture, production"
+},
+{
+"word": "製品",
+"reading": "せいひん",
+"meaning": "manufactured goods, finished goods"
+}
+],
+"codepoint": "088fd"
+},
+{
+"kanji": "認",
+"strokes": 14,
+"grade": 6,
+"on": [
+"ニン"
+],
+"kun": [
+"みと.める",
+"したた.める"
+],
+"meanings": [
+"acknowledge",
+"witness",
+"discern",
+"recognize",
+"appreciate",
+"believe"
+],
+"words": [
+{
+"word": "承認",
+"reading": "しょうにん",
+"meaning": "recognition, approval"
+},
+{
+"word": "確認",
+"reading": "かくにん",
+"meaning": "affirmation, confirmation"
+},
+{
+"word": "認める",
+"reading": "みとめる",
+"meaning": "to recognize, to notice; to approve"
+}
+],
+"codepoint": "08a8d"
+},
+{
+"kanji": "誤",
+"strokes": 14,
+"grade": 6,
+"on": [
+"ゴ"
+],
+"kun": [
+"あやま.る",
+"-あやま.る"
+],
+"meanings": [
+"mistake",
+"err",
+"do wrong",
+"mislead"
+],
+"words": [
+{
+"word": "誤り",
+"reading": "あやまり",
+"meaning": "error"
+},
+{
+"word": "誤解",
+"reading": "ごかい",
+"meaning": "misunderstanding"
+}
+],
+"codepoint": "08aa4"
+},
+{
+"kanji": "適",
+"strokes": 14,
+"grade": 5,
+"on": [
+"テキ"
+],
+"kun": [
+"かな.う"
+],
+"meanings": [
+"suitable",
+"occasional",
+"rare",
+"qualified",
+"capable"
+],
+"words": [
+{
+"word": "快適",
+"reading": "かいてき",
+"meaning": "pleasant, agreeable"
+},
+{
+"word": "適する",
+"reading": "てきする",
+"meaning": "to fit, to suit"
+},
+{
+"word": "適切",
+"reading": "てきせつ",
+"meaning": "appropriate, adequate, relevance"
+},
+{
+"word": "適度",
+"reading": "てきど",
+"meaning": "moderate"
+}
+],
+"codepoint": "09069"
+},
+{
+"kanji": "関",
+"strokes": 14,
+"grade": 4,
+"on": [
+"カン"
+],
+"kun": [
+"せき",
+"-ぜき",
+"かか.わる",
+"からくり",
+"かんぬき"
+],
+"meanings": [
+"connection",
+"barrier",
+"gateway",
+"involve",
+"concerning"
+],
+"words": [
+{
+"word": "関心",
+"reading": "かんしん",
+"meaning": "concern, interest"
+},
+{
+"word": "関する",
+"reading": "かんする",
+"meaning": "to concern, to be related"
+},
+{
+"word": "関連",
+"reading": "かんれん",
+"meaning": "relation, connection, relevance"
+},
+{
+"word": "機関",
+"reading": "きかん",
+"meaning": "engine; institution, organization"
+}
+],
+"codepoint": "095a2"
+},
+{
+"kanji": "際",
+"strokes": 14,
+"grade": 5,
+"on": [
+"サイ"
+],
+"kun": [
+"きわ",
+"-ぎわ"
+],
+"meanings": [
+"occasion",
+"side",
+"edge",
+"verge",
+"dangerous",
+"adventurous",
+"indecent",
+"time",
+"when"
+],
+"words": [
+{
+"word": "実際",
+"reading": "じっさい",
+"meaning": "in fact; in actuality"
+},
+{
+"word": "交際",
+"reading": "こうさい",
+"meaning": "friendship, association, acquaintance"
+},
+{
+"word": "際",
+"reading": "さい",
+"meaning": "on the occasion of, circumstances"
+}
+],
+"codepoint": "0969b"
+},
+{
+"kanji": "髪",
+"strokes": 14,
+"grade": 8,
+"on": [
+"ハツ"
+],
+"kun": [
+"かみ"
+],
+"meanings": [
+"hair of the head"
+],
+"words": [
+{
+"word": "髪の毛",
+"reading": "かみのけ",
+"meaning": "hair (head)"
+}
+],
+"codepoint": "09aea"
+},
+{
+"kanji": "鳴",
+"strokes": 14,
+"grade": 2,
+"on": [
+"メイ"
+],
+"kun": [
+"な.く",
+"な.る",
+"な.らす"
+],
+"meanings": [
+"chirp",
+"cry",
+"bark",
+"sound",
+"ring",
+"echo",
+"honk"
+],
+"words": [
+{
+"word": "鳴らす",
+"reading": "ならす",
+"meaning": "to ring, to sound"
+}
+],
+"codepoint": "09cf4"
+},
+{
+"kanji": "劇",
+"strokes": 15,
+"grade": 6,
+"on": [
+"ゲキ"
+],
+"kun": [],
+"meanings": [
+"drama",
+"play"
+],
+"words": [
+{
+"word": "劇",
+"reading": "げき",
+"meaning": "drama, play"
+},
+{
+"word": "劇場",
+"reading": "げきじょう",
+"meaning": "theater, playhouse"
+},
+{
+"word": "悲劇",
+"reading": "ひげき",
+"meaning": "tragedy"
+}
+],
+"codepoint": "05287"
+},
+{
+"kanji": "器",
+"strokes": 15,
+"grade": 4,
+"on": [
+"キ"
+],
+"kun": [
+"うつわ"
+],
+"meanings": [
+"utensil",
+"vessel",
+"receptacle",
+"implement",
+"instrument",
+"ability",
+"container",
+"tool",
+"set"
+],
+"words": [
+{
+"word": "楽器",
+"reading": "がっき",
+"meaning": "musical instrument"
+},
+{
+"word": "器械",
+"reading": "きかい",
+"meaning": "instrument"
+},
+{
+"word": "器用",
+"reading": "きよう",
+"meaning": "skillful, handy"
+},
+{
+"word": "容器",
+"reading": "ようき",
+"meaning": "container, vessel"
+}
+],
+"codepoint": "05668"
+},
+{
+"kanji": "横",
+"strokes": 15,
+"grade": 3,
+"on": [
+"オウ"
+],
+"kun": [
+"よこ"
+],
+"meanings": [
+"sideways",
+"side",
+"horizontal",
+"width",
+"woof",
+"unreasonable",
+"perverse"
+],
+"words": [
+{
+"word": "横断",
+"reading": "おうだん",
+"meaning": "crossing"
+},
+{
+"word": "横切る",
+"reading": "よこぎる",
+"meaning": "to cross (e.g., arms), to traverse"
+}
+],
+"codepoint": "06a2a"
+},
+{
+"kanji": "熱",
+"strokes": 15,
+"grade": 4,
+"on": [
+"ネツ"
+],
+"kun": [
+"あつ.い"
+],
+"meanings": [
+"heat",
+"temperature",
+"fever",
+"mania",
+"passion"
+],
+"words": [
+{
+"word": "熱帯",
+"reading": "ねったい",
+"meaning": "tropics"
+},
+{
+"word": "熱中",
+"reading": "ねっちゅう",
+"meaning": "enthusiasm, zeal, mania"
+}
+],
+"codepoint": "071b1"
+},
+{
+"kanji": "確",
+"strokes": 15,
+"grade": 5,
+"on": [
+"カク",
+"コウ"
+],
+"kun": [
+"たし.か",
+"たし.かめる"
+],
+"meanings": [
+"assurance",
+"firm",
+"tight",
+"hard",
+"solid",
+"confirm",
+"clear",
+"evident"
+],
+"words": [
+{
+"word": "正確",
+"reading": "せいかく",
+"meaning": "accurate, punctuality, exact"
+},
+{
+"word": "確実",
+"reading": "かくじつ",
+"meaning": "certainty, reliability, soundness"
+},
+{
+"word": "確認",
+"reading": "かくにん",
+"meaning": "affirmation, confirmation"
+},
+{
+"word": "明確",
+"reading": "めいかく",
+"meaning": "clear, definite"
+}
+],
+"codepoint": "078ba"
+},
+{
+"kanji": "舞",
+"strokes": 15,
+"grade": 8,
+"on": [
+"ブ"
+],
+"kun": [
+"ま.う",
+"-ま.う",
+"まい"
+],
+"meanings": [
+"dance",
+"flit",
+"circle",
+"wheel"
+],
+"words": [
+{
+"word": "見舞い",
+"reading": "みまい",
+"meaning": "expression of sympathy, expression of concern"
+},
+{
+"word": "舞台",
+"reading": "ぶたい",
+"meaning": "stage (theater)"
+}
+],
+"codepoint": "0821e"
+},
+{
+"kanji": "課",
+"strokes": 15,
+"grade": 4,
+"on": [
+"カ"
+],
+"kun": [],
+"meanings": [
+"chapter",
+"lesson",
+"section",
+"department",
+"division",
+"counter for chapters (of a book)"
+],
+"words": [
+{
+"word": "課",
+"reading": "か",
+"meaning": "department, division"
+},
+{
+"word": "課程",
+"reading": "かてい",
+"meaning": "course, curriculum"
+},
+{
+"word": "課題",
+"reading": "かだい",
+"meaning": "subject, theme, task"
+}
+],
+"codepoint": "08ab2"
+},
+{
+"kanji": "調",
+"strokes": 15,
+"grade": 3,
+"on": [
+"チョウ"
+],
+"kun": [
+"しら.べる",
+"しら.べ",
+"ととの.う",
+"ととの.える"
+],
+"meanings": [
+"tune",
+"tone",
+"meter",
+"key (music)",
+"writing style",
+"prepare",
+"exorcise",
+"investigate",
+"harmonize",
+"mediate"
+],
+"words": [
+{
+"word": "順調",
+"reading": "じゅんちょう",
+"meaning": "doing well"
+},
+{
+"word": "強調",
+"reading": "きょうちょう",
+"meaning": "emphasis, stress, stressed point"
+},
+{
+"word": "協調",
+"reading": "きょうちょう",
+"meaning": "co-operation, conciliation, harmony"
+},
+{
+"word": "調査",
+"reading": "ちょうさ",
+"meaning": "survey; investigation"
+}
+],
+"codepoint": "08abf"
+},
+{
+"kanji": "論",
+"strokes": 15,
+"grade": 6,
+"on": [
+"ロン"
+],
+"kun": [
+"あげつら.う"
+],
+"meanings": [
+"argument",
+"discourse"
+],
+"words": [
+{
+"word": "議論",
+"reading": "ぎろん",
+"meaning": "argument, discussion, dispute"
+},
+{
+"word": "結論",
+"reading": "けつろん",
+"meaning": "conclusion"
+},
+{
+"word": "論じる",
+"reading": "ろんじる",
+"meaning": "to argue, to discuss"
+},
+{
+"word": "論争",
+"reading": "ろんそう",
+"meaning": "controversy, dispute"
+}
+],
+"codepoint": "08ad6"
+},
+{
+"kanji": "賞",
+"strokes": 15,
+"grade": 5,
+"on": [
+"ショウ"
+],
+"kun": [
+"ほ.める"
+],
+"meanings": [
+"prize",
+"reward",
+"praise"
+],
+"words": [
+{
+"word": "賞",
+"reading": "しょう",
+"meaning": "prize, award"
+},
+{
+"word": "賞品",
+"reading": "しょうひん",
+"meaning": "prize, trophy"
+}
+],
+"codepoint": "08cde"
+},
+{
+"kanji": "選",
+"strokes": 15,
+"grade": 4,
+"on": [
+"セン"
+],
+"kun": [
+"えら.ぶ",
+"え.る",
+"よ.る"
+],
+"meanings": [
+"elect",
+"select",
+"choose",
+"prefer"
+],
+"words": [
+{
+"word": "選手",
+"reading": "せんしゅ",
+"meaning": "player selected for a team (usually athletic)"
+},
+{
+"word": "選択",
+"reading": "せんたく",
+"meaning": "selection, choice"
+},
+{
+"word": "選挙",
+"reading": "せんきょ",
+"meaning": "election"
+},
+{
+"word": "選考",
+"reading": "せんこう",
+"meaning": "selection, screening"
+}
+],
+"codepoint": "09078"
+},
+{
+"kanji": "操",
+"strokes": 16,
+"grade": 6,
+"on": [
+"ソウ",
+"サン"
+],
+"kun": [
+"みさお",
+"あやつ.る"
+],
+"meanings": [
+"maneuver",
+"manipulate",
+"operate",
+"steer",
+"chastity",
+"virginity",
+"fidelity"
+],
+"words": [
+{
+"word": "操作",
+"reading": "そうさ",
+"meaning": "operation, management, processing"
+},
+{
+"word": "操縦",
+"reading": "そうじゅう",
+"meaning": "management, control, manipulation"
+}
+],
+"codepoint": "064cd"
+},
+{
+"kanji": "機",
+"strokes": 16,
+"grade": 4,
+"on": [
+"キ"
+],
+"kun": [
+"はた"
+],
+"meanings": [
+"loom",
+"mechanism",
+"machine",
+"airplane",
+"opportunity",
+"potency",
+"efficacy",
+"occasion"
+],
+"words": [
+{
+"word": "ジェット機",
+"reading": "ジェットき",
+"meaning": "jet plane"
+},
+{
+"word": "機械",
+"reading": "きかい",
+"meaning": "machine, machinery"
+},
+{
+"word": "機関",
+"reading": "きかん",
+"meaning": "engine; institution, organization"
+},
+{
+"word": "機嫌",
+"reading": "きげん",
+"meaning": "humor, temper, mood"
+}
+],
+"codepoint": "06a5f"
+},
+{
+"kanji": "燃",
+"strokes": 16,
+"grade": 5,
+"on": [
+"ネン"
+],
+"kun": [
+"も.える",
+"も.やす",
+"も.す"
+],
+"meanings": [
+"burn",
+"blaze",
+"glow"
+],
+"words": [
+{
+"word": "燃える",
+"reading": "もえる",
+"meaning": "to burn"
+},
+{
+"word": "燃やす",
+"reading": "もやす",
+"meaning": "to burn"
+}
+],
+"codepoint": "071c3"
+},
+{
+"kanji": "積",
+"strokes": 16,
+"grade": 4,
+"on": [
+"セキ"
+],
+"kun": [
+"つ.む",
+"-づ.み",
+"つ.もる",
+"つ.もり"
+],
+"meanings": [
+"volume",
+"product (x*y)",
+"acreage",
+"contents",
+"pile up",
+"stack",
+"load",
+"amass"
+],
+"words": [
+{
+"word": "積極的",
+"reading": "せっきょくてき",
+"meaning": "positive, active, proactive"
+},
+{
+"word": "積む",
+"reading": "つむ",
+"meaning": "to pile up, to stack"
+},
+{
+"word": "積もる",
+"reading": "つもる",
+"meaning": "to pile up"
+}
+],
+"codepoint": "07a4d"
+},
+{
+"kanji": "築",
+"strokes": 16,
+"grade": 5,
+"on": [
+"チク"
+],
+"kun": [
+"きず.く"
+],
+"meanings": [
+"fabricate",
+"build",
+"construct"
+],
+"words": [
+{
+"word": "建築",
+"reading": "けんちく",
+"meaning": "construction, architecture"
+},
+{
+"word": "築く",
+"reading": "きずく",
+"meaning": "to build, to establish"
+}
+],
+"codepoint": "07bc9"
+},
+{
+"kanji": "頼",
+"strokes": 16,
+"grade": 8,
+"on": [
+"ライ"
+],
+"kun": [
+"たの.む",
+"たの.もしい",
+"たよ.る"
+],
+"meanings": [
+"trust",
+"request"
+],
+"words": [
+{
+"word": "信頼",
+"reading": "しんらい",
+"meaning": "reliance, trust, confidence"
+},
+{
+"word": "依頼",
+"reading": "いらい",
+"meaning": "request; dependence"
+},
+{
+"word": "頼る",
+"reading": "たよる",
+"meaning": "to rely on, to have recourse to, to depend on"
+}
+],
+"codepoint": "0983c"
+},
+{
+"kanji": "優",
+"strokes": 17,
+"grade": 6,
+"on": [
+"ユウ",
+"ウ"
+],
+"kun": [
+"やさ.しい",
+"すぐ.れる",
+"まさ.る"
+],
+"meanings": [
+"tenderness",
+"excel",
+"surpass",
+"actor",
+"superiority",
+"gentleness"
+],
+"words": [
+{
+"word": "女優",
+"reading": "じょゆう",
+"meaning": "actress"
+},
+{
+"word": "優れる",
+"reading": "すぐれる",
+"meaning": "to surpass, to outstrip, to excel"
+},
+{
+"word": "優秀",
+"reading": "ゆうしゅう",
+"meaning": "superiority, excellence"
+},
+{
+"word": "優勝",
+"reading": "ゆうしょう",
+"meaning": "overall victory, championship"
+}
+],
+"codepoint": "0512a"
+},
+{
+"kanji": "療",
+"strokes": 17,
+"grade": 8,
+"on": [
+"リョウ"
+],
+"kun": [],
+"meanings": [
+"heal",
+"cure"
+],
+"words": [
+{
+"word": "医療",
+"reading": "いりょう",
+"meaning": "medical care, medical treatment"
+},
+{
+"word": "治療",
+"reading": "ちりょう",
+"meaning": "medical treatment"
+}
+],
+"codepoint": "07642"
+},
+{
+"kanji": "齢",
+"strokes": 17,
+"grade": 8,
+"on": [
+"レイ"
+],
+"kun": [
+"よわい",
+"とし"
+],
+"meanings": [
+"age"
+],
+"words": [
+{
+"word": "年齢",
+"reading": "ねんれい",
+"meaning": "age, years"
+}
+],
+"codepoint": "09f62"
+},
+{
+"kanji": "職",
+"strokes": 18,
+"grade": 5,
+"on": [
+"ショク",
+"ソク"
+],
+"kun": [],
+"meanings": [
+"post",
+"employment",
+"work"
+],
+"words": [
+{
+"word": "就職",
+"reading": "しゅうしょく",
+"meaning": "finding employment"
+},
+{
+"word": "職",
+"reading": "しょく",
+"meaning": "employment"
+},
+{
+"word": "職業",
+"reading": "しょくぎょう",
+"meaning": "occupation, business"
+}
+],
+"codepoint": "08077"
+},
+{
+"kanji": "観",
+"strokes": 18,
+"grade": 4,
+"on": [
+"カン"
+],
+"kun": [
+"み.る",
+"しめ.す"
+],
+"meanings": [
+"outlook",
+"look",
+"appearance",
+"condition",
+"view"
+],
+"words": [
+{
+"word": "観客",
+"reading": "かんきゃく",
+"meaning": "audience, spectator(s)"
+},
+{
+"word": "観光",
+"reading": "かんこう",
+"meaning": "sightseeing"
+},
+{
+"word": "観察",
+"reading": "かんさつ",
+"meaning": "observation, survey"
+},
+{
+"word": "～観",
+"reading": "かん",
+"meaning": "feeling, view"
+}
+],
+"codepoint": "089b3"
+},
+{
+"kanji": "難",
+"strokes": 18,
+"grade": 6,
+"on": [
+"ナン"
+],
+"kun": [
+"かた.い",
+"-がた.い",
+"むずか.しい",
+"むづか.しい",
+"むつか.しい",
+"-にく.い"
+],
+"meanings": [
+"difficult",
+"impossible",
+"trouble",
+"accident",
+"defect"
+],
+"words": [
+{
+"word": "困難",
+"reading": "こんなん",
+"meaning": "difficulty, distress"
+},
+{
+"word": "難",
+"reading": "なん",
+"meaning": "difficulty, hardships, defect"
+}
+],
+"codepoint": "096e3"
+},
+{
+"kanji": "額",
+"strokes": 18,
+"grade": 5,
+"on": [
+"ガク"
+],
+"kun": [
+"ひたい"
+],
+"meanings": [
+"forehead",
+"tablet",
+"plaque",
+"framed picture",
+"sum",
+"amount",
+"volume"
+],
+"words": [
+{
+"word": "額",
+"reading": "がく",
+"meaning": "amount; frame"
+},
+{
+"word": "金額",
+"reading": "きんがく",
+"meaning": "amount of money"
+},
+{
+"word": "額",
+"reading": "ひたい",
+"meaning": "forehead, brow"
+}
+],
+"codepoint": "0984d"
+},
+{
+"kanji": "類",
+"strokes": 18,
+"grade": 4,
+"on": [
+"ルイ"
+],
+"kun": [
+"たぐ.い"
+],
+"meanings": [
+"sort",
+"kind",
+"variety",
+"class",
+"genus"
+],
+"words": [
+{
+"word": "種類",
+"reading": "しゅるい",
+"meaning": "variety, kind"
+},
+{
+"word": "書類",
+"reading": "しょるい",
+"meaning": "documents, official papers"
+},
+{
+"word": "人類",
+"reading": "じんるい",
+"meaning": "mankind, humanity"
+}
+],
+"codepoint": "0985e"
+},
+{
+"kanji": "識",
+"strokes": 19,
+"grade": 5,
+"on": [
+"シキ"
+],
+"kun": [
+"し.る",
+"しる.す"
+],
+"meanings": [
+"discriminating",
+"know",
+"write"
+],
+"words": [
+{
+"word": "常識",
+"reading": "じょうしき",
+"meaning": "common sense"
+},
+{
+"word": "意識",
+"reading": "いしき",
+"meaning": "consciousness, senses"
+},
+{
+"word": "知識",
+"reading": "ちしき",
+"meaning": "knowledge, information"
+}
+],
+"codepoint": "08b58"
+},
+{
+"kanji": "願",
+"strokes": 19,
+"grade": 4,
+"on": [
+"ガン"
+],
+"kun": [
+"ねが.う",
+"-ねがい"
+],
+"meanings": [
+"petition",
+"request",
+"vow",
+"wish",
+"hope"
+],
+"words": [
+{
+"word": "願い",
+"reading": "ねがい",
+"meaning": "desire, wish, request"
+},
+{
+"word": "願う",
+"reading": "ねがう",
+"meaning": "to desire, to wish, to request"
+}
+],
+"codepoint": "09858"
+},
+{
+"kanji": "議",
+"strokes": 20,
+"grade": 4,
+"on": [
+"ギ"
+],
+"kun": [],
+"meanings": [
+"deliberation",
+"consultation",
+"debate",
+"consideration"
+],
+"words": [
+{
+"word": "議員",
+"reading": "ぎいん",
+"meaning": "member of the Diet, congress, or parliament"
+},
+{
+"word": "議会",
+"reading": "ぎかい",
+"meaning": "Diet, congress, parliament"
+},
+{
+"word": "議長",
+"reading": "ぎちょう",
+"meaning": "chairman"
+},
+{
+"word": "議論",
+"reading": "ぎろん",
+"meaning": "argument, discussion, dispute"
+}
+],
+"codepoint": "08b70"
+}
+]
