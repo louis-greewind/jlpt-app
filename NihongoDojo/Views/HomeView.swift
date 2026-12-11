@@ -13,8 +13,8 @@ struct HomeView: View {
                 VStack(spacing: 16) {
                     Card {
                         VStack(alignment: .leading, spacing: 8) {
-                            Text("JLPT N5").font(.title.bold())
-                            Text("Beginner · \(Content.vocab.count) words · \(Content.kanji.count) kanji · \(Content.lessons.count) grammar lessons")
+                            Text("JLPT \(Content.level.title)").font(.title.bold())
+                            Text("\(Content.level.blurb) · \(Content.vocab.count) words · \(Content.kanji.count) kanji · \(Content.lessons.count) grammar lessons")
                                 .font(.subheadline).foregroundStyle(.secondary)
                         }
                     }
@@ -48,6 +48,7 @@ struct HomeView: View {
             }
             .navigationTitle("日本語 Dojo")
             .toolbar {
+                LevelMenu()
                 NavigationLink { SettingsView() } label: { Image(systemName: "gearshape") }
             }
         }

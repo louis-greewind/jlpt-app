@@ -14,7 +14,14 @@ struct NihongoDojoApp: App {
 }
 
 struct RootView: View {
+    @AppStorage("nihongodojo.level") private var levelRaw = JLPTLevel.n5.rawValue
+
     var body: some View {
+        let _ = (Content.level = JLPTLevel(rawValue: levelRaw) ?? .n5)
+        tabs.id(levelRaw)
+    }
+
+    private var tabs: some View {
         TabView {
             HomeView().tabItem { Label("Home", systemImage: "house.fill") }
             LearnHubView().tabItem { Label("Learn", systemImage: "book.fill") }

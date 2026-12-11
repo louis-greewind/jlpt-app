@@ -8,7 +8,7 @@ struct LearnHubView: View {
                     NavRow(title: "Hiragana & Katakana", subtitle: "Charts, sound, writing practice, quiz", icon: "textformat")
                 }
                 NavigationLink { VocabListView() } label: {
-                    NavRow(title: "Vocabulary", subtitle: "\(Content.vocab.count) N5 words with audio and examples", icon: "text.book.closed.fill")
+                    NavRow(title: "Vocabulary", subtitle: "\(Content.vocab.count) \(Content.level.title) words with audio and examples", icon: "text.book.closed.fill")
                 }
                 NavigationLink { KanjiListView() } label: {
                     NavRow(title: "Kanji", subtitle: "\(Content.kanji.count) kanji with stroke order and writing", icon: "character.book.closed.fill")

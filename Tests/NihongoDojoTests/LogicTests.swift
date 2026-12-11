@@ -2,6 +2,8 @@ import XCTest
 @testable import NihongoDojo
 
 final class LogicTests: XCTestCase {
+    override func setUp() { Content.level = .n5 }
+
     func testContentLoads() {
         XCTAssertGreaterThan(Content.vocab.count, 600)
         XCTAssertEqual(Content.kanji.count, 103)
@@ -37,5 +39,23 @@ final class LogicTests: XCTestCase {
     func testScoring() {
         XCTAssertTrue(MockScoring.score(knowledgeFraction: 0.7, listeningFraction: 0.7).passed)
         XCTAssertFalse(MockScoring.score(knowledgeFraction: 0.9, listeningFraction: 0.1).passed)
+    }
+}
+
+final class LevelTests: XCTestCase {
+    override func tearDown() { Content.level = .n5 }
+
+    func testEveryLevelHasWordData() {
+        for l in JLPTLevel.allCases {
+            Content.level = l
+            XCTAssertGreaterThan(Content.vocab.count, 100, l.title)
+            XCTAssertGreaterThan(Content.kanji.count, 50, l.title)
+            XCTAssertGreaterThan(Content.sentences.count, 100, l.title)
+        }
+    }
+
+    func testN4KanjiHaveStrokes() {
+        Content.level = .n4
+        for k in Content.kanji { XCTAssertFalse((Content.strokes[k.codepoint] ?? []).isEmpty, k.kanji) }
     }
 }

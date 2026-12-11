@@ -6,8 +6,11 @@ struct ExamListView: View {
         NavigationStack {
             List {
                 Section {
-                    Text("Five original practice exams in the JLPT N5 format: Vocabulary (25 min), Grammar & Reading (50 min) and Listening (30 min). They are written for this app and are not copies of official papers.")
+                    Text("Original practice exams in the JLPT \(Content.level.title) format. They are written for this app and are not copies of official papers.")
                         .font(.footnote).foregroundStyle(.secondary)
+                }
+                if Content.mockTests.isEmpty {
+                    Text("Practice exams for \(Content.level.title) are not available yet.").foregroundStyle(.secondary)
                 }
                 ForEach(Content.mockTests) { t in
                     NavigationLink { ExamRunner(test: t) } label: {
@@ -15,7 +18,7 @@ struct ExamListView: View {
                             Text(t.title).font(.headline)
                             let n = t.sections.map(\.questions.count).reduce(0, +)
                             Text("\(n) questions · 105 min").font(.subheadline).foregroundStyle(.secondary)
-                            if let best = store.exams.filter({ $0.testID == t.id }).map(\.total).max() {
+                            if let best = store.exams.filter({ $0.testID == t.id && ($0.level ?? "n5") == Content.level.rawValue }).map(\.total).max() {
                                 Text("Best score: \(best) / 180").font(.caption).foregroundStyle(.green)
                             }
                         }
@@ -147,7 +150,7 @@ struct ExamRunner: View {
         let knowledge = fraction(test.sections.filter { $0.name != "Listening" })
         let listening = fraction(test.sections.filter { $0.name == "Listening" })
         let r = MockScoring.score(knowledgeFraction: knowledge, listeningFraction: listening)
-        let rec = ExamRecord(date: Date(), testID: test.id, knowledgeScore: r.knowledge, listeningScore: r.listening, passed: r.passed)
+        let rec = ExamRecord(date: Date(), testID: test.id, knowledgeScore: r.knowledge, listeningScore: r.listening, passed: r.passed, level: Content.level.rawValue)
         record = rec
         store.recordExam(rec)
         for q in test.sections.flatMap(\.questions) { store.noteQuestion(q.id, correct: answers[q.id] == q.answer) }
@@ -161,9 +164,9 @@ struct ExamRunner: View {
                 if let r = record {
                     VStack(spacing: 8) {
                         Text(r.passed ? "PASS" : "NOT YET").font(.system(size: 44, weight: .heavy)).foregroundStyle(r.passed ? .green : .orange)
-                        Text("Total \(r.total) / 180 (pass mark 80)").font(.headline)
-                        Text("Vocabulary, Grammar & Reading: \(r.knowledgeScore) / 120 (minimum 38)")
-                        Text("Listening: \(r.listeningScore) / 60 (minimum 19)")
+                        Text("Total \(r.total) / 180 (pass mark \(MockScoring.passTotal))").font(.headline)
+                        Text("Vocabulary, Grammar & Reading: \(r.knowledgeScore) / 120 (minimum \(MockScoring.passKnowledge))")
+                        Text("Listening: \(r.listeningScore) / 60 (minimum \(MockScoring.passListening))")
                         Text("Scores are scaled estimates; real JLPT scoring uses equating that can differ.")
                             .font(.footnote).foregroundStyle(.secondary)
                     }.frame(maxWidth: .infinity)

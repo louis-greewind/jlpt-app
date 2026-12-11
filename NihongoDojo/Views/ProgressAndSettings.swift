@@ -3,6 +3,7 @@ import Charts
 
 struct ProgressTabView: View {
     @Environment(ProgressStore.self) private var store
+    private var levelExams: [ExamRecord] { store.exams.filter { ($0.level ?? "n5") == Content.level.rawValue } }
 
     var body: some View {
         NavigationStack {
@@ -12,7 +13,7 @@ struct ProgressTabView: View {
                     row("Cards learned", "\(store.learnedCount)")
                     row("Streak", "\(store.streak) days")
                     row("XP", "\(store.xp)")
-                    row("Mock exams taken", "\(store.exams.count)")
+                    row("Mock exams taken (\(Content.level.title))", "\(levelExams.count)")
                 }
                 Section("Skills (average drill score)") {
                     ForEach(["Vocabulary", "Kanji", "Grammar", "Reading", "Listening", "Speaking", "Kana"], id: \.self) { k in
@@ -23,17 +24,17 @@ struct ProgressTabView: View {
                     }
                 }
                 Section("Mock exam scores") {
-                    if store.exams.isEmpty {
+                    if levelExams.isEmpty {
                         Text("Take a mock exam to see your score trend.").foregroundStyle(.secondary)
                     } else {
-                        Chart(Array(store.exams.enumerated()), id: \.element.id) { i, e in
+                        Chart(Array(levelExams.enumerated()), id: \.element.id) { i, e in
                             LineMark(x: .value("Exam", i + 1), y: .value("Score", e.total))
                             PointMark(x: .value("Exam", i + 1), y: .value("Score", e.total))
                             RuleMark(y: .value("Pass", MockScoring.passTotal)).foregroundStyle(.green.opacity(0.5))
                         }
                         .chartYScale(domain: 0...180)
                         .frame(height: 180)
-                        ForEach(store.exams.reversed().prefix(10)) { e in
+                        ForEach(levelExams.reversed().prefix(10)) { e in
                             HStack {
                                 VStack(alignment: .leading) {
                                     Text("Practice Exam \(e.testID)")
@@ -58,10 +59,16 @@ struct ProgressTabView: View {
 struct SettingsView: View {
     @Environment(ProgressStore.self) private var store
     @State private var confirmReset = false
+    @AppStorage("nihongodojo.level") private var levelRaw = JLPTLevel.n5.rawValue
 
     var body: some View {
         @Bindable var store = store
         Form {
+            Section("Level") {
+                Picker("JLPT level", selection: $levelRaw) {
+                    ForEach(JLPTLevel.allCreated) { Text("\($0.title) · \($0.blurb)").tag($0.rawValue) }
+                }
+            }
             Section("Study") {
                 Stepper("Daily goal: \(store.dailyGoal) cards", value: $store.dailyGoal, in: 5...100, step: 5)
             }

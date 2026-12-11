@@ -10,6 +10,7 @@ struct ExamRecord: Codable, Identifiable {
     var id = UUID()
     let date: Date
     let testID: Int
+    var level: String? = nil  // nil = N5 (records saved before level support)
     let knowledgeScore: Int   // 0...120
     let listeningScore: Int   // 0...60
     let passed: Bool

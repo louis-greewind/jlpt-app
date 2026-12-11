@@ -4,7 +4,7 @@ usage: jlpt_vc.py commit "msg" | tag NAME "msg" | branch NAME | checkout NAME | 
 import sys, os
 from dulwich import porcelain as p
 from dulwich.repo import Repo
-R = "/run/media/green-wind/PROJECT/jlpt-app"
+R = "/run/media/green-wind/PROJECT/IosAPP/jlpt-app"
 AUTH = b"Claude <noreply@anthropic.com>"
 a = sys.argv[1:]
 if not os.path.isdir(R + "/.git"): p.init(R)

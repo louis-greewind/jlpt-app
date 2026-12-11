@@ -90,3 +90,23 @@ struct ChoiceList: View {
         return Color.secondary.opacity(0.12)
     }
 }
+
+// MARK: - Level switcher
+
+extension JLPTLevel {
+    /// Levels with bundled vocabulary data.
+    static var allCreated: [JLPTLevel] { allCases }
+}
+
+struct LevelMenu: View {
+    @AppStorage("nihongodojo.level") private var levelRaw = JLPTLevel.n5.rawValue
+    var body: some View {
+        Menu {
+            Picker("Level", selection: $levelRaw) {
+                ForEach(JLPTLevel.allCreated) { Text("\($0.title) · \($0.blurb)").tag($0.rawValue) }
+            }
+        } label: {
+            Text((JLPTLevel(rawValue: levelRaw) ?? .n5).title).font(.subheadline.bold())
+        }
+    }
+}
